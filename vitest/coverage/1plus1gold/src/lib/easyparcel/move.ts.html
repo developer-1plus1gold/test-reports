@@ -1,0 +1,385 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/easyparcel/move.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/easyparcel</a> move.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">93.18% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>41/44</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">80% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>40/50</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>3/3</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>35/35</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * Dispatch → "Move to uParcel 6–9 pm" (Mukesh 2026-12-01). Moves an UNBOOKED SPX or
+ * NinjaVan order onto today's uParcel evening lane, so it can be booked at bookAt (17:10)
+ * like an order sold on that lane. First use: DB64F3BA, a S$7,841 order over SPX's
+ * S$500 cap.
+ *
+ *   - Only an unbooked courier order (nothing to cancel at the old carrier). A booked one is
+ *     refused: switch it back to pending at the carrier first.
+ *   - Only while today's booking is still possible: the lane's window for today (from
+ *     delivery_lane_days, never code) must still accept a uParcel booking — the same
+ *     booking-time guard the booking uses (lib/shipping/slot-guard.ts).
+ *   - Writes the lane fields an order sold on the lane carries (shipper, service, lane,
+ *     window, promised date) in ONE guarded update, plus an event. The customer's fee is
+ *     NOT touched (an upgrade we absorb, like Switch to Lalamove). The customer is not
+ *     messaged here: tell them the 6–9 pm window yourself.
+ *   - EasyParcel booking itself must be switched on (Admin → Shippers) — checked, so the
+ *     order is never parked on a lane nothing can book.
+ */
+import "server-only";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { EASYPARCEL_SHIPPER, UPARCEL_3H, sgtDate, uparcelBookingRange } from "@/lib/easyparcel/booking";
+import { loadEasyparcelSettings } from "@/lib/easyparcel/settings-server";
+import { shipsViaMarketplace } from "@/lib/channels";
+import { sgtClock } from "@/lib/shipping/slot-guard";
+&nbsp;
+export const UPARCEL_TODAY_LANE = "uparcel_evening_today";
+/** Carriers an order can be moved FROM (next-day couriers, unbooked). */
+export const MOVABLE_TO_UPARCEL = ["spx", "ninjavan"] as const;
+&nbsp;
+export interface MoveResult { status: number; body: Record&lt;string, unknown&gt; }
+const fail = (status: number, error: string): MoveResult =&gt; ({ status, body: { error } });
+&nbsp;
+/** "HH:MM[:SS]" on an SGT date → ISO UTC. */
+function sgtInstant(date: string, hhmm: string): string {
+  return new Date(`${date}T${hhmm.slice(0, 5)}:00+08:00`).toISOString();
+}
+&nbsp;
+export async function moveOrderToUparcel(db: SupabaseClient, orderId: string, opts: { now?: Date } = {}): Promise&lt;MoveResult&gt; {
+  const now = opts.now ?? <span class="branch-1 cbranch-no" title="branch not covered" >new Date();</span>
+  const { enabled } = await loadEasyparcelSettings(db);
+  if (!enabled) return fail(409, "EasyParcel booking is switched off — turn on \"uParcel 6–9 pm booking\" in Admin → Shippers → EasyParcel first.");
+&nbsp;
+  const { data: o, error } = await db.from("orders")
+    .select("id, status, shipper, shipper_status, shipper_order_id, source_channel, delivery_address, shipper_status_events")
+    .eq("id", orderId).maybeSingle();
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (error) <span class="cstat-no" title="statement not covered" >return fail(500, "Could not read the order — try again.");</span>
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!o) return fail(404, "Order not found");
+  if (o.status !== "paid") return fail(409, `The order is ${String(o.status)} — only an open (paid) order can move.`);
+  if (shipsViaMarketplace(o.source_channel)) return fail(409, "Marketplace orders ship with the marketplace's courier.");
+  if (!(MOVABLE_TO_UPARCEL as readonly string[]).includes(String(o.shipper))) {
+    return fail(409, `Only an SPX or NinjaVan order can move to uParcel (this one is ${String(o.shipper ?? <span class="branch-1 cbranch-no" title="branch not covered" >"unset")</span>}).`);
+  }
+  if (o.shipper_order_id || !["pending", "failed", null].includes(o.shipper_status as string | null)) {
+    return fail(409, "This order is already booked with its courier — cancel that booking first.");
+  }
+  const a = (o.delivery_address ?? <span class="branch-1 cbranch-no" title="branch not covered" >{}) as { full_name?: string; phone?: string; line1?: string; postal_code?: string };</span>
+  if (!a.full_name || !a.phone || !a.line1 || !/^\d{6}$/.test(String(a.postal_code ?? <span class="branch-1 cbranch-no" title="branch not covered" >"")</span>)) {
+    return fail(422, "The delivery address is incomplete (name, phone, address and 6-digit postal code).");
+  }
+&nbsp;
+  // Today's window, from the lane's own rows.
+  const today = sgtDate(now);
+  const dow = new Date(`${today}T12:00:00+08:00`).getUTCDay();
+  const { data: day, error: dErr } = await db.from("delivery_lane_days")
+    .select("delivers, window_start, window_end")
+    .eq("lane_key", UPARCEL_TODAY_LANE).eq("day_of_week", dow).maybeSingle();
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (dErr) <span class="cstat-no" title="statement not covered" >return fail(500, "Could not read the uParcel lane — try again.");</span>
+  const d = day as { delivers: boolean; window_start: string | null; window_end: string | null } | null;
+  if (!d?.delivers || !d.window_start || !d.window_end) return fail(409, "The uParcel evening lane does not deliver today.");
+  const window = { start: sgtInstant(today, d.window_start), end: sgtInstant(today, d.window_end) };
+&nbsp;
+  const { latest } = uparcelBookingRange(window);
+  if (!latest || now.getTime() &gt; latest.getTime()) {
+    return fail(409, `Too late for today's uParcel ${d.window_start.slice(0, 5)}–${d.window_end.slice(0, 5)} — the last booking is ${latest ? sgtClock(latest) : <span class="branch-1 cbranch-no" title="branch not covered" >"past"}.</span> Use Switch to Lalamove.`);
+  }
+&nbsp;
+  const at = now.toISOString();
+  const events = Array.isArray(o.shipper_status_events) ? o.shipper_status_events : <span class="branch-1 cbranch-no" title="branch not covered" >[];</span>
+  const q = db.from("orders").update({
+    shipper: EASYPARCEL_SHIPPER,
+    shipper_service: UPARCEL_3H,
+    shipper_status: "pending",
+    shipper_error: null,
+    delivery_lane: UPARCEL_TODAY_LANE,
+    delivery_option: null,
+    promised_delivery_date: today,
+    delivery_window_start: window.start,
+    delivery_window_end: window.end,
+    shipper_status_events: [...events, {
+      status: "pending", at, from: o.shipper, to: EASYPARCEL_SHIPPER,
+      note: `Moved to uParcel ${d.window_start.slice(0, 5)}–${d.window_end.slice(0, 5)} today (from ${String(o.shipper).toUpperCase()}, unbooked) — delivery fee unchanged`,
+    }],
+  }).eq("id", orderId).eq("shipper", o.shipper as string).is("shipper_order_id", null);
+  const { data: moved, error: uErr } = await q.select("id");
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (uErr || !moved?.length) <span class="cstat-no" title="statement not covered" >return fail(409, "The order changed meanwhile — refresh and try again.");</span>
+  return {
+    status: 200,
+    body: { ok: true, shipper: EASYPARCEL_SHIPPER, windowStart: window.start, windowEnd: window.end, bookBy: latest.toISOString() },
+  };
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-05T11:52:33.190Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

@@ -1,0 +1,8 @@
+{
+  "unitTests": 15175,
+  "e2eTests":  31,
+  "coverage":  77,
+  "failing":   0,
+  "commitSha": "cea89cd66d72f1ad566c0629676b1a1164f50203",
+  "timestamp": "2026-12-05T11:52:55Z"
+}
