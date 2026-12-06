@@ -1,0 +1,364 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/easyparcel/connection.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/easyparcel</a> connection.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">48.21% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>27/56</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">46.51% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>20/43</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">25% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>2/8</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">57.14% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>24/42</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">35x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">35x</span>
+<span class="cline-any cline-yes">35x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">35x</span>
+<span class="cline-any cline-yes">35x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * EasyParcel connection — Connect state, token exchange, refresh, access. Server-only.
+ *
+ * Tokens live in the shared OAuth store (marketplace_connections, channel
+ * 'easyparcel'), encrypted with secret-box; the app's client id + secret are env
+ * (lib/easyparcel/config). Nothing here logs a token, the secret or a state value.
+ * Design: docs/easyparcel-integration-plan.md.
+ */
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { decryptSecret } from "@/lib/crypto/secret-box";
+import {
+  issueOAuthState, consumeOAuthState, loadConnectionRow, saveConnectionTokens,
+  markConnectionExpired, recordRefreshFailure, disconnectChannel, type ConnectionRow,
+} from "@/lib/oauth/connection-store";
+import { easyparcelCredentials } from "./config";
+import { requestToken, getAccountInfo, accountLabel, type FetchImpl } from "./client";
+import { parseTokenResponse, needsRefresh, type EasyparcelTokenSet } from "./tokens";
+&nbsp;
+const CHANNEL = "easyparcel" as const;
+&nbsp;
+export const <span class="fstat-no" title="function not covered" >issueState = (d</span>b: SupabaseClient, now: Date): Promise&lt;string&gt; =&gt; <span class="cstat-no" title="statement not covered" >issueOAuthState(db, CHANNEL, now);</span>
+export const <span class="fstat-no" title="function not covered" >consumeState = (d</span>b: SupabaseClient, state: string, now: Date): Promise&lt;boolean&gt; =&gt;
+<span class="cstat-no" title="statement not covered" >  consumeOAuthState(db, CHANNEL, state, now);</span>
+export const loadConnection = (db: SupabaseClient): Promise&lt;ConnectionRow | null&gt; =&gt; loadConnectionRow(db, CHANNEL);
+export const <span class="fstat-no" title="function not covered" >disconnect = (d</span>b: SupabaseClient, now: Date): Promise&lt;void&gt; =&gt; <span class="cstat-no" title="statement not covered" >disconnectChannel(db, CHANNEL, now);</span>
+&nbsp;
+/** Callback step: exchange the one-time code, store the tokens, and label the row with
+ *  the EasyParcel account (best effort — a failed label never undoes the connection). */
+export async function <span class="fstat-no" title="function not covered" >completeConnect(</span>
+  db: SupabaseClient, code: string, redirectUri: string, now: Date, fetchImpl?: FetchImpl,
+): Promise&lt;EasyparcelTokenSet&gt; {
+  const creds = <span class="cstat-no" title="statement not covered" >easyparcelCredentials()</span>;
+<span class="cstat-no" title="statement not covered" >  if (!creds) <span class="cstat-no" title="statement not covered" >throw new Error("EASYPARCEL_CLIENT_ID / EASYPARCEL_CLIENT_SECRET are not set");</span></span>
+  const body = <span class="cstat-no" title="statement not covered" >await requestToken(creds, { grant_type: "authorization_code", code, redirect_uri: redirectUri }, fetchImpl);</span>
+  const tokens = <span class="cstat-no" title="statement not covered" >parseTokenResponse(body, now);</span>
+  let account: string | null = <span class="cstat-no" title="statement not covered" >null;</span>
+<span class="cstat-no" title="statement not covered" >  try { <span class="cstat-no" title="statement not covered" >account = accountLabel(await getAccountInfo(tokens.accessToken, fetchImpl)); }</span> catch { /* label only */ }</span>
+<span class="cstat-no" title="statement not covered" >  await saveConnectionTokens(db, CHANNEL, { ...tokens, account }, now, true);</span>
+<span class="cstat-no" title="statement not covered" >  return tokens;</span>
+}
+&nbsp;
+export type RefreshOutcome = "refreshed" | "not_needed" | "not_connected" | "failed";
+&nbsp;
+/** Refreshes when due (cron, and on demand from getAccessToken). A failure is recorded;
+ *  the connection is marked `error` (which escalates) only once the access token is
+ *  within 2 h of lapsing. */
+export async function refreshIfNeeded(
+  db: SupabaseClient, now: Date, opts: { force?: boolean; fetchImpl?: FetchImpl } = {},
+): Promise&lt;RefreshOutcome&gt; {
+  const c = await loadConnection(db);
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!c || c.status === "disconnected" || !c.refreshTokenEnc) <span class="cstat-no" title="statement not covered" >return "not_connected";</span>
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (c.refreshExpiresAt &amp;&amp; c.refreshExpiresAt.getTime() &lt;= now.getTime()) {
+<span class="cstat-no" title="statement not covered" >    if (c.status !== "expired") <span class="cstat-no" title="statement not covered" >await markConnectionExpired(db, CHANNEL, now);</span></span>
+<span class="cstat-no" title="statement not covered" >    return "failed";</span>
+  }
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!opts.force &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >!needsRefresh(c, now)) <span class="cstat-no" title="statement not covered" >r</span>eturn "not_needed";</span>
+&nbsp;
+  const creds = easyparcelCredentials();
+  const refreshToken = decryptSecret(c.refreshTokenEnc);
+  try {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (!creds || !refreshToken) <span class="cstat-no" title="statement not covered" >throw new Error("app credentials or refresh token unreadable");</span>
+    const body = await requestToken(creds, { grant_type: "refresh_token", refresh_token: refreshToken }, opts.fetchImpl);
+    const tokens = parseTokenResponse(body, now, { refreshToken, refreshExpiresAt: c.refreshExpiresAt });
+    // EasyParcel ROTATES the refresh token on every use and voids the old one at once
+    // (confirmed by EasyParcel, 2026-11-30): the new one exists only in this response, so a
+    // failed save would leave no usable token. One retry before giving up.
+    try { await saveConnectionTokens(db, CHANNEL, tokens, now, false); }
+    catch { await saveConnectionTokens(db, CHANNEL, tokens, now, false); }
+    return "refreshed";
+  } catch (err) {
+    // Lost a race: another refresh (the cron, or a Rates tap) used the same refresh token
+    // first, rotated it and saved the new pair — so ours was refused. That is not a fault.
+    const latest = await loadConnection(db).<span class="fstat-no" title="function not covered" >catch(() =&gt; <span class="cstat-no" title="statement not covered" >n</span>ull)</span>;
+    if (latest?.refreshTokenEnc &amp;&amp; latest.refreshTokenEnc !== c.refreshTokenEnc) return "refreshed";
+    const msg = err instanceof Error ? err.message.slice(0, 300) : <span class="branch-1 cbranch-no" title="branch not covered" >"refresh failed";</span>
+    const nearLapse = !c.accessExpiresAt || c.accessExpiresAt.getTime() - now.getTime() &lt; 2 * 3_600_000;
+    await recordRefreshFailure(db, CHANNEL, msg, nearLapse, now);
+    return "failed";
+  }
+}
+&nbsp;
+/** A usable access token, refreshing first when it has lapsed or is about to; null when
+ *  not connected (callers answer "connect EasyParcel first"). */
+export async function <span class="fstat-no" title="function not covered" >getAccessToken(d</span>b: SupabaseClient, now: Date, fetchImpl?: FetchImpl): Promise&lt;string | null&gt; {
+  let c = <span class="cstat-no" title="statement not covered" >await loadConnection(db);</span>
+<span class="cstat-no" title="statement not covered" >  if (!c || c.status === "disconnected" || c.status === "expired") <span class="cstat-no" title="statement not covered" >return null;</span></span>
+  const fiveMin = <span class="cstat-no" title="statement not covered" >5 * 60_000;</span>
+<span class="cstat-no" title="statement not covered" >  if (!c.accessExpiresAt || c.accessExpiresAt.getTime() - now.getTime() &lt; fiveMin) {</span>
+<span class="cstat-no" title="statement not covered" >    if ((await refreshIfNeeded(db, now, { force: true, fetchImpl })) !== "refreshed") <span class="cstat-no" title="statement not covered" >return null;</span></span>
+<span class="cstat-no" title="statement not covered" >    c = await loadConnection(db);</span>
+  }
+<span class="cstat-no" title="statement not covered" >  return c ? decryptSecret(c.accessTokenEnc) : null;</span>
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-06T11:18:06.546Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

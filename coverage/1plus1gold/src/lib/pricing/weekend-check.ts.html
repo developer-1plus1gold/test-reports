@@ -1,0 +1,562 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/pricing/weekend-check.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/pricing</a> weekend-check.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.66% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>74/75</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">90.16% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>55/61</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>20/20</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>56/56</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">101x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">25x</span>
+<span class="cline-any cline-yes">25x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">75x</span>
+<span class="cline-any cline-yes">74x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">53x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-yes">73x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * Weekend pricing check (Mukesh 2026-11-29) — every Saturday morning, after the gold market
+ * has closed, a reminder to decide whether to switch weekend pricing on for this weekend
+ * (Admin → Premiums → "When markets are closed"), with what competitors did.
+ *
+ * The question it answers: did a competitor charge MORE for the weekend than the market's
+ * closing spot justifies — whether it marked up its weekend SPOT (as StoneX does) or its
+ * PREMIUM (Mukesh 2026-11-29)? Their own spot is not published in a form we fetch, so the two
+ * levers cannot be told apart; both show the same way and both are what our weekend pricing
+ * (a sell buffer on spot) answers. Each price is turned into a premium over OUR spot at that
+ * fetch (the true market spot, frozen at Friday's close over the weekend), and each
+ * competitor's Saturday-morning figure is set against its own weekday (Mon–Fri) median for
+ * the same product. The result is an UPLIFT % on the price — the same unit as our sell
+ * buffer. Same product, same competitor, so brand and size differences cancel.
+ *
+ * Mukesh runs this for a couple of months: if over a month every competitor moves its
+ * weekend premium, weekend pricing goes on permanently and this reminder can stop. The
+ * message therefore also carries the last four weekends.
+ *
+ * Pure: the cron (app/api/cron/weekend-pricing-check) loads the rows and sends the result.
+ */
+&nbsp;
+/** A competitor price, as fetched (competitor_prices joined to its list). */
+export interface CompetitorPricePoint {
+  competitor: string;
+  /** When the list was fetched (ISO). */
+  at: string;
+  /** Product identity within a competitor: name + weight label. */
+  key: string;
+  grams: number;
+  priceSgd: number;
+  /** Our spot (SGD/g) recorded with that fetch. */
+  spotSgdPerGram: number;
+}
+&nbsp;
+/** An uplift at or above this % counts as a weekend change (Friday spot-timing noise is ~0.2 %). */
+export const WEEKEND_MOVE_PCT = 0.3;
+&nbsp;
+export type WeekendVerdict = "raised" | "lowered" | "unchanged" | "no_data";
+&nbsp;
+export interface CompetitorWeekend {
+  competitor: string;
+  /** Products with both a weekday and a Saturday premium. */
+  products: number;
+  /** Median over products of the weekend uplift on the price, in % (spot or premium markup). */
+  upliftPct: number | null;
+  verdict: WeekendVerdict;
+}
+&nbsp;
+export interface WeekendReading {
+  /** The Saturday read (YYYY-MM-DD, SGT). */
+  saturday: string;
+  competitors: CompetitorWeekend[];
+  raised: number;
+  /** Competitors with a reading (not no_data). */
+  measured: number;
+}
+&nbsp;
+const SGT_MS = 8 * 3600_000;
+const DAY_MS = 86_400_000;
+const sgt = (iso: string) =&gt; new Date(Date.parse(iso) + SGT_MS);
+const sgtDay = (iso: string) =&gt; sgt(iso).toISOString().slice(0, 10);
+&nbsp;
+function median(xs: number[]): number | null {
+  if (xs.length === 0) return null;
+  const s = [...xs].sort((a, b) =&gt; a - b);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+&nbsp;
+/** Premium over spot, in %; null when the inputs cannot give one. */
+export function premiumPct(p: Pick&lt;CompetitorPricePoint, "priceSgd" | "grams" | "spotSgdPerGram"&gt;): number | null {
+  if (!(p.priceSgd &gt; 0) || !(p.grams &gt; 0) || !(p.spotSgdPerGram &gt; 0)) return null;
+  return (p.priceSgd / (p.grams * p.spotSgdPerGram) - 1) * 100;
+}
+&nbsp;
+/**
+ * One weekend: each competitor's Saturday-morning premium (before 12:00 SGT) against its
+ * weekday median over the 7 days before. `saturday` is YYYY-MM-DD (SGT).
+ */
+export function readWeekend(points: CompetitorPricePoint[], saturday: string): WeekendReading {
+  const satStart = Date.parse(`${saturday}T00:00:00+08:00`);
+  const weekStart = satStart - 6 * DAY_MS; // the Sunday before; Mon–Fri fall inside
+  const byCompetitor = new Map&lt;string, { weekday: Map&lt;string, number[]&gt;; sat: Map&lt;string, number[]&gt; }&gt;();
+&nbsp;
+  for (const p of points) {
+    const t = Date.parse(p.at);
+    const prem = premiumPct(p);
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (prem == null || !Number.isFinite(t)) <span class="cstat-no" title="statement not covered" >continue;</span>
+    const local = sgt(p.at);
+    const dow = local.getUTCDay();
+    let bucket: "weekday" | "sat" | null = null;
+    if (t &gt;= weekStart &amp;&amp; t &lt; satStart &amp;&amp; dow &gt;= 1 &amp;&amp; dow &lt;= 5) bucket = "weekday";
+    else if (sgtDay(p.at) === saturday &amp;&amp; local.getUTCHours() &lt; 12) bucket = "sat";
+    if (!bucket) continue;
+    const c = byCompetitor.get(p.competitor) ?? { weekday: new Map(), sat: new Map() };
+    byCompetitor.set(p.competitor, c);
+    const m = c[bucket];
+    m.set(p.key, [...(m.get(p.key) ?? []), prem]);
+  }
+&nbsp;
+  const competitors: CompetitorWeekend[] = [...byCompetitor.entries()].map(([competitor, c]) =&gt; {
+    const deltas: number[] = [];
+    for (const [key, sat] of c.sat) {
+      const wk = median(c.weekday.get(key) ?? []);
+      const s = median(sat);
+      // (1 + Saturday premium) / (1 + weekday premium) − 1 = the uplift on the price at the same spot.
+      if (wk != null &amp;&amp; s != null) deltas.push(((1 + s / 100) / (1 + wk / 100) - 1) * 100);
+    }
+    const d = median(deltas);
+    const verdict: WeekendVerdict = d == null ? "no_data" : d &gt;= WEEKEND_MOVE_PCT ? "raised" : d &lt;= -WEEKEND_MOVE_PCT ? "lowered" : "unchanged";
+    return { competitor, products: deltas.length, upliftPct: d == null ? null : Math.round(d * 100) / 100, verdict };
+  }).sort((a, b) =&gt; a.competitor.localeCompare(b.competitor));
+&nbsp;
+  const measured = competitors.filter((c) =&gt; c.verdict !== "no_data");
+  return { saturday, competitors, raised: measured.filter((c) =&gt; c.verdict === "raised").length, measured: measured.length };
+}
+&nbsp;
+export type WeekendRecommendation = { action: "on"; pct: number } | { action: "off" };
+&nbsp;
+/**
+ * What the Saturday card proposes: if any competitor marked up this weekend, our buffer
+ * at the MEDIAN uplift of those who did (0.1 % steps, within the 0.1–5 % the setting
+ * allows); otherwise keep it off. Mukesh approves or denies it in Control Tower.
+ */
+export function recommendBuffer(r: WeekendReading, maxPct = 5): WeekendRecommendation {
+  const ups = r.competitors.filter((c) =&gt; c.verdict === "raised" &amp;&amp; c.upliftPct != null).map((c) =&gt; c.upliftPct as number);
+  const m = median(ups);
+  if (m == null) return { action: "off" };
+  return { action: "on", pct: Math.min(maxPct, Math.max(0.1, Math.round(m * 10) / 10)) };
+}
+&nbsp;
+/** The Saturday (YYYY-MM-DD, SGT) on or before `now`, and the `n` Saturdays before it, newest first. */
+export function recentSaturdays(now: Date, n: number): string[] {
+  const local = new Date(now.getTime() + SGT_MS);
+  const back = (local.getUTCDay() + 1) % 7; // days since Saturday
+  const sat = Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate()) - back * DAY_MS;
+  return Array.from({ length: n }, (_, i) =&gt; new Date(sat - i * 7 * DAY_MS).toISOString().slice(0, 10));
+}
+&nbsp;
+const fmtPct = (d: number | null) =&gt; (d == null ? <span class="branch-0 cbranch-no" title="branch not covered" >"—" : `</span>${d &gt;= 0 ? "+" : <span class="branch-1 cbranch-no" title="branch not covered" >""}${d</span>.toFixed(2)}%`);
+const dayLabel = (ymd: string) =&gt; new Date(`${ymd}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+&nbsp;
+/** The reminder text (WhatsApp + card): this weekend per competitor, the last four weekends, our setting. */
+export function weekendMessage(now: WeekendReading, history: WeekendReading[], ourBufferPct: number, rec: WeekendRecommendation = recommendBuffer(now)): string {
+  const proposal = rec.action === "on"
+    ? `Proposed: ON at ${rec.pct}% for this weekend only (it switches off when the market reopens) — Approve or Deny in Control Tower.`
+    : "Proposed: keep it OFF this weekend — Approve or Deny in Control Tower (approving changes nothing).";
+  const lines = [
+    `Markets are closed. Weekend pricing is ${ourBufferPct &gt; 0 ? <span class="branch-0 cbranch-no" title="branch not covered" >`ON at ${ourBufferPct}%` : "</span>OFF"}.`,
+    proposal,
+    `This weekend (${dayLabel(now.saturday)}): ${now.raised} of ${now.measured} competitors charge more than Friday's closing spot justifies (spot or premium markup, ≥${WEEKEND_MOVE_PCT}% vs their weekdays).`,
+    ...now.competitors.map((c) =&gt; `• ${c.competitor}: ${c.verdict === "no_data" ? <span class="branch-0 cbranch-no" title="branch not covered" >"no comparable prices" : `</span>${c.verdict} ${fmtPct(c.upliftPct)}`}`),
+  ];
+  <span class="missing-if-branch" title="else path not taken" >E</span>if (history.length) {
+    lines.push(`Last weekends: ${history.map((h) =&gt; `${dayLabel(h.saturday)} ${h.raised}/${h.measured}`).join(" · ")}`);
+  }
+  return lines.join("\n");
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-06T11:18:06.546Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

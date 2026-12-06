@@ -1,0 +1,454 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/components/admin/LazadaShipPanel.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/components/admin</a> LazadaShipPanel.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">45.65% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>21/46</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">48.75% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>39/80</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">55.55% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>5/9</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">45.16% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>14/31</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">"use client";
+&nbsp;
+/**
+ * Lazada shipping on the Dispatch tile (step 2d; Mukesh 11-16: every dispatch step in ONE
+ * place): Arrange shipment → Print AWB. Lazada assigns the carrier + tracking number when
+ * the order is packed on Lazada, and reports shipped / delivered back through the order
+ * import (forward-only), so the tile advances on its own.
+ *
+ * "Arrange shipment" = Lazada's pack step (carrier, tracking, AWB), BEFORE the bars are packed —
+ * the same as auto-dispatch. "Ready to ship" is the HANDOVER step (Mukesh 2026-11-29): Lazada
+ * tells the buyer "Order has been shipped" on it, so it is tapped when the parcel leaves us —
+ * about 15 minutes before the drop-off counter, because Lazada only then passes the tracking
+ * number to SingPost and it takes ~10 minutes to arrive (Mukesh 11-29: the counter could not
+ * find it when tapped AT the counter);
+ * if nobody taps it, lib/lazada/rts-safety sends it before Lazada's deadline.
+ */
+import { useCallback, useEffect, useState } from "react";
+import { rtsDueAt } from "@/lib/lazada/rts-due";
+&nbsp;
+export interface LazadaPackage {
+  package_id: string | null; tracking_number: string | null; shipment_provider: string | null;
+  packed_at: string | null; rts_at: string | null; fulfil_error: string | null;
+  /** Lazada's ship-by deadline (from its fulfillment_sla text); null when Lazada gives none. */
+  ship_by?: string | null;
+}
+&nbsp;
+/** "Mon 30 Nov, 23:59" in Singapore time. */
+export const sgtWhen = (iso: string) =&gt; new Date(iso).toLocaleString("en-GB", {
+  weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Singapore",
+});
+&nbsp;
+export interface LazadaPacked { shipper?: string; shipper_order_id?: string; shipper_status: string }
+&nbsp;
+const BTN = "font-montserrat font-semibold text-xs px-4 py-2 rounded-lg transition-opacity hover:opacity-80 disabled:opacity-50";
+&nbsp;
+// The AWB is printed from the packing panel's step 3 (lib/admin/label-step.ts), after
+// Confirm packing and the documents — not from here (Mukesh 2026-11-28).
+export default function LazadaShipPanel({ orderId, onPacked, shipHold = null }: {
+  orderId: string;
+  onPacked: (p: LazadaPacked) =&gt; void;
+  /** Cancelled / cancel requested (lib/shipping/ship-hold.ts): Arrange + Ready to ship disabled. */
+  shipHold?: string | null;
+}) {
+  const [pkg, setPkg] = useState&lt;LazadaPackage | null | undefined&gt;(undefined);
+  const [busy, setBusy] = useState&lt;"pack" | "rts" | null&gt;(null);
+  const [msg, setMsg] = useState&lt;{ ok: boolean; text: string } | null&gt;(null);
+&nbsp;
+  const load = useCallback(async (signal?: AbortSignal) =&gt; {
+    try {
+      const r = await fetch(`/api/admin/marketplace/lazada/fulfil/${orderId}`, { cache: "no-store", signal });
+      <span class="missing-if-branch" title="else path not taken" >E</span>if (r.ok) setPkg((await r.json()).lazada ?? <span class="branch-1 cbranch-no" title="branch not covered" >null)</span>;
+    } catch (e) {
+<span class="cstat-no" title="statement not covered" >      if ((e as Error).name !== "AbortError") <span class="cstat-no" title="statement not covered" >setPkg(null);</span></span>
+    }
+  }, [orderId]);
+  useEffect(() =&gt; { const c = new AbortController(); load(c.signal); return () =&gt; c.abort(); }, [load]);
+&nbsp;
+  const act = <span class="fstat-no" title="function not covered" >async (a</span>ction: "pack" | "rts") =&gt; {
+<span class="cstat-no" title="statement not covered" >    if (action === "pack" &amp;&amp; !confirm("Arrange shipment on Lazada now?\n\nLazada assigns the carrier and tracking number (the buyer is NOT told it has shipped yet). Then pack the bars and print the AWB.")) <span class="cstat-no" title="statement not covered" >return;</span></span>
+<span class="cstat-no" title="statement not covered" >    if (action === "rts" &amp;&amp; !confirm("Leaving to drop the parcel off?\n\nLazada tells the buyer \"Order has been shipped\" and passes the tracking number to SingPost. It takes about 10 minutes to reach them, so tap this about 15 minutes before you get to the counter.")) <span class="cstat-no" title="statement not covered" >return;</span></span>
+<span class="cstat-no" title="statement not covered" >    setBusy(action); <span class="cstat-no" title="statement not covered" >s</span>etMsg(null);</span>
+<span class="cstat-no" title="statement not covered" >    try {</span>
+      const r = <span class="cstat-no" title="statement not covered" >await fetch(`/api/admin/marketplace/lazada/fulfil/${orderId}`, {</span>
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action }),
+      });
+      const j = <span class="cstat-no" title="statement not covered" >await r.json().<span class="fstat-no" title="function not covered" >catch(() =&gt; (<span class="cstat-no" title="statement not covered" >{</span>}))</span>;</span>
+<span class="cstat-no" title="statement not covered" >      if (!r.ok) { <span class="cstat-no" title="statement not covered" >setMsg({ ok: false, text: j.error ?? "Lazada refused" }); <span class="cstat-no" title="statement not covered" >a</span>wait load(); <span class="cstat-no" title="statement not covered" >r</span>eturn; }</span></span>
+<span class="cstat-no" title="statement not covered" >      if (action === "pack") {</span>
+<span class="cstat-no" title="statement not covered" >        onPacked({ shipper: j.shipmentProvider ?? undefined, shipper_order_id: j.trackingNumber ?? undefined, shipper_status: "booked" });</span>
+<span class="cstat-no" title="statement not covered" >        setMsg({ ok: true, text: `Arranged — ${j.shipmentProvider ?? "carrier"} ${j.trackingNumber ?? "(tracking number follows)"}. Pack the bars, print the AWB, then tap Ready to ship about 15 minutes before you reach the counter (Lazada passes the tracking number to SingPost about 10 minutes later).` });</span>
+      } else {
+<span class="cstat-no" title="statement not covered" >        setMsg({ ok: true, text: "Ready to ship sent — SingPost has the tracking number in about 10 minutes; drop the parcel off after that." });</span>
+      }
+<span class="cstat-no" title="statement not covered" >      await load();</span>
+    } catch {
+<span class="cstat-no" title="statement not covered" >      setMsg({ ok: false, text: "Network error" });</span>
+    } finally {
+<span class="cstat-no" title="statement not covered" >      setBusy(null);</span>
+    }
+  };
+&nbsp;
+  if (pkg === undefined) return null;
+  return (
+    &lt;div className="rounded-lg p-3 mb-3 font-montserrat" style={{ border: "1px solid var(--color-rule)" }}&gt;
+      &lt;p className="text-[11px] uppercase tracking-wider mb-1.5" style={{ color: "var(--color-muted)" }}&gt;Lazada shipping&lt;/p&gt;
+      &lt;p className="text-xs mb-2" style={{ color: "var(--color-muted)" }}&gt;
+        {pkg?.package_id
+          ? &lt;&gt;Package &lt;span style={{ color: "var(--color-offwhite)" }}&gt;{pkg.package_id}&lt;/span&gt;
+              {pkg.tracking_number &amp;&amp; &lt;&gt; · {pkg.shipment_provider ?? <span class="branch-1 cbranch-no" title="branch not covered" >"carrier"} </span>&lt;span style={{ color: "var(--color-offwhite)" }}&gt;{pkg.tracking_number}&lt;/span&gt;&lt;/&gt;}
+              {pkg.rts_at ? ` · ready to ship ${sgtWhen(pkg.rts_at)}` : ""}&lt;/&gt;
+          : <span class="branch-1 cbranch-no" title="branch not covered" >"Not arranged on Lazada yet."}</span>
+      &lt;/p&gt;
+      {pkg &amp;&amp; (pkg.ship_by || (pkg.packed_at &amp;&amp; !pkg.rts_at)) &amp;&amp; (
+        &lt;p className="text-xs mb-2" style={{ color: "var(--color-muted)" }}&gt;
+          {pkg.ship_by &amp;&amp; &lt;&gt;Lazada ship-by &lt;span style={{ color: "var(--color-offwhite)" }}&gt;{sgtWhen(pkg.ship_by)}&lt;/span&gt;&lt;/&gt;}
+          {pkg.ship_by &amp;&amp; pkg.packed_at &amp;&amp; !pkg.rts_at &amp;&amp; " · "}
+          {pkg.packed_at &amp;&amp; !pkg.rts_at &amp;&amp; &lt;&gt;if not tapped, Ready to ship goes automatically &lt;span style={{ color: "var(--color-offwhite)" }}&gt;{sgtWhen(rtsDueAt(pkg.packed_at, pkg.ship_by ?? null).toISOString())}&lt;/span&gt;&lt;/&gt;}
+        &lt;/p&gt;
+      )}
+      {pkg?.fulfil_error &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;p className="text-xs mb-2" style={{ color: "#C77D2E" }}&gt;Last Lazada reply: {pkg.fulfil_error}&lt;/p&gt;}</span>
+      {!pkg?.package_id &amp;&amp; (
+<span class="branch-1 cbranch-no" title="branch not covered" >        &lt;p className="text-xs mb-2" style={{ color: "var(--color-muted)" }}&gt;</span>
+          Everything happens here, not in Lazada Seller Center: Arrange shipment → pack the bars below (Confirm packing → documents → AWB) → tap Ready to ship about 15 minutes before you reach the counter (Lazada passes the tracking number to SingPost about 10 minutes later).
+        &lt;/p&gt;
+      )}
+      &lt;div className="flex flex-wrap gap-2"&gt;
+        {!pkg?.package_id &amp;&amp; (
+<span class="branch-1 cbranch-no" title="branch not covered" >          &lt;button <span class="fstat-no" title="function not covered" >onClick={() =&gt; <span class="cstat-no" title="statement not covered" >a</span>ct("pack")} d</span>isabled={busy !== null || !!shipHold} title={shipHold ?? undefined}</span>
+            className={BTN} style={{ backgroundColor: "var(--color-gold)", color: "var(--color-bg)" }}&gt;
+            {busy === "pack" ? "Arranging…" : "Arrange shipment"}
+          &lt;/button&gt;
+        )}
+        {pkg?.package_id &amp;&amp; !pkg.rts_at &amp;&amp; (
+          &lt;button <span class="fstat-no" title="function not covered" >onClick={() =&gt; <span class="cstat-no" title="statement not covered" >a</span>ct("rts")} d</span>isabled={busy !== null || !!shipHold} title={shipHold ?? undefined}
+            className={BTN} style={{ backgroundColor: "var(--color-gold)", color: "var(--color-bg)" }}&gt;
+            {busy === "rts" ? <span class="branch-0 cbranch-no" title="branch not covered" >"Saving…" : "</span>Ready to ship — leaving to drop off"}
+          &lt;/button&gt;
+        )}
+      &lt;/div&gt;
+      {msg &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;p className="text-xs mt-2" style={{ color: msg.ok ? "var(--color-success)" : "#C77D2E" }}&gt;{msg.text}&lt;/p&gt;}</span>
+    &lt;/div&gt;
+  );
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-06T11:18:06.546Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    
