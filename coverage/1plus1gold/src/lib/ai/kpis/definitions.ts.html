@@ -1,0 +1,382 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/ai/kpis/definitions.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/ai/kpis</a> definitions.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>15/15</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">75% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>3/4</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>6/6</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>10/10</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">78x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">66x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">35970x</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * KPI definitions — one per capability-card KPI, for the agents whose KPIs were rewritten as measurable
+ * on 12-12 (the 11 operator agents, sales_analyst, stonex_stock_watch, market_analyst,
+ * platform_housekeeping, tiktok_connection). `text` is the card's KPI verbatim, so a reworded card and
+ * a stale definition cannot drift apart (kpi-report.test.ts). A KPI that is not computed yet says why
+ * (`not_measured`) — the report shows it, rather than leaving it out.
+ */
+import { OPERATOR_AGENTS, OPERATOR_KPIS } from "@/lib/admin/operator-agents";
+import type { Measure } from "./measures";
+import { AGENT_KPI_DEFINITIONS } from "./definitions-agents";
+&nbsp;
+import type { KpiTarget } from "./format";
+export type { KpiTarget } from "./format";
+&nbsp;
+export interface KpiDefinition {
+  agent:   string;
+  /** The KPI exactly as the capability card states it. */
+  text:    string;
+  measure: Measure;
+  /** null while a KPI has no target yet (a baseline month). */
+  target:  KpiTarget | null;
+  /** How the target reads when the measure cannot say (a not-yet-measured ratio). */
+  unit?:   "ratio" | "count";
+}
+&nbsp;
+const atMost  = (value: number): KpiTarget =&gt; ({ op: "&lt;=", value });
+const atLeast = (value: number): KpiTarget =&gt; ({ op: "&gt;=", value });
+&nbsp;
+/** Each operator agent's own (third) KPI: how it is measured. */
+const OPERATOR_OWN: Record&lt;string, { measure: Measure; target: KpiTarget }&gt; = {
+  ops_sales:       { measure: { kind: "backlog", query: "external_sales_by_hand_30d" }, target: atMost(0) },
+  ops_buyback:     { measure: { kind: "open_cards_older_than", agent: "buyback_payout_reviewer", olderThanDays: 2 }, target: atMost(0) },
+  ops_catalogue:   { measure: { kind: "open_cards_older_than", agent: ["pricing_reviewer", "market_analyst"], olderThanDays: 1, statuses: ["approved"] }, target: atMost(0) },
+  ops_procurement: { measure: { kind: "backlog", query: "po_past_delivery_date" }, target: atMost(0) },
+  ops_inventory:   { measure: { kind: "cards_filed", agent: "inventory_fulfilment", days: 7, summaryLike: "%short of gold%" }, target: atMost(0) },
+  ops_dispatch:    { measure: { kind: "cards_filed", agent: "shipping_monitor", days: 7, summaryLike: "%not booked%" }, target: atMost(0) },
+  ops_finance:     { measure: { kind: "backlog", query: "payout_difference_7d" }, target: atMost(0) },
+  ops_vault:       { measure: { kind: "backlog", query: "custody_unaudited_after_7th" }, target: atMost(0) },
+  ops_marketing:   { measure: { kind: "backlog", query: "product_updates_logged_late_30d" }, target: atMost(0) },
+  ops_compliance:  { measure: { kind: "backlog", query: "compliance_backlog_3d" }, target: atMost(0) },
+  ops_platform:    { measure: { kind: "crons_overdue" }, target: atMost(0) },
+};
+&nbsp;
+const operatorKpis: KpiDefinition[] = OPERATOR_AGENTS.flatMap((a) =&gt; {
+  const own = a.kpis.find((k) =&gt; !(OPERATOR_KPIS as readonly string[]).includes(k));
+  const o = OPERATOR_OWN[a.name];
+  return [
+    { agent: a.name, text: OPERATOR_KPIS[0], measure: { kind: "operator_refused_ratio", agent: a.name, days: 7 }, target: atMost(0) },
+    { agent: a.name, text: OPERATOR_KPIS[1], measure: { kind: "denied_ratio", agent: a.name, days: 30 }, target: atMost(0.1) },
+    ...(own &amp;&amp; o ? [{ agent: a.name, text: own, measure: o.measure, target: o.target }] : <span class="branch-1 cbranch-no" title="branch not covered" >[]),</span>
+  ];
+});
+&nbsp;
+export const KPI_DEFINITIONS: readonly KpiDefinition[] = [
+  ...operatorKpis,
+  // sales_analyst
+  { agent: "sales_analyst", text: "Gap cards decided within 3 days ÷ gap cards filed, per month (agent_decisions, agent_name = sales_analyst) — target ≥ 90 %",
+    measure: { kind: "decided_within_ratio", agent: "sales_analyst", days: 30, withinDays: 3, entityType: "sales_demand_gap" }, target: atLeast(0.9) },
+  { agent: "sales_analyst", text: "Gap cards approved ÷ gap cards decided, per month (agent_decisions status) — target ≥ 50 %; below it the gap rule is too loose",
+    measure: { kind: "approved_ratio", agent: "sales_analyst", days: 30, entityType: "sales_demand_gap" }, target: atLeast(0.5) },
+  { agent: "sales_analyst", text: "Notify-me alerts followed by an order for that product within 7 days ÷ alerts sent, per month (stock_alerts.notified_at → orders) — January 2027 sets the baseline, then the target",
+    measure: { kind: "notify_conversion_ratio", days: 30 }, target: null, unit: "ratio" },
+  // stonex_stock_watch — a missed weekday read files one stonex_read_slot card, so "reads on time = 100 %"
+  // is measured as "missed-read cards this week = 0".
+  { agent: "stonex_stock_watch", text: "Weekday StoneX reads in by 14:00 and by 19:00 SGT ÷ reads due, per week (supplier_stock_reads.read_at, holidays excluded) — target 100 %",
+    measure: { kind: "cards_filed", agent: "stonex_stock_watch", days: 7, entityType: "stonex_read_slot" }, target: atMost(0) },
+  { agent: "stonex_stock_watch", text: "StoneX products with stock left unlinked more than 5 working days (its unlisted-product cards still open) — target 0",
+    measure: { kind: "open_cards_older_than", agent: "stonex_stock_watch", olderThanDays: 7, entityType: "stonex_unlisted" }, target: atMost(0) },
+  { agent: "stonex_stock_watch", text: "Bulk-clearance cards confirmed ÷ bulk-clearance cards decided, per month (agent_decisions) — target ≥ 70 %",
+    measure: { kind: "approved_ratio", agent: "stonex_stock_watch", days: 30, entityType: "stonex_bulk_suspect" }, target: atLeast(0.7) },
+  // market_analyst — its decisions are PER LINE inside the weekly card (lineDecisions), not card status.
+  { agent: "market_analyst", text: "Brief lines decided within 5 days of the brief ÷ lines filed, per week (lineDecisions on its card) — target 100 %",
+    measure: { kind: "brief_lines_decided_within_ratio", days: 28, withinDays: 5 }, target: atLeast(1) },
+  { agent: "market_analyst", text: "Brief lines approved ÷ lines decided, rolling 4 weeks (agent_decisions lineDecisions) — target ≥ 60 %",
+    measure: { kind: "brief_lines_approved_ratio", days: 28 }, target: atLeast(0.6) },
+  { agent: "market_analyst", text: "Products opened on its proposal 30+ days ago that sold nothing in their first 30 days (lineDecisions open:* → order_items) — target 0; each is re-proposed (hide or keep) in the next brief",
+    measure: { kind: "opened_products_unsold_30d" }, target: atMost(0) },
+  // platform_housekeeping
+  { agent: "platform_housekeeping", text: "Hours of the last 24 with a successful db-backup heartbeat (cron_runs, cron_name db-backup, status ok) — target 24",
+    measure: { kind: "cron_ok_hours", cron: "db-backup", hours: 24 }, target: atLeast(24) },
+  { agent: "platform_housekeeping", text: "Days of the last 30 with a successful order-creation-canary run (cron_runs) — target 30",
+    measure: { kind: "cron_ok_days", cron: "order-creation-canary", days: 30 }, target: atLeast(30) },
+  { agent: "platform_housekeeping", text: "Its crons overdue against their own schedule at the daily ops summary (lib/cron-health, agent_crons) — target 0",
+    measure: { kind: "crons_overdue", agent: "platform_housekeeping" }, target: atMost(0) },
+  { agent: "platform_housekeeping", text: "Days a persona version went past its 30-day review (its persona-review card open time, agent_decisions) — target 0",
+    measure: { kind: "open_cards_older_than", agent: "platform_housekeeping", olderThanDays: 0, entityType: "persona_review", statuses: ["proposed"] }, target: atMost(0) },
+  // tiktok_connection
+  { agent: "tiktok_connection", text: "Days of the last 30 with every tiktok-token-refresh run ok (cron_runs) — target 30",
+    measure: { kind: "cron_ok_days", cron: "tiktok-token-refresh", days: 30 }, target: atLeast(30) },
+  { agent: "tiktok_connection", text: "Hours the token was expired, per month (its escalate card open time) — target 0",
+    measure: { kind: "open_cards_older_than", agent: "tiktok_connection", olderThanDays: 0, statuses: ["proposed"] }, target: atMost(0) },
+  { agent: "tiktok_connection", text: "Reconnects done before the yearly end (approve card decided before expiry) — target 100 %",
+    measure: { kind: "not_measured", reason: "the yearly reconnect has not come round yet (first due 2027)" }, target: atLeast(1), unit: "ratio" },
+];
+&nbsp;
+/** Every definition: the first 16 agents above, the other 56 in definitions-agents.ts. */
+export const ALL_KPI_DEFINITIONS: readonly KpiDefinition[] = [...KPI_DEFINITIONS, ...AGENT_KPI_DEFINITIONS];
+&nbsp;
+export const kpisFor = (agent: string) =&gt; ALL_KPI_DEFINITIONS.filter((k) =&gt; k.agent === agent);
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../../sorter.js"></script>
+        <script src="../../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

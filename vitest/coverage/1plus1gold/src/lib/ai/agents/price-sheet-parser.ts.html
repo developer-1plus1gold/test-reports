@@ -1,0 +1,505 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/ai/agents/price-sheet-parser.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/ai/agents</a> price-sheet-parser.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>0/21</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/16</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/3</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>0/19</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * price_sheet_parser — vision extractor for wholesale/competitor price sheets.
+ *
+ * Takes an uploaded price sheet (MTB supplier PDF today; competitor PDF/CSV
+ * later) and returns every GOLD product line, CLASSIFIED so the deterministic
+ * pricing kernel (src/lib/pricing/landed-cost.ts) can compute landed cost — the
+ * agent never does money math (mirrors po_ingestion: extraction layer only).
+ *
+ * The critical classification it must get right (the brief's caveat):
+ *   - name has a GRAM weight  → unit_kind 'per_piece', weight_grams = that gram
+ *     count (multigram "12x1g" → weight_grams = 12).
+ *   - name has an OZ weight    → unit_kind 'per_oz',    weight_grams = oz × 31.1035.
+ *   - the ASK is a PERCENT (e.g. 103.15%) → unit_kind 'percent', ask_kind 'percent',
+ *     ask_value = 103.15 — REGARDLESS of gram/oz (percent is always % of spot/oz).
+ *   - the ASK is a DOLLAR amount → ask_kind 'dollar', ask_value = the number.
+ *   - no ask → ask_kind 'none'.
+ *
+ * Capability card: supabase/migrations/20260613c_register_price_sheet_parser.sql
+ */
+&nbsp;
+import { BaseAgent } from "../base-agent";
+import type { ModelTier } from "../registry";
+&nbsp;
+export type ParsedUnitKind = "per_piece" | "per_oz" | "percent";
+export type ParsedAskKind = "dollar" | "percent" | "none";
+export type ParsedAvailability = "live" | "limited" | "out" | "na";
+&nbsp;
+export interface ParsedSupplierLine {
+  category:     string;        // section header, e.g. "PAMP Gold Bars (Mint Fresh)"
+  product_name: string;        // raw line label
+  refinery:     string | null; // PAMP / Perth / RCM / US Mint / ... (best guess, else null)
+  weight_grams: number | null; // canonical grams (oz × 31.1035; multigram = count)
+  weight_label: string;        // "1 gram", "1 oz", "12x1 gram"
+  unit_kind:    ParsedUnitKind;
+  ask_kind:     ParsedAskKind;
+  ask_value:    number | null; // $ amount OR percent (e.g. 103.15); null if none
+  bid_value:    number | null;
+  availability: ParsedAvailability;
+  notes:        string | null; // "per bar", "per coin", etc.
+  confidence:   "high" | "low";
+}
+&nbsp;
+export interface ParsedPriceSheet {
+  /** Sheet date as printed (ISO yyyy-mm-dd) or null if not visible. */
+  sheet_date: string | null;
+  lines:      ParsedSupplierLine[];
+  /** 1-line flags for human attention (footnote changes, ambiguous lines, …). */
+  notes:      string[];
+}
+&nbsp;
+export class PriceSheetParserAgent extends BaseAgent {
+  readonly name = <span class="cstat-no" title="statement not covered" >"price_sheet_parser";</span>
+  // 'reasoning' (Sonnet). A FULL gold section (~130 lines) overflows the 8192-token
+  // output cap mid-array, so the route parses ONE PAGE PER CALL (page-scoped) and
+  // merges — each page (~60 lines) fits comfortably and is fast. (Opus one-shot was
+  // 125s + still truncated at 16k tokens — not viable for an HTTP request.)
+  readonly tier: ModelTier = <span class="cstat-no" title="statement not covered" >"reasoning";</span>
+&nbsp;
+<span class="fstat-no" title="function not covered" >  getRole(): string {</span>
+<span class="cstat-no" title="statement not covered" >    return `You extract structured GOLD pricing from wholesale precious-metals price sheets (e.g. MTB Metals daily indications).</span>
+&nbsp;
+Output ONE JSON object matching ParsedPriceSheet — no markdown, no preamble, no trailing prose. Use COMPACT JSON (no extra whitespace).
+&nbsp;
+Scope: extract GOLD products ONLY (gold bars, gold coins, gold multigram). SKIP silver, platinum, and palladium entirely.
+&nbsp;
+For EACH gold line in the sheet, emit one entry with:
+- category: the section header it sits under (e.g. "PAMP Gold Bars (Mint Fresh)", "US Mint Gold").
+- product_name: the row label verbatim (drop a trailing "→").
+- refinery: best guess from the name/section (PAMP, Perth Mint, Royal Canadian Mint, US Mint, British Royal Mint, Austrian Mint, South African Mint, China Mint, LBMA, etc.) or null.
+- weight_label: the weight token from the name ("1 gram", "10 gram", "1 oz", "1/2 oz", "12x1 gram", "1 kilo").
+- weight_grams: convert to grams. Gram bars → the gram number. Oz items → oz × 31.1035 (1/2 oz = 15.55175, 1/4 oz = 7.775875, 1/10 oz = 3.11035, 1/20 oz = 1.555175). "1 kilo" = 1000. Multigram "12x1 gram" → 12, "25x1 gram" → 25. If you cannot determine grams, null + confidence "low".
+&nbsp;
+CLASSIFICATION (critical — get this exactly right):
+- unit_kind:
+    • If the ASK is a PERCENTAGE (e.g. "103.15%") → "percent" (regardless of gram/oz).
+    • Else if the weight is in OUNCES → "per_oz".
+    • Else (weight in grams) → "per_piece".
+- ask_kind: "percent" if the ask is a %, "dollar" if a $ amount, "none" if blank/N/A/no ask.
+- ask_value: the number only — 13 for "$13.00", 103.15 for "103.15%". null if ask_kind "none".
+- bid_value: the BID number if present (can be negative, e.g. -$25.00), else null. We price off ASK; bid is informational.
+- availability: "live" (Live), "limited" (Limited), "out" (Out), "na" (N/A or blank with no ask).
+- notes: short, e.g. "per bar", "per coin", "per set" if the sheet marks it; else null.
+- confidence: "low" if the weight/units/ask were ambiguous; else "high".
+&nbsp;
+sheet_date: the "Pricing Indications - M/D/YYYY" date as ISO yyyy-mm-dd, or null.
+notes[]: flag anything unusual — a changed footnote, an unclear line, a product whose unit convention you were unsure about.
+&nbsp;
+If the document is not a price sheet or is unreadable, return { sheet_date: null, lines: [], notes: ["&lt;why&gt;"] }.`;
+  }
+&nbsp;
+  /**
+   * @param fileBase64 raw base64 (no data: prefix)
+   * @param mimeType   'application/pdf' | 'image/png' | 'image/jpeg' | 'image/webp'
+   * @param opts.page  1-based page to scope extraction to (keeps output under the
+   *                   8192-token cap). Omit for single-page images.
+   * @param opts.hint  optional operator hint
+   */
+  async <span class="fstat-no" title="function not covered" >parse(</span>
+    fileBase64: string,
+    mimeType: string,
+    opts?: { page?: number; hint?: string },
+  ): Promise&lt;ParsedPriceSheet&gt; {
+    const isPdf = <span class="cstat-no" title="statement not covered" >mimeType === "application/pdf";</span>
+    const blockType: "image" | "document" = <span class="cstat-no" title="statement not covered" >isPdf ? "document" : "image";</span>
+    const userContent: Array&lt;
+      | { type: "text"; text: string }
+      | { type: "image";    source: { type: "base64"; media_type: string; data: string } }
+      | { type: "document"; source: { type: "base64"; media_type: string; data: string } }
+    &gt; = <span class="cstat-no" title="statement not covered" >[</span>
+      { type: blockType, source: { type: "base64", media_type: mimeType, data: fileBase64 } },
+    ];
+<span class="cstat-no" title="statement not covered" >    if (opts?.hint) <span class="cstat-no" title="statement not covered" >userContent.push({ type: "text", text: `Operator hint: ${opts.hint}` });</span></span>
+    const scope = <span class="cstat-no" title="statement not covered" >opts?.page</span>
+      ? `Extract the GOLD lines that appear on PAGE ${opts.page} of the document ONLY. Ignore every other page. If page ${opts.page} has no gold products, return an empty lines array.`
+      : "Extract all GOLD lines.";
+<span class="cstat-no" title="statement not covered" >    userContent.push({ type: "text", text: `${scope} Return the JSON object only.` });</span>
+&nbsp;
+    const result = <span class="cstat-no" title="statement not covered" >await this.runInference({</span>
+      messages: [{ role: "user", content: userContent }],
+      maxTokens: 8000, // one page of gold (~60 lines) fits well under the Sonnet cap
+    });
+&nbsp;
+<span class="cstat-no" title="statement not covered" >    return parseJsonOrThrow&lt;ParsedPriceSheet&gt;(result.text);</span>
+  }
+}
+&nbsp;
+/** Strip ```json fences then JSON.parse (mirrors po-ingestion / capability-audit). */
+function <span class="fstat-no" title="function not covered" >parseJsonOrThrow&lt;T&gt;(t</span>ext: string): T {
+  let stripped = <span class="cstat-no" title="statement not covered" >text.trim();</span>
+<span class="cstat-no" title="statement not covered" >  if (stripped.startsWith("```")) {</span>
+<span class="cstat-no" title="statement not covered" >    stripped = stripped.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();</span>
+  }
+  // Be tolerant of any leading/trailing prose around the JSON object.
+  const first = <span class="cstat-no" title="statement not covered" >stripped.indexOf("{");</span>
+  const last = <span class="cstat-no" title="statement not covered" >stripped.lastIndexOf("}");</span>
+<span class="cstat-no" title="statement not covered" >  if (first &gt; 0 || last &lt; stripped.length - 1) {</span>
+<span class="cstat-no" title="statement not covered" >    if (first &gt;= 0 &amp;&amp; last &gt; first) <span class="cstat-no" title="statement not covered" >stripped = stripped.slice(first, last + 1);</span></span>
+  }
+<span class="cstat-no" title="statement not covered" >  return JSON.parse(stripped) as T;</span>
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../../sorter.js"></script>
+        <script src="../../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

@@ -1,0 +1,715 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/components/admin/pricing/StoneXStockPanel.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/components/admin/pricing</a> StoneXStockPanel.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">15.05% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>14/93</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/94</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/22</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">21.21% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>14/66</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">"use client";
+&nbsp;
+/**
+ * Premiums &amp; Stock → StoneX tab (Mukesh 2026-12-07). Read-only: StoneX Singapore's latest stock
+ * read, one line per product we link to a StoneX bar, beside what the bar costs us.
+ * Data: GET /api/admin/pricing/suppliers/stock-reads?supplier=stonex&amp;view=products
+ * (rows shaped by lib/admin/stonex-stock-view.ts). The reads arrive from the phone capture
+ * (/api/capture/stonex; the OneDrive task was switched off 12-10); nothing is typed here.
+ */
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { Loader2 } from "lucide-react";
+import { FilterBar, singleOf, textMatches } from "@/components/admin/FilterBar";
+import { compareBy, shopVisibleSection, SHOP_VISIBLE_DEFAULT, SortChips, useTableSort, weightFilterMatch, weightSection } from "@/components/admin/pricing/kit";
+import type { StonexGroup, StonexStockRow } from "@/lib/admin/stonex-stock-view";
+import { DATED_PROMISE_MAX_DAYS, PRESALE_MAX_DAYS, shopPromise } from "@/lib/supply/supply-state";
+&nbsp;
+const GOLD = "var(--color-gold)";
+const TEXT = "var(--color-offwhite)";
+const MUTED = "var(--color-muted)";
+const RULE = "var(--color-rule)";
+const SUCCESS = "var(--color-success)";
+const DANGER = "#EF4444";
+const AMBER = "#E0A33A";
+&nbsp;
+interface Payload {
+  supplier: string;
+  readAt: string | null;
+  readCurrent: boolean;
+  spotStale: boolean;
+  rows: StonexStockRow[];
+  unmatched: string[];
+}
+&nbsp;
+const ROW_GRID = "md:grid-cols-[minmax(0,1fr)_170px_110px_80px_80px_110px_92px]";
+&nbsp;
+const <span class="fstat-no" title="function not covered" >money = (n</span>: number | null) =&gt; (<span class="cstat-no" title="statement not covered" >n == null ? "—" : `S$${n.toLocaleString("en-SG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`);</span>
+const <span class="fstat-no" title="function not covered" >sgtTime = (i</span>so: string) =&gt; <span class="cstat-no" title="statement not covered" >new Date(iso).toLocaleString("en-SG", { timeZone: "Asia/Singapore", weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false });</span>
+const <span class="fstat-no" title="function not covered" >sgtDate = (y</span>md: string) =&gt; <span class="cstat-no" title="statement not covered" >new Date(`${ymd}T00:00:00+08:00`).toLocaleDateString("en-SG", { timeZone: "Asia/Singapore", weekday: "short", day: "numeric", month: "short" });</span>
+&nbsp;
+const GROUP_LABEL: Record&lt;StonexGroup, string&gt; = { ready: "Ready 1–2 days", later: "Later window", sold_out: "Sold out", not_listed: "Not on the read" };
+const GROUP_TONE: Record&lt;StonexGroup, string&gt; = { ready: SUCCESS, later: AMBER, sold_out: DANGER, not_listed: MUTED };
+&nbsp;
+/** "Ready 25 · 3–6d 140" — only the windows that hold pieces. */
+function <span class="fstat-no" title="function not covered" >windows(r</span>: StonexStockRow): string {
+  const s = <span class="cstat-no" title="statement not covered" >r.stock;</span>
+<span class="cstat-no" title="statement not covered" >  if (!s) <span class="cstat-no" title="statement not covered" >return "Not on the read";</span></span>
+<span class="cstat-no" title="statement not covered" >  if (s.soldOut || s.totalPcs === 0) <span class="cstat-no" title="statement not covered" >return "Sold out";</span></span>
+  const parts: string[] = <span class="cstat-no" title="statement not covered" >[];</span>
+<span class="cstat-no" title="statement not covered" >  if (s.readyPcs) <span class="cstat-no" title="statement not covered" >parts.push(`Ready ${s.readyPcs}`);</span></span>
+<span class="cstat-no" title="statement not covered" >  if (s.d23Pcs) <span class="cstat-no" title="statement not covered" >parts.push(`2–3d ${s.d23Pcs}`);</span></span>
+<span class="cstat-no" title="statement not covered" >  if (s.d36Pcs) <span class="cstat-no" title="statement not covered" >parts.push(`3–6d ${s.d36Pcs}`);</span></span>
+<span class="cstat-no" title="statement not covered" >  if (s.d7PlusPcs) <span class="cstat-no" title="statement not covered" >parts.push(`7+d ${s.d7PlusPcs}`);</span></span>
+  const inWindows = <span class="cstat-no" title="statement not covered" >s.readyPcs + s.d23Pcs + s.d36Pcs + s.d7PlusPcs;</span>
+<span class="cstat-no" title="statement not covered" >  if (inWindows &lt; s.totalPcs) <span class="cstat-no" title="statement not covered" >parts.push(`other ${s.totalPcs - inWindows}`);</span></span>
+<span class="cstat-no" title="statement not covered" >  return parts.join(" · ");</span>
+}
+&nbsp;
+export function <span class="fstat-no" title="function not covered" >StoneXStockPanel() {</span>
+  const router = <span class="cstat-no" title="statement not covered" >useRouter()</span>;
+  const [data, setData] = <span class="cstat-no" title="statement not covered" >useState&lt;Payload | null&gt;(null);</span>
+  const [error, setError] = <span class="cstat-no" title="statement not covered" >useState&lt;string | null&gt;(null);</span>
+&nbsp;
+<span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >  useEffect(() =&gt; {</span></span>
+    const ctrl = <span class="cstat-no" title="statement not covered" >new AbortController();</span>
+<span class="cstat-no" title="statement not covered" >    (<span class="fstat-no" title="function not covered" >async () =&gt; {</span></span>
+<span class="cstat-no" title="statement not covered" >      try {</span>
+        const res = <span class="cstat-no" title="statement not covered" >await fetch("/api/admin/pricing/suppliers/stock-reads?supplier=stonex&amp;view=products", { signal: ctrl.signal });</span>
+<span class="cstat-no" title="statement not covered" >        if (res.status === 401) { <span class="cstat-no" title="statement not covered" >router.replace("/admin"); <span class="cstat-no" title="statement not covered" >r</span>eturn; }</span></span>
+<span class="cstat-no" title="statement not covered" >        if (!res.ok) <span class="cstat-no" title="statement not covered" >throw new Error((await res.json().<span class="fstat-no" title="function not covered" >catch(() =&gt; (<span class="cstat-no" title="statement not covered" >{</span>}))</span>).error ?? "load_failed");</span></span>
+<span class="cstat-no" title="statement not covered" >        setData(await res.json());</span>
+      } catch (e) {
+<span class="cstat-no" title="statement not covered" >        if ((e as Error).name !== "AbortError") <span class="cstat-no" title="statement not covered" >setError((e as Error).message);</span></span>
+      }
+    })();
+<span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >    return () =&gt; <span class="cstat-no" title="statement not covered" >c</span>trl.abort();</span></span>
+  }, [router]);
+&nbsp;
+  const [group, setGroup] = <span class="cstat-no" title="statement not covered" >useState&lt;"all" | StonexGroup&gt;("all");</span>
+  const [shopVisibleOnly, setShopVisibleOnly] = <span class="cstat-no" title="statement not covered" >useState(SHOP_VISIBLE_DEFAULT);</span>
+  const [fWeights, setFWeights] = <span class="cstat-no" title="statement not covered" >useState&lt;Set&lt;string&gt;&gt;(new Set());</span>
+  const [query, setQuery] = <span class="cstat-no" title="statement not covered" >useState("");</span>
+  const { sortBy, sortDir, toggle } = <span class="cstat-no" title="statement not covered" >useTableSort&lt;"grams" | "label" | "cost"&gt;("grams");</span>
+&nbsp;
+  const inScope = <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >useCallback((<span class="cstat-no" title="statement not covered" >r</span>: StonexStockRow) =&gt;</span></span>
+    (!shopVisibleOnly || r.shopVisible) &amp;&amp; (fWeights.size === 0 || [...fWeights].some((f) =&gt; weightFilterMatch(f, r.grams))),
+  [shopVisibleOnly, fWeights]);
+  const rows = <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >useMemo(() =&gt; <span class="cstat-no" title="statement not covered" >d</span>ata?.rows ?? [], [</span>data]);</span>
+  const counts = <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >useMemo(() =&gt; {</span></span>
+    const c: Record&lt;StonexGroup, number&gt; = <span class="cstat-no" title="statement not covered" >{ ready: 0, later: 0, sold_out: 0, not_listed: 0 };</span>
+<span class="cstat-no" title="statement not covered" >    for (const r of rows) <span class="cstat-no" title="statement not covered" >if (inScope(r)) <span class="cstat-no" title="statement not covered" >c[r.group]++;</span></span></span>
+<span class="cstat-no" title="statement not covered" >    return c;</span>
+  }, [rows, inScope]);
+  const visible = <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >useMemo(() =&gt; {</span></span>
+    const list = <span class="cstat-no" title="statement not covered" >rows.<span class="fstat-no" title="function not covered" >filter((r</span>) =&gt; <span class="cstat-no" title="statement not covered" >inScope(r) &amp;&amp; (group === "all" || r.group === group) &amp;&amp; textMatches(query, [r.label]))</span>;</span>
+    const <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >key = (r</span>: StonexStockRow) =&gt; (<span class="cstat-no" title="statement not covered" >sortBy === "grams" ? r.grams : sortBy === "cost" ? r.costPerPieceSgd : r.label.toLowerCase());</span></span>
+<span class="cstat-no" title="statement not covered" >    return [...list].<span class="fstat-no" title="function not covered" >sort((a</span>, b) =&gt; <span class="cstat-no" title="statement not covered" >compareBy(a, b, key, sortDir))</span>;</span>
+  }, [rows, inScope, group, query, sortBy, sortDir]);
+&nbsp;
+<span class="cstat-no" title="statement not covered" >  if (error) <span class="cstat-no" title="statement not covered" >return &lt;p role="alert" className="text-xs" style={{ color: DANGER }}&gt;{error}&lt;/p&gt;;</span></span>
+<span class="cstat-no" title="statement not covered" >  if (!data) <span class="cstat-no" title="statement not covered" >return &lt;div className="flex items-center gap-2 text-sm" style={{ color: MUTED }}&gt;&lt;Loader2 size={14} className="animate-spin" /&gt; Loading…&lt;/div&gt;;</span></span>
+&nbsp;
+<span class="cstat-no" title="statement not covered" >  return (</span>
+    &lt;div&gt;
+      &lt;div className="flex items-start justify-between flex-wrap gap-3 mb-3"&gt;
+        &lt;div&gt;
+          &lt;p className="font-cinzel text-sm tracking-widest uppercase font-bold" style={{ color: GOLD }}&gt;{data.supplier} stock&lt;/p&gt;
+          &lt;p className="text-[11px] mt-0.5" style={{ color: MUTED }}&gt;
+            Singapore (Loomis) · read only — from your phone reads (Send StoneX stock), about 1 PM and 6 PM on weekdays
+          &lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div className="text-right text-[11px]"&gt;
+          &lt;p style={{ color: TEXT }}&gt;Latest read: {data.readAt ? sgtTime(data.readAt) : "none yet"}&lt;/p&gt;
+          &lt;p style={{ color: data.readCurrent ? SUCCESS : DANGER }}&gt;
+            {data.readCurrent ? "Current" : "Out of date — next day is assumed until a new read lands"}
+          &lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+&nbsp;
+      {data.unmatched.length &gt; 0 &amp;&amp; (
+        &lt;p className="text-[11px] mb-3" style={{ color: MUTED }} title={data.unmatched.join("\n")}&gt;
+          {data.unmatched.length} line{data.unmatched.length === 1 ? "" : "s"} on the read match no product of ours: {data.unmatched.slice(0, 3).join(" · ")}{data.unmatched.length &gt; 3 ? " …" : ""}
+        &lt;/p&gt;
+      )}
+&nbsp;
+      &lt;div className="space-y-2 mb-3"&gt;
+        &lt;FilterBar search={{ value: query, onChange: setQuery, placeholder: "Type to filter (product)" }} sections={[
+          { kind: "multi", key: "group", label: "Stock", keepOrder: true, inline: true,
+            ...singleOf(group, <span class="fstat-no" title="function not covered" >"all", (v</span>) =&gt; <span class="cstat-no" title="statement not covered" >setGroup(v as "all" | StonexGroup))</span>,
+            options: (Object.keys(GROUP_LABEL) as StonexGroup[]).<span class="fstat-no" title="function not covered" >map((g</span>) =&gt; (<span class="cstat-no" title="statement not covered" >{ value: g, label: GROUP_LABEL[g], count: counts[g], tone: GROUP_TONE[g] }))</span> },
+          shopVisibleSection(shopVisibleOnly, setShopVisibleOnly, rows.<span class="fstat-no" title="function not covered" >filter((r</span>) =&gt; <span class="cstat-no" title="statement not covered" >!r.shopVisible)</span>.length),
+          weightSection(fWeights, setFWeights, rows.<span class="fstat-no" title="function not covered" >map((r</span>) =&gt; <span class="cstat-no" title="statement not covered" >r.grams)</span>),
+        ]} /&gt;
+        &lt;SortChips options={[["grams", "Weight"], ["label", "Name"], ["cost", "Our cost"]] as const} sortBy={sortBy} sortDir={sortDir} onSort={toggle} /&gt;
+      &lt;/div&gt;
+&nbsp;
+      {visible.length === 0 ? (
+        &lt;p className="text-xs" style={{ color: MUTED }}&gt;{rows.length === 0 ? "No product is linked to a StoneX bar yet." : "No products match the filters."}&lt;/p&gt;
+      ) : (
+        &lt;div role="table" aria-label={`${data.supplier} stock and cost`}&gt;
+          &lt;div role="row" className={`hidden md:grid ${ROW_GRID} gap-x-3 px-2 pb-2 text-[11px] font-montserrat`} style={{ color: MUTED }}&gt;
+            &lt;span role="columnheader"&gt;Product&lt;/span&gt;
+            &lt;span role="columnheader"&gt;StoneX stock&lt;/span&gt;
+            &lt;span role="columnheader" title="What the shop would promise for one bar bought from StoneX now"&gt;Shop would promise&lt;/span&gt;
+            &lt;span role="columnheader" className="text-right"&gt;StoneX&lt;/span&gt;
+            &lt;span role="columnheader" className="text-right"&gt;BullionKing&lt;/span&gt;
+            &lt;span role="columnheader" className="text-right"&gt;Our cost&lt;/span&gt;
+            &lt;span role="columnheader" className="text-right" title="Our stock + StoneX's controlled allowance, capped by max per order. Not live in the shop until Part 2."&gt;Shop would show&lt;/span&gt;
+          &lt;/div&gt;
+          {visible.<span class="fstat-no" title="function not covered" >map((r</span>) =&gt; {
+            const cheapest = <span class="cstat-no" title="statement not covered" >r.costSupplier;</span>
+<span class="cstat-no" title="statement not covered" >            return (</span>
+              &lt;div key={r.productId} role="row" style={{ borderTop: `1px solid ${RULE}` }}
+                className={`grid grid-cols-2 ${ROW_GRID} gap-x-3 gap-y-1 items-center px-2 py-2`}&gt;
+                &lt;div role="cell" className="col-span-2 md:col-span-1 min-w-0 flex items-center gap-2"&gt;
+                  &lt;span aria-hidden className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: GROUP_TONE[r.group] }} /&gt;
+                  &lt;span className="text-sm truncate" style={{ color: TEXT }} title={r.label}&gt;{r.label}&lt;/span&gt;
+                  {!r.shopVisible &amp;&amp; &lt;span className="text-[10px] shrink-0" style={{ color: MUTED }}&gt;hidden&lt;/span&gt;}
+                &lt;/div&gt;
+                &lt;div role="cell" className="text-xs" style={{ color: GROUP_TONE[r.group] === MUTED ? MUTED : TEXT }}&gt;
+                  {windows(r)}
+                  {r.bkHolds &gt; 0 &amp;&amp; &lt;span className="block text-[10px]" style={{ color: SUCCESS }}&gt;BullionKing holds {r.bkHolds}&lt;/span&gt;}
+                &lt;/div&gt;
+                &lt;div role="cell" className="text-xs" title={r.ready.basis}&gt;
+                  {(() =&gt; <span class="fstat-no" title="function not covered" >{</span>
+                    const p = <span class="cstat-no" title="statement not covered" >shopPromise(r.ready);</span>
+<span class="cstat-no" title="statement not covered" >                    if (p.kind === "notify") <span class="cstat-no" title="statement not covered" >return &lt;span style={{ color: DANGER }}&gt;Notify me&lt;/span&gt;;</span></span>
+<span class="cstat-no" title="statement not covered" >                    if (p.kind === "in_stock") <span class="cstat-no" title="statement not covered" >return &lt;span style={{ color: SUCCESS }}&gt;In stock&lt;/span&gt;;</span></span>
+<span class="cstat-no" title="statement not covered" >                    return (</span>
+                      &lt;span style={{ color: p.kind === "presale" ? AMBER : TEXT }}&gt;
+                        {p.kind === "presale" ? "Pre-sale · " : ""}{sgtDate(p.readyDate)} &lt;span style={{ color: MUTED }}&gt;· {p.leadDays}wd&lt;/span&gt;
+                      &lt;/span&gt;
+                    );
+                  })()}
+                &lt;/div&gt;
+                &lt;div role="cell" className="text-xs md:text-right" style={{ color: cheapest === data.supplier ? GOLD : TEXT }}&gt;
+                  &lt;span className="md:hidden" style={{ color: MUTED }}&gt;StoneX &lt;/span&gt;{money(r.stonexPerPieceSgd)}
+                &lt;/div&gt;
+                &lt;div role="cell" className="text-xs md:text-right" style={{ color: cheapest === "BullionKing" ? GOLD : TEXT }}&gt;
+                  &lt;span className="md:hidden" style={{ color: MUTED }}&gt;BK &lt;/span&gt;{money(r.bkPerPieceSgd)}
+                &lt;/div&gt;
+                &lt;div role="cell" className="text-sm md:text-right font-semibold" style={{ color: r.costPerPieceSgd == null ? MUTED : TEXT }}&gt;
+                  &lt;span className="md:hidden text-xs font-normal" style={{ color: MUTED }}&gt;Our cost &lt;/span&gt;{money(r.costPerPieceSgd)}
+                  {cheapest &amp;&amp; &lt;span className="block text-[10px] font-normal" style={{ color: MUTED }}&gt;{cheapest}&lt;/span&gt;}
+                &lt;/div&gt;
+                &lt;div role="cell" className="text-sm md:text-right" title={`Ours ${r.ourStock ?? "untracked"} + StoneX ${r.stonexAdds} (cap ${r.stonexCap})`}&gt;
+                  &lt;span className="md:hidden text-xs" style={{ color: MUTED }}&gt;Shop would show &lt;/span&gt;
+                  &lt;span style={{ color: TEXT }}&gt;{r.shopWouldShow ?? "—"}&lt;/span&gt;
+                  &lt;span className="block text-[10px]" style={{ color: r.stonexAdds &gt; 0 ? SUCCESS : MUTED }}&gt;
+                    {r.ourStock ?? 0} + StoneX {r.stonexAdds}
+                  &lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            );
+          })}
+        &lt;/div&gt;
+      )}
+&nbsp;
+      &lt;p className="text-[10px] mt-4" style={{ color: MUTED }}&gt;
+        Costs are landed, per piece, at today&amp;apos;s spot{data.spotStale ? " (spot stale)" : ""}: the supplier&amp;apos;s premium with its fees and
+        freight, without the 2% card fee. &lt;span style={{ color: TEXT }}&gt;Our cost&lt;/span&gt; is the cheapest restock across all suppliers —
+        the cost every margin reads; the cheaper supplier is in gold. &amp;quot;One bar ordered now&amp;quot; is when it would be in our handsquot;Shop would promise&amp;quot;One bar ordered now&amp;quot; is when it would be in our handsquot; is when one bar bought from StoneX now would be in our hands
+        (PO by 18:30 on a working day, collected 15:00), counted in working days (wd) on the HIGH end of StoneX&amp;apos;s window (2–3 → 3, 3–6 → 6); beyond {DATED_PROMISE_MAX_DAYS} it is pre-sale, beyond {PRESALE_MAX_DAYS} (7+ days in transit) the shop offers Notify me. BullionKing&amp;apos;s consignment is shown, not counted.
+        {" "}&lt;span style={{ color: TEXT }}&gt;Shop would show&lt;/span&gt; = our stock (bars + BullionKing) + a controlled StoneX allowance: the lower of
+        StoneX&amp;apos;s pieces within 5 working days and a cap by weight (1–5 g: 5 · to 1 oz: 3 · 50/100 g: 2 · heavier: 1), only 1 while the read
+        is out of date. Not live in the shop yet.
+      &lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../../sorter.js"></script>
+        <script src="../../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

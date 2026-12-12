@@ -1,0 +1,385 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/sales/sales-demand.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/sales</a> sales-demand.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>55/55</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">87.5% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>42/48</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>12/12</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>39/39</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * sales_analyst — our own demand, and where it falls short of the market's (Mukesh 2026-12-10,
+ * docs/agent-map.md). Pure; lib/sales/sales-demand-load.ts reads the rows.
+ *
+ *   SOLD      an order line whose order is paid / completed / delivered, on any channel: the site,
+ *             wholesale (orders.is_wholesale), Lazada, Shopee, TikTok Shop, in person.
+ *   GAPS      what the agent files (notify), each once per product:
+ *     market_not_us   StoneX dealer demand (confirmed out — never pipeline or bulk) of at least
+ *                     MARKET_GAP_MIN_PCS pieces in the window, and our linked product sold none.
+ *                     Says whether we show it in the shop or keep it hidden.
+ *     notify_waiting  at least NOTIFY_MIN_WAITING customers asked "Notify me" and have waited
+ *                     NOTIFY_MIN_DAYS or more: the product is not buyable and no supply plan has
+ *                     made it so (the stock-alerts cron sends the moment it is).
+ * A StoneX product no product of ours is linked to is stonex_stock_watch's card, not this one.
+ */
+&nbsp;
+export const SOLD_STATUSES = ["paid", "completed", "delivered"] as const;
+export const MARKET_GAP_MIN_PCS = 10;
+export const NOTIFY_MIN_WAITING = 2;
+export const NOTIFY_MIN_DAYS = 3;
+/** "We sold none" means nothing until a product has had a fair run in the shop (12-10: the first run
+ *  flagged ten bars opened two days before). Same rule as market_analyst's price_check. */
+export const SHOWN_MIN_DAYS = 14;
+&nbsp;
+export type SalesChannel = "web" | "wholesale" | "lazada" | "shopee" | "tiktok_shop" | "in_person" | "other";
+&nbsp;
+export function channelOf(sourceChannel: string | null, isWholesale: boolean | null): SalesChannel {
+  if (isWholesale) return "wholesale";
+  switch (sourceChannel) {
+    case "web": case null: case "": return "web";
+<span class="branch-3 cbranch-no" title="branch not covered" >    case "lazada": <span class="branch-4 cbranch-no" title="branch not covered" >c</span>ase "shopee": c</span>ase "tiktok_shop": case "in_person": return sourceChannel;
+    default: return "other";
+  }
+}
+&nbsp;
+export interface SoldLine { productId: string; quantity: number; gramsEach: number | null; priceSgd: number | null; channel: SalesChannel; /** The order's time (ISO), when known. */ at?: string }
+export interface ProductSales { units: number; grams: number; revenueSgd: number; byChannel: Partial&lt;Record&lt;SalesChannel, number&gt;&gt; }
+&nbsp;
+/** Units, grams and S$ per product, with the unit split by channel. */
+export function summariseSales(lines: SoldLine[]): Map&lt;string, ProductSales&gt; {
+  const out = new Map&lt;string, ProductSales&gt;();
+  for (const l of lines) {
+    const s = out.get(l.productId) ?? { units: 0, grams: 0, revenueSgd: 0, byChannel: {} };
+    s.units += l.quantity;
+    s.grams += l.quantity * (l.gramsEach ?? <span class="branch-1 cbranch-no" title="branch not covered" >0);</span>
+    s.revenueSgd += l.quantity * (l.priceSgd ?? 0);
+    s.byChannel[l.channel] = (s.byChannel[l.channel] ?? 0) + l.quantity;
+    out.set(l.productId, s);
+  }
+  for (const s of out.values()) { s.grams = +s.grams.toFixed(4); s.revenueSgd = +s.revenueSgd.toFixed(2); }
+  return out;
+}
+&nbsp;
+export interface ProductRef { id: string; label: string; shopVisible: boolean; /** products.shop_visible_since */ visibleSince?: string | null }
+export interface MarketDemand { nameKey: string; productName: string; confirmedPcs: number }
+export interface Waiting { productId: string; waiting: number; oldestAt: string }
+&nbsp;
+export type DemandGap =
+  | { kind: "market_not_us"; key: string; stonexName: string; marketPcs: number; products: ProductRef[]; shown: boolean }
+  | { kind: "notify_waiting"; key: string; product: ProductRef; waiting: number; oldestAt: string; days: number };
+&nbsp;
+export function demandGaps(input: {
+  market: MarketDemand[];
+  /** StoneX name key → our product ids linked to it. */
+  links: Map&lt;string, string[]&gt;;
+  sales: Map&lt;string, ProductSales&gt;;
+  products: Map&lt;string, ProductRef&gt;;
+  waiting: Waiting[];
+  now: Date;
+}): DemandGap[] {
+  const gaps: DemandGap[] = [];
+  for (const m of input.market) {
+    if (m.confirmedPcs &lt; MARKET_GAP_MIN_PCS) continue;
+    const ours = (input.links.get(m.nameKey) ?? []).map((id) =&gt; input.products.get(id)).filter((p): p is ProductRef =&gt; !!p);
+    if (ours.length === 0) continue;                                   // stonex_stock_watch's "not linked" card
+    if (ours.some((p) =&gt; (input.sales.get(p.id)?.units ?? 0) &gt; 0)) continue;
+    // In the shop but not yet for a fair run: too early to say it does not sell.
+    const shownLongEnough = ours.some((p) =&gt; p.shopVisible &amp;&amp; p.visibleSince != null
+      &amp;&amp; input.now.getTime() - Date.parse(p.visibleSince) &gt;= SHOWN_MIN_DAYS * 86_400_000);
+    if (ours.some((p) =&gt; p.shopVisible) &amp;&amp; !shownLongEnough) continue;
+    gaps.push({ kind: "market_not_us", key: `market_not_us:${m.nameKey}`, stonexName: m.productName, marketPcs: m.confirmedPcs, products: ours, shown: ours.some((p) =&gt; p.shopVisible) });
+  }
+  for (const w of input.waiting) {
+    const days = Math.floor((input.now.getTime() - Date.parse(w.oldestAt)) / 86_400_000);
+    const product = input.products.get(w.productId);
+    if (!product || w.waiting &lt; NOTIFY_MIN_WAITING || days &lt; NOTIFY_MIN_DAYS) continue;
+    gaps.push({ kind: "notify_waiting", key: `notify_waiting:${w.productId}`, product, waiting: w.waiting, oldestAt: w.oldestAt, days });
+  }
+  return gaps.sort((a, b) =&gt; (a.kind === b.kind ? 0 : <span class="branch-1 cbranch-no" title="branch not covered" >a.kind === "market_not_us" ? -1 : 1))</span>;
+}
+&nbsp;
+export function gapSummary(g: DemandGap, windowDays: number): string {
+  if (g.kind === "market_not_us") {
+    const names = g.products.map((p) =&gt; p.label).join(", ");
+    return g.shown
+      ? `Dealers bought ${g.marketPcs} × "${g.stonexName}" from StoneX in ${windowDays} days; we sold none of ${names}, which is in the shop — check its price and promise on the Product Desk.`
+      : `Dealers bought ${g.marketPcs} × "${g.stonexName}" from StoneX in ${windowDays} days; ${names} is hidden from the shop — open it on the Product Desk?`;
+  }
+  return `${g.waiting} customers asked to be told when ${g.product.label} is buyable — the first ${g.days} days ago. No supply has made it buyable yet.`;
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

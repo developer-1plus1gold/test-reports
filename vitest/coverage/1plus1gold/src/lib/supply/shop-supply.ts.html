@@ -1,0 +1,835 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/supply/shop-supply.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/supply</a> shop-supply.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">75.78% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>72/95</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">69.82% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>81/116</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">54.54% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>6/11</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">82.89% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>63/76</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a>
+<a name='L238'></a><a href='#L238'>238</a>
+<a name='L239'></a><a href='#L239'>239</a>
+<a name='L240'></a><a href='#L240'>240</a>
+<a name='L241'></a><a href='#L241'>241</a>
+<a name='L242'></a><a href='#L242'>242</a>
+<a name='L243'></a><a href='#L243'>243</a>
+<a name='L244'></a><a href='#L244'>244</a>
+<a name='L245'></a><a href='#L245'>245</a>
+<a name='L246'></a><a href='#L246'>246</a>
+<a name='L247'></a><a href='#L247'>247</a>
+<a name='L248'></a><a href='#L248'>248</a>
+<a name='L249'></a><a href='#L249'>249</a>
+<a name='L250'></a><a href='#L250'>250</a>
+<a name='L251'></a><a href='#L251'>251</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-yes">49x</span>
+<span class="cline-any cline-yes">49x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">40x</span>
+<span class="cline-any cline-yes">40x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">149x</span>
+<span class="cline-any cline-yes">149x</span>
+<span class="cline-any cline-yes">149x</span>
+<span class="cline-any cline-yes">149x</span>
+<span class="cline-any cline-yes">149x</span>
+<span class="cline-any cline-yes">79x</span>
+<span class="cline-any cline-yes">79x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">149x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">29x</span>
+<span class="cline-any cline-yes">29x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">124x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * What the shop may sell of each bar, and when the bars beyond our own reach us
+ * (supply-aware procurement Part 2 — docs/supply-aware-procurement-plan.md, Mukesh 12-07).
+ *
+ *   in hand    our own bars + BullionKing consignment confirmed in the last 7 days (2.5: an older
+ *              BullionKing quantity no longer ships same day — it is bought like StoneX stock)
+ *   allowance  a CONTROLLED number of StoneX bars on top (never StoneX's depth): the lower of
+ *              StoneX's pieces landing within 5 working days and a cap by weight, less the bars
+ *              already sold and not yet received; 1 while the StoneX read is out of date
+ *   shown      in hand + allowance (the order paths then cap by max per order)
+ *   next       the promise for one more bar than we hold (dated / pre-sale / Notify me)
+ *
+ * Pure core (`productSupply`, `cartSupply`) + one loader (`loadShopSupply`). The catalogue,
+ * the delivery-lane picker and every order route read the SAME numbers through here.
+ *
+ * Not touched: hand-set pre-sale (manual_status 'presale', e.g. Fortuna) and an admin Sold Out
+ * (manual_status 'sold_out' wins over any supplier), pool products (1 g splits / CombiBars — their
+ * count comes from grams), MAG and accessories.
+ */
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { isBkStale } from "@/lib/supply/procurement-watch";
+import {
+  PRESALE_MAX_DAYS, isReadCurrent, piecesWithin, shopPromise, stonexAllowance, stonexAllowanceCap, supplyFor,
+  type ShopPromise, type SupplierStock,
+} from "@/lib/supply/supply-state";
+&nbsp;
+/** Everything the pure core needs about one product. */
+export interface SupplyFacts {
+  productId: string;
+  grams: number;
+  /** products.stock_qty: physical bars + BullionKing sellable (null = untracked). */
+  stockQty: number | null;
+  manualStatus: string | null;
+  isPool: boolean;
+  /** BullionKing consignment for this bar, if any. */
+  bk: { sellable: number; committed: number; qtyAvailable: number; asOf: string | null } | null;
+  stonexLinked: boolean;
+  stonex: SupplierStock | null;
+  /** Bars already sold and still waiting for a supplier (short lines + BullionKing lines beyond its holding). */
+  outstanding: number;
+  /** products.max_per_order (the order paths cap by it; carried through for the catalogue). */
+  maxPerOrder?: number | null;
+}
+&nbsp;
+export interface ProductSupply {
+  productId: string;
+  /** Bars that ship on any lane today; null = untracked (no limit, no StoneX). */
+  inHand: number | null;
+  /** StoneX bars added on top of what we hold. */
+  allowance: number;
+  /** inHand + allowance (before max per order); null = untracked. */
+  shown: number | null;
+  /** The promise for a bar beyond `inHand` — what the line shows when the cart needs it. */
+  next: ShopPromise;
+  maxPerOrder?: number | null;
+  /** The products.stock_qty this was worked out from — an order route re-bases on its fresh read. */
+  stockQty?: number | null;
+}
+&nbsp;
+export interface SupplyContext {
+  now: Date;
+  holidays: ReadonlySet&lt;string&gt;;
+  readCurrent: boolean;
+}
+&nbsp;
+/** Pure: one product's supply. */
+export function productSupply(f: SupplyFacts, ctx: SupplyContext): ProductSupply {
+  const out = (inHand: number | null, allowance: number, next: ShopPromise): ProductSupply =&gt; ({
+    productId: f.productId, inHand, allowance, shown: inHand == null ? null : inHand + allowance, next,
+    maxPerOrder: f.maxPerOrder ?? null, stockQty: f.stockQty,
+  });
+  if (f.stockQty == null) return out(null, 0, { kind: "notify" });
+  const stock = Math.max(0, f.stockQty);
+  if (f.isPool || f.manualStatus === "sold_out" || f.manualStatus === "presale") return out(stock, 0, { kind: "notify" });
+&nbsp;
+  // 2.5 — a BullionKing quantity not confirmed in 7 days is not same-day stock.
+  const staleBk = f.bk &amp;&amp; isBkStale(f.bk.asOf, ctx.now) ? f.bk.sellable : 0;
+  const inHand = Math.max(0, stock - staleBk);
+  const cap = stonexAllowanceCap(f.grams);
+  const pending = Math.max(0, f.outstanding);
+&nbsp;
+  // Unlinked (e.g. a stale BullionKing-only bar): BullionKing confirms and delivers next day.
+  const next = shopPromise(supplyFor({
+    qty: 1, inHandQty: 0, stonex: f.stonex, readCurrent: ctx.readCurrent, stonexLinked: f.stonexLinked,
+  }, ctx.now, ctx.holidays));
+&nbsp;
+  if (next.kind === "dated") {
+    // A stale BullionKing quantity still exists (BullionKing buys from StoneX): its bars count as
+    // supply we can buy, inside the same controlled cap.
+    const sx = stonexAllowance({ stonex: f.stonex, stonexLinked: f.stonexLinked, readCurrent: ctx.readCurrent, cap, pendingSales: pending });
+    return out(inHand, Math.min(cap, staleBk + sx), next);
+  }
+  if (next.kind === "presale" &amp;&amp; f.stonex) {
+    // 3–6 working days: a pre-sale, still a controlled number (same cap, StoneX pieces within 6 days).
+    return out(inHand, Math.max(0, Math.min(cap, piecesWithin(f.stonex, PRESALE_MAX_DAYS)) - pending), next);
+  }
+  return out(inHand, 0, next);
+}
+&nbsp;
+export interface CartLine { productId: string; qty: number }
+&nbsp;
+export interface CartSupply {
+  /** Every line can be sold (in hand + allowance cover it). */
+  ok: boolean;
+  /** Lines asking for more than can be sold, with what can. */
+  over: { productId: string; available: number }[];
+  /** SGT date the cart's last bar is in our hands; null = all in hand. Lanes start from it. */
+  readyDate: string | null;
+}
+&nbsp;
+/** Pure: does the cart fit, and from which day can it ship (the slowest line wins). */
+export function cartSupply(lines: readonly CartLine[], supply: ReadonlyMap&lt;string, ProductSupply&gt;): CartSupply {
+  const over: CartSupply["over"] = [];
+  let readyDate: string | null = null;
+  const want = new Map&lt;string, number&gt;();
+  for (const l of lines) want.set(l.productId, (want.get(l.productId) ?? 0) + Math.max(0, Math.floor(l.qty)));
+  for (const [productId, qty] of want) {
+    const s = supply.get(productId);
+    if (!s || s.inHand == null || qty &lt;= s.inHand) continue;
+    if (s.shown == null || qty &gt; s.shown || (s.next.kind !== "dated" &amp;&amp; s.next.kind !== "presale")) {
+      over.push({ productId, available: s.shown ?? <span class="branch-1 cbranch-no" title="branch not covered" >0 }</span>);
+      continue;
+    }
+    <span class="missing-if-branch" title="else path not taken" >E</span>if (readyDate == null || s.next.readyDate &gt; readyDate) readyDate = s.next.readyDate;
+  }
+  return { ok: over.length === 0, over, readyDate };
+}
+&nbsp;
+/** The instant lanes are offered from for a cart ready on `readyDate`: that day at the 15:00 collection. */
+export function lanesFrom(now: Date, readyDate: string | null): Date {
+  if (!readyDate) return now;
+  const collected = new Date(`${readyDate}T15:00:00+08:00`);
+  return collected &gt; now ? collected : <span class="branch-1 cbranch-no" title="branch not covered" >now;</span>
+}
+&nbsp;
+// ── Loader ─────────────────────────────────────────────────────────────────────
+&nbsp;
+const CACHE_MS = 60_000;
+let cache: { at: number; supply: Map&lt;string, ProductSupply&gt; } | null = null;
+&nbsp;
+/** Test hook. */
+export function <span class="fstat-no" title="function not covered" >clearShopSupplyCache(): void {</span> <span class="cstat-no" title="statement not covered" >cache = null; }</span>
+&nbsp;
+type Row = Record&lt;string, unknown&gt;;
+&nbsp;
+/**
+ * Supply for every gold product (curve / standard). Cached 60 s — the inputs move with a StoneX
+ * read (three a weekday), a BullionKing confirm or a sale, and a sale re-checks at the order route.
+ * Throws on a read error: callers degrade to today's behaviour (stock_qty only), never a guess.
+ */
+export async function loadShopSupply(db: SupabaseClient, now: Date = new Date()): Promise&lt;Map&lt;string, ProductSupply&gt;&gt; {
+  if (cache &amp;&amp; now.getTime() - cache.at &lt; CACHE_MS) return cache.supply;
+  const { facts, ctx } = await loadSupplyFacts(db, now);
+  const supply = new Map&lt;string, ProductSupply&gt;();
+  for (const f of facts) supply.set(f.productId, productSupply(f, ctx));
+  cache = { at: now.getTime(), supply };
+  return supply;
+}
+&nbsp;
+/**
+ * The facts behind every product's supply, uncached — the shop (through loadShopSupply) and the
+ * admin Product Desk (which shows WHY a number is what it is) read the same facts and run the
+ * same `productSupply`, so the two can never disagree.
+ */
+export async function loadSupplyFacts(db: SupabaseClient, now: Date = new Date()): Promise&lt;{ facts: SupplyFacts[]; ctx: SupplyContext; readAt: string | null }&gt; {
+  const [prodRes, poolRes, bkRes, linkRes, readHeadRes, holRes, shortRes] = await Promise.all([
+    db.from("products").select("id, grams, stock_qty, max_per_order, manual_status, product_type").in("product_type", ["curve", "standard"]),
+    db.from("split_pool_members").select("product_id"),
+    db.from("v_consignment_sellable").select("product_id, qty_available, committed_qty, sellable_qty, as_of"),
+    db.from("supplier_product_links").select("product_id, suppliers!inner(slug)").eq("suppliers.slug", "stonex"),
+    db.from("supplier_stock_reads").select("read_at, suppliers!inner(slug)").eq("suppliers.slug", "stonex")
+      .order("read_at", { ascending: false }).limit(1),
+    db.from("delivery_holidays").select("holiday_date"),
+    db.from("order_items").select("product_id, quantity, supply_source, orders!inner(status)")
+      .eq("supply_source", "stonex").eq("orders.status", "paid"),
+  ]);
+  for (const r of [prodRes, poolRes, bkRes, linkRes, readHeadRes, holRes, shortRes]) {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (r.error) <span class="cstat-no" title="statement not covered" >throw new Error(`shop_supply_read_failed: ${r.error.message}`);</span>
+  }
+  // A view carries no foreign key to embed through, so StoneX's id is a read of its own.
+  const { data: sx, error: sxErr } = await db.from("suppliers").select("id").eq("slug", "stonex").maybeSingle();
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (sxErr) <span class="cstat-no" title="statement not covered" >throw new Error(`shop_supply_read_failed: ${sxErr.message}`);</span>
+  const { data: readLines, error: readErr } = sx
+    ? <span class="branch-0 cbranch-no" title="branch not covered" >await db.from("v_supplier_ready_stock")</span>
+        .select("product_id, sold_out, ready_pcs, d2_3_pcs, d3_6_pcs, d7_plus_pcs").eq("supplier_id", (sx as Row).id as string)
+    : { data: [], error: null };
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (readErr) <span class="cstat-no" title="statement not covered" >throw new Error(`shop_supply_read_failed: ${readErr.message}`);</span>
+&nbsp;
+  const holidays = new Set(((holRes.data ?? []) as Row[]).<span class="fstat-no" title="function not covered" >map((h</span>) =&gt; <span class="cstat-no" title="statement not covered" >String(h.holiday_date).slice(0, 10))</span>);
+  const readAt = ((readHeadRes.data ?? [])[0] as Row | undefined)?.read_at as string | undefined;
+  const ctx: SupplyContext = { now, holidays, readCurrent: isReadCurrent(readAt ?? null, now, holidays) };
+&nbsp;
+  const pool = new Set(((poolRes.data ?? []) as Row[]).<span class="fstat-no" title="function not covered" >map((p</span>) =&gt; <span class="cstat-no" title="statement not covered" >String(p.product_id))</span>);
+  const linked = new Set(((linkRes.data ?? []) as Row[]).<span class="fstat-no" title="function not covered" >map((l</span>) =&gt; <span class="cstat-no" title="statement not covered" >String(l.product_id))</span>);
+  const bk = new Map&lt;string, NonNullable&lt;SupplyFacts["bk"]&gt;&gt;();
+  for (const r of (bkRes.data ?? []) as Row[]) {
+<span class="cstat-no" title="statement not covered" >    bk.set(String(r.product_id), {</span>
+      sellable: Number(r.sellable_qty ?? 0), committed: Number(r.committed_qty ?? 0),
+      qtyAvailable: Number(r.qty_available ?? 0), asOf: (r.as_of as string | null) ?? null,
+    });
+  }
+  const stonex = new Map&lt;string, SupplierStock&gt;();
+  for (const r of (readLines ?? <span class="branch-1 cbranch-no" title="branch not covered" >[]) as Row[]) {</span>
+<span class="cstat-no" title="statement not covered" >    stonex.set(String(r.product_id), {</span>
+      soldOut: r.sold_out === true, readyPcs: Number(r.ready_pcs ?? 0), d23Pcs: Number(r.d2_3_pcs ?? 0),
+      d36Pcs: Number(r.d3_6_pcs ?? 0), d7PlusPcs: Number(r.d7_plus_pcs ?? 0),
+    });
+  }
+  // Planned StoneX lines on open orders. A line whose bars arrived still carries supply_source,
+  // so subtract what is linked: only units without a bar are outstanding.
+  const plannedRows = (shortRes.data ?? []) as Row[];
+  const outstanding = new Map&lt;string, number&gt;();
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (plannedRows.length &gt; 0) {
+    const missing = <span class="cstat-no" title="statement not covered" >await plannedOutstanding(db);</span>
+<span class="cstat-no" title="statement not covered" >    for (const [pid, n] of missing) <span class="cstat-no" title="statement not covered" >outstanding.set(pid, n);</span></span>
+  }
+  // BullionKing lines sold beyond what BullionKing holds are bought from StoneX too.
+  for (const [pid, b] of bk) {
+    const beyond = <span class="cstat-no" title="statement not covered" >Math.max(0, b.committed - b.qtyAvailable);</span>
+<span class="cstat-no" title="statement not covered" >    if (beyond &gt; 0) <span class="cstat-no" title="statement not covered" >outstanding.set(pid, (outstanding.get(pid) ?? 0) + beyond);</span></span>
+  }
+&nbsp;
+  const facts: SupplyFacts[] = [];
+  for (const p of (prodRes.data ?? <span class="branch-1 cbranch-no" title="branch not covered" >[]) as Row[]) {</span>
+    const id = String(p.id);
+    facts.push({
+      productId: id,
+      grams: Number(p.grams),
+      maxPerOrder: p.max_per_order == null ? null : <span class="branch-1 cbranch-no" title="branch not covered" >Number(p.max_per_order),</span>
+      stockQty: p.stock_qty == null ? null : Number(p.stock_qty),
+      manualStatus: (p.manual_status as string | null) ?? null,
+      isPool: pool.has(id),
+      bk: bk.get(id) ?? null,
+      stonexLinked: linked.has(id),
+      stonex: stonex.get(id) ?? null,
+      outstanding: outstanding.get(id) ?? 0,
+    });
+  }
+  return { facts, ctx, readAt: readAt ?? null };
+}
+&nbsp;
+/** Units on planned StoneX lines of open orders that have no bar yet, by product. */
+async function <span class="fstat-no" title="function not covered" >plannedOutstanding(d</span>b: SupabaseClient): Promise&lt;Map&lt;string, number&gt;&gt; {
+  const { findShortGoldLines } = <span class="cstat-no" title="statement not covered" >await import("@/lib/inventory/short-gold");</span>
+  const short = <span class="cstat-no" title="statement not covered" >await findShortGoldLines(db, { all: true });</span>
+<span class="cstat-no" title="statement not covered" >  if (short === null) <span class="cstat-no" title="statement not covered" >throw new Error("shop_supply_read_failed: short lines");</span></span>
+  const out = <span class="cstat-no" title="statement not covered" >new Map&lt;string, number&gt;();</span>
+<span class="cstat-no" title="statement not covered" >  for (const l of short) <span class="cstat-no" title="statement not covered" >out.set(l.productId, (out.get(l.productId) ?? 0) + l.missing);</span></span>
+<span class="cstat-no" title="statement not covered" >  return out;</span>
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

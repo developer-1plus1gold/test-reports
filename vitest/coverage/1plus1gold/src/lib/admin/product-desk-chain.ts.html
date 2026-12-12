@@ -1,0 +1,526 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/admin/product-desk-chain.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/admin</a> product-desk-chain.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>35/35</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">72.22% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>91/126</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>9/9</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>30/30</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The Product Desk read left to right along the supply chain (Mukesh 2026-12-10, agenda 0Q Q1):
+ *
+ *   ACQUIRE  →  BULLIONKING  →  WHOLESALE  →  RETAIL  →  CUSTOMER
+ *   cheapest     what BK adds     our S$ over     our shop      what the
+ *   restock +    over StoneX      BK's cost       price         customer sees
+ *   supply
+ *
+ * Each cell carries its % over spot, the points it ADDS over the step before (the margin each hop
+ * takes — the quantity a decision is made on), and ONE tone with one meaning (STAGE_TONE): red = act,
+ * gold = watch, green = fine, blue = information, lilac = not on the shop. Pure and client-safe:
+ * the page imports it; every number comes from the Desk row the shop's own engines built.
+ */
+import type { DeskRow } from "@/lib/admin/product-desk";
+&nbsp;
+export type CellTone = "act" | "watch" | "live" | "info" | "history";
+export type CellKey = "acquire" | "bk" | "wholesale" | "retail" | "customer";
+&nbsp;
+export interface ChainCell {
+  key: CellKey;
+  tone: CellTone;
+  /** The headline: a % over spot, or a state. */
+  main: string;
+  /** Points this step adds over the one before (null when either side is unknown). */
+  addedPts: number | null;
+  /** One short line under the headline. */
+  sub: string | null;
+  /** Why the tone — shown on hover. */
+  why: string;
+}
+&nbsp;
+/** A line an agent has on this product, shown in the cell it concerns. */
+export interface AgentLine {
+  agent: "market_analyst" | "sales_analyst" | "pricing_reviewer";
+  cell: CellKey;
+  tone: CellTone;
+  text: string;
+  /** The full wording, shown on hover when `text` is the short form. */
+  detail?: string;
+  /** A market-brief line: decided here with Approve / Reject (lib/market/brief-decisions.ts). */
+  decide?: { decisionId: string; lineId: string; current: import("@/lib/market/brief-decisions").LineDecision | null; locked: boolean };
+}
+&nbsp;
+const STONEX = /stonex/i;
+const BK = /bullion\s*king/i;
+const pts = (a: number | null | undefined, b: number | null | undefined) =&gt;
+  a == null || b == null ? null : Math.round((a - b) * 100) / 100;
+const pct = (n: number | null | undefined) =&gt; (n == null ? <span class="branch-0 cbranch-no" title="branch not covered" >"—" : `</span>${n}%`);
+&nbsp;
+export function deskChain(r: DeskRow): ChainCell[] {
+  const best = r.suppliers.find((s) =&gt; s.best) ?? <span class="branch-1 cbranch-no" title="branch not covered" >null;</span>
+  const stonex = r.suppliers.find((s) =&gt; STONEX.test(s.supplier) &amp;&amp; !s.reference) ?? <span class="branch-1 cbranch-no" title="branch not covered" >null;</span>
+  const bk = r.suppliers.find((s) =&gt; BK.test(s.supplier) &amp;&amp; !s.reference) ?? null;
+  const costPct = r.cost.pct;
+&nbsp;
+  // ── ACQUIRE: the cheapest restock and whether a bar can be had.
+  const next = r.supply.next;
+  const supplyLine = r.supply.inHand == null ? <span class="branch-0 cbranch-no" title="branch not covered" >"stock untracked"</span>
+    : `${r.supply.inHand} in hand${r.supply.allowance ? ` + ${r.supply.allowance} StoneX` : <span class="branch-1 cbranch-no" title="branch not covered" >""}`;</span>
+  const noSupply = next?.kind === "notify";
+  const acquire: ChainCell = {
+    key: "acquire",
+    tone: costPct == null ? "act" : noSupply ? <span class="branch-0 cbranch-no" title="branch not covered" >"watch" : "</span>live",
+    main: costPct == null ? "no cost" : pct(costPct),
+    addedPts: null,
+    sub: `${best?.supplier ?? <span class="branch-1 cbranch-no" title="branch not covered" >r.cost.source ?? <span class="branch-2 cbranch-no" title="branch not covered" >"</span>—"} </span>· ${supplyLine}`,
+    why: costPct == null ? "No supplier prices this bar — nothing to sell it against."
+      : noSupply ? <span class="branch-0 cbranch-no" title="branch not covered" >"No supply within 6 days: customers can only ask to be notified."</span>
+      : `Cheapest restock: ${best?.supplier ?? <span class="branch-1 cbranch-no" title="branch not covered" >r.cost.source}.</span> ${r.supply.why[0] ?? <span class="branch-1 cbranch-no" title="branch not covered" >""}`.t</span>rim(),
+  };
+&nbsp;
+  // ── BULLIONKING: what BK adds over StoneX for the same bar (their margin as our intermediary).
+  const bkAdds = pts(bk?.pct, stonex?.pct);
+  const bkCell: ChainCell = {
+    key: "bk",
+    tone: bk?.pct == null ? "watch" : "info",
+    main: bk?.pct == null ? "no BK price" : pct(bk.pct),
+    addedPts: bkAdds,
+    sub: bk?.pct == null ? "BullionKing does not price it" : bk.basis,
+    why: bk?.pct == null ? "BullionKing has no price for this bar, so wholesale cannot be offered."
+      : `BullionKing charges ${pct(bk.pct)}${stonex?.pct != null ? ` — ${bkAdds} pt over StoneX's ${pct(stonex.pct)}` : <span class="branch-1 cbranch-no" title="branch not covered" >""}.</span>`,
+  };
+&nbsp;
+  // ── WHOLESALE: our S$ per bar over BullionKing's cost.
+  const w = r.wholesale;
+  const wPct = w?.offered ? w.tiers[0]?.pct ?? <span class="branch-1 cbranch-no" title="branch not covered" >null : n</span>ull;
+  const wholesale: ChainCell = !w
+    ? <span class="branch-0 cbranch-no" title="branch not covered" >{ key: "wholesale", tone: "history", main: "not offered", addedPts: null, sub: null, why: "Not set up for wholesale." }</span>
+    : !w.offered
+      ? { key: "wholesale", tone: "watch", main: "not priced", addedPts: null, sub: w.note, why: w.note ?? <span class="branch-1 cbranch-no" title="branch not covered" >"Wholesale is set up but has no price yet." }</span>
+      : {
+          key: "wholesale",
+          tone: costPct != null &amp;&amp; wPct != null &amp;&amp; wPct &lt; costPct ? "act" : "live",
+          main: pct(wPct),
+          addedPts: pts(wPct, bk?.pct ?? <span class="branch-1 cbranch-no" title="branch not covered" >costPct)</span>,
+          sub: w.markupSgd != null ? `S$${w.markupSgd}/bar over BK · min ${w.minQty ?? <span class="branch-1 cbranch-no" title="branch not covered" >1}` : <span class="branch-1 cbranch-no" title="branch not covered" >`</span>min ${w.minQty ?? 1}`,</span>
+          why: costPct != null &amp;&amp; wPct != null &amp;&amp; wPct &lt; costPct ? `Wholesale ${pct(wPct)} is under our cost ${pct(costPct)}.` : "Wholesale price over BullionKing's cost.",
+        };
+&nbsp;
+  // ── RETAIL: our shop price, the rule, the competitor.
+  const rule = r.retail.rule;
+  const belowFloor = rule != null &amp;&amp; r.retail.pct != null &amp;&amp; r.retail.pct &lt; rule.floorPct;
+  const retailFrom = wPct ?? costPct;
+  const retail: ChainCell = {
+    key: "retail",
+    tone: r.retail.pct == null ? <span class="branch-0 cbranch-no" title="branch not covered" >"act" : b</span>elowFloor ? "act" : rule?.moves ? "watch" : "live",
+    main: pct(r.retail.pct),
+    addedPts: pts(r.retail.pct, retailFrom),
+    sub: [rule ? `rule ${pct(rule.targetPct)} · based on ${rule.basedOn}` : <span class="branch-1 cbranch-no" title="branch not covered" >null, r</span>.retail.competitor ? `${r.retail.competitor.name} ${pct(r.retail.competitor.pct)}` : <span class="branch-1 cbranch-no" title="branch not covered" >null]</span>.filter(Boolean).join(" · ") || <span class="branch-1 cbranch-no" title="branch not covered" >null,</span>
+    why: r.retail.pct == null ? <span class="branch-0 cbranch-no" title="branch not covered" >"No shop price set."</span>
+      : belowFloor ? `Under the floor (cost + 0.5 = ${pct(rule!.floorPct)}).`
+      : rule?.moves ? `The price rule says ${pct(rule.targetPct)} — ${rule.why}.`
+      : rule ? `At the price rule (${rule.why}).` : <span class="branch-1 cbranch-no" title="branch not covered" >"Priced outside the price rule (curve / fixed).",</span>
+  };
+&nbsp;
+  // ── CUSTOMER: what the shop shows — for a hidden product, what it WOULD show if opened (12-12:
+  // "not on the shop" told Mukesh nothing, and the row already sits in a Hidden lane).
+  const c = r.customer;
+  const bar = c.priceSgd != null ? `1 bar S$${c.priceSgd.toLocaleString("en-SG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : <span class="branch-1 cbranch-no" title="branch not covered" >null;</span>
+  const customer: ChainCell = {
+    key: "customer",
+    tone: c.state === "sold_out" ? "act" : c.state === "presale" || c.state === "ships_later" ? <span class="branch-0 cbranch-no" title="branch not covered" >"watch" : "</span>live",
+    main: c.availability ?? <span class="branch-1 cbranch-no" title="branch not covered" >"—",</span>
+    addedPts: null,
+    sub: r.shopVisible ? bar : ["hidden · if opened", bar].filter(Boolean).join(" · "),
+    why: r.shopVisible
+      ? c.state === "sold_out" ? "In the shop but sold out." : `Customers see: ${c.availability ?? <span class="branch-1 cbranch-no" title="branch not covered" >"—"}.</span>`
+      : `Hidden. If opened now, customers would see: ${c.availability ?? <span class="branch-1 cbranch-no" title="branch not covered" >"—"}.</span>`,
+  };
+&nbsp;
+  return [acquire, bkCell, wholesale, retail, customer];
+}
+&nbsp;
+const FLAG_LABEL: Record&lt;string, string&gt; = { price_rule: "Price rule", above_competitor: "Over the competitor", below_cost: "Below cost", thin_margin: "Thin margin" };
+&nbsp;
+/** The 16:00 review's open flags on this row, as short lines in the Retail cell (full text on hover —
+ *  the row already shows the first need in full under the product name). */
+export function reviewLines(r: DeskRow): AgentLine[] {
+  return r.retail.flags.filter((f) =&gt; !f.accepted).map((f) =&gt; {
+    const label = FLAG_LABEL[f.code] ?? (<span class="branch-1 cbranch-no" title="branch not covered" >f.message.length &gt; 60 ? `${f.message.slice(0, 57)}…` : f.message);</span>
+    return {
+      agent: "pricing_reviewer" as const, cell: "retail" as const, tone: "watch" as const,
+      text: f.targetPct != null ? `${label} → ${f.targetPct}%` : <span class="branch-1 cbranch-no" title="branch not covered" >label,</span>
+      detail: f.message,
+    };
+  });
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

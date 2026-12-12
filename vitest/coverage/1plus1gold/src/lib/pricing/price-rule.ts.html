@@ -1,0 +1,1498 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/pricing/price-rule.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/pricing</a> price-rule.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">97.72% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>215/220</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">96.7% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>176/182</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">92.85% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>39/42</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.78% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>162/164</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a>
+<a name='L238'></a><a href='#L238'>238</a>
+<a name='L239'></a><a href='#L239'>239</a>
+<a name='L240'></a><a href='#L240'>240</a>
+<a name='L241'></a><a href='#L241'>241</a>
+<a name='L242'></a><a href='#L242'>242</a>
+<a name='L243'></a><a href='#L243'>243</a>
+<a name='L244'></a><a href='#L244'>244</a>
+<a name='L245'></a><a href='#L245'>245</a>
+<a name='L246'></a><a href='#L246'>246</a>
+<a name='L247'></a><a href='#L247'>247</a>
+<a name='L248'></a><a href='#L248'>248</a>
+<a name='L249'></a><a href='#L249'>249</a>
+<a name='L250'></a><a href='#L250'>250</a>
+<a name='L251'></a><a href='#L251'>251</a>
+<a name='L252'></a><a href='#L252'>252</a>
+<a name='L253'></a><a href='#L253'>253</a>
+<a name='L254'></a><a href='#L254'>254</a>
+<a name='L255'></a><a href='#L255'>255</a>
+<a name='L256'></a><a href='#L256'>256</a>
+<a name='L257'></a><a href='#L257'>257</a>
+<a name='L258'></a><a href='#L258'>258</a>
+<a name='L259'></a><a href='#L259'>259</a>
+<a name='L260'></a><a href='#L260'>260</a>
+<a name='L261'></a><a href='#L261'>261</a>
+<a name='L262'></a><a href='#L262'>262</a>
+<a name='L263'></a><a href='#L263'>263</a>
+<a name='L264'></a><a href='#L264'>264</a>
+<a name='L265'></a><a href='#L265'>265</a>
+<a name='L266'></a><a href='#L266'>266</a>
+<a name='L267'></a><a href='#L267'>267</a>
+<a name='L268'></a><a href='#L268'>268</a>
+<a name='L269'></a><a href='#L269'>269</a>
+<a name='L270'></a><a href='#L270'>270</a>
+<a name='L271'></a><a href='#L271'>271</a>
+<a name='L272'></a><a href='#L272'>272</a>
+<a name='L273'></a><a href='#L273'>273</a>
+<a name='L274'></a><a href='#L274'>274</a>
+<a name='L275'></a><a href='#L275'>275</a>
+<a name='L276'></a><a href='#L276'>276</a>
+<a name='L277'></a><a href='#L277'>277</a>
+<a name='L278'></a><a href='#L278'>278</a>
+<a name='L279'></a><a href='#L279'>279</a>
+<a name='L280'></a><a href='#L280'>280</a>
+<a name='L281'></a><a href='#L281'>281</a>
+<a name='L282'></a><a href='#L282'>282</a>
+<a name='L283'></a><a href='#L283'>283</a>
+<a name='L284'></a><a href='#L284'>284</a>
+<a name='L285'></a><a href='#L285'>285</a>
+<a name='L286'></a><a href='#L286'>286</a>
+<a name='L287'></a><a href='#L287'>287</a>
+<a name='L288'></a><a href='#L288'>288</a>
+<a name='L289'></a><a href='#L289'>289</a>
+<a name='L290'></a><a href='#L290'>290</a>
+<a name='L291'></a><a href='#L291'>291</a>
+<a name='L292'></a><a href='#L292'>292</a>
+<a name='L293'></a><a href='#L293'>293</a>
+<a name='L294'></a><a href='#L294'>294</a>
+<a name='L295'></a><a href='#L295'>295</a>
+<a name='L296'></a><a href='#L296'>296</a>
+<a name='L297'></a><a href='#L297'>297</a>
+<a name='L298'></a><a href='#L298'>298</a>
+<a name='L299'></a><a href='#L299'>299</a>
+<a name='L300'></a><a href='#L300'>300</a>
+<a name='L301'></a><a href='#L301'>301</a>
+<a name='L302'></a><a href='#L302'>302</a>
+<a name='L303'></a><a href='#L303'>303</a>
+<a name='L304'></a><a href='#L304'>304</a>
+<a name='L305'></a><a href='#L305'>305</a>
+<a name='L306'></a><a href='#L306'>306</a>
+<a name='L307'></a><a href='#L307'>307</a>
+<a name='L308'></a><a href='#L308'>308</a>
+<a name='L309'></a><a href='#L309'>309</a>
+<a name='L310'></a><a href='#L310'>310</a>
+<a name='L311'></a><a href='#L311'>311</a>
+<a name='L312'></a><a href='#L312'>312</a>
+<a name='L313'></a><a href='#L313'>313</a>
+<a name='L314'></a><a href='#L314'>314</a>
+<a name='L315'></a><a href='#L315'>315</a>
+<a name='L316'></a><a href='#L316'>316</a>
+<a name='L317'></a><a href='#L317'>317</a>
+<a name='L318'></a><a href='#L318'>318</a>
+<a name='L319'></a><a href='#L319'>319</a>
+<a name='L320'></a><a href='#L320'>320</a>
+<a name='L321'></a><a href='#L321'>321</a>
+<a name='L322'></a><a href='#L322'>322</a>
+<a name='L323'></a><a href='#L323'>323</a>
+<a name='L324'></a><a href='#L324'>324</a>
+<a name='L325'></a><a href='#L325'>325</a>
+<a name='L326'></a><a href='#L326'>326</a>
+<a name='L327'></a><a href='#L327'>327</a>
+<a name='L328'></a><a href='#L328'>328</a>
+<a name='L329'></a><a href='#L329'>329</a>
+<a name='L330'></a><a href='#L330'>330</a>
+<a name='L331'></a><a href='#L331'>331</a>
+<a name='L332'></a><a href='#L332'>332</a>
+<a name='L333'></a><a href='#L333'>333</a>
+<a name='L334'></a><a href='#L334'>334</a>
+<a name='L335'></a><a href='#L335'>335</a>
+<a name='L336'></a><a href='#L336'>336</a>
+<a name='L337'></a><a href='#L337'>337</a>
+<a name='L338'></a><a href='#L338'>338</a>
+<a name='L339'></a><a href='#L339'>339</a>
+<a name='L340'></a><a href='#L340'>340</a>
+<a name='L341'></a><a href='#L341'>341</a>
+<a name='L342'></a><a href='#L342'>342</a>
+<a name='L343'></a><a href='#L343'>343</a>
+<a name='L344'></a><a href='#L344'>344</a>
+<a name='L345'></a><a href='#L345'>345</a>
+<a name='L346'></a><a href='#L346'>346</a>
+<a name='L347'></a><a href='#L347'>347</a>
+<a name='L348'></a><a href='#L348'>348</a>
+<a name='L349'></a><a href='#L349'>349</a>
+<a name='L350'></a><a href='#L350'>350</a>
+<a name='L351'></a><a href='#L351'>351</a>
+<a name='L352'></a><a href='#L352'>352</a>
+<a name='L353'></a><a href='#L353'>353</a>
+<a name='L354'></a><a href='#L354'>354</a>
+<a name='L355'></a><a href='#L355'>355</a>
+<a name='L356'></a><a href='#L356'>356</a>
+<a name='L357'></a><a href='#L357'>357</a>
+<a name='L358'></a><a href='#L358'>358</a>
+<a name='L359'></a><a href='#L359'>359</a>
+<a name='L360'></a><a href='#L360'>360</a>
+<a name='L361'></a><a href='#L361'>361</a>
+<a name='L362'></a><a href='#L362'>362</a>
+<a name='L363'></a><a href='#L363'>363</a>
+<a name='L364'></a><a href='#L364'>364</a>
+<a name='L365'></a><a href='#L365'>365</a>
+<a name='L366'></a><a href='#L366'>366</a>
+<a name='L367'></a><a href='#L367'>367</a>
+<a name='L368'></a><a href='#L368'>368</a>
+<a name='L369'></a><a href='#L369'>369</a>
+<a name='L370'></a><a href='#L370'>370</a>
+<a name='L371'></a><a href='#L371'>371</a>
+<a name='L372'></a><a href='#L372'>372</a>
+<a name='L373'></a><a href='#L373'>373</a>
+<a name='L374'></a><a href='#L374'>374</a>
+<a name='L375'></a><a href='#L375'>375</a>
+<a name='L376'></a><a href='#L376'>376</a>
+<a name='L377'></a><a href='#L377'>377</a>
+<a name='L378'></a><a href='#L378'>378</a>
+<a name='L379'></a><a href='#L379'>379</a>
+<a name='L380'></a><a href='#L380'>380</a>
+<a name='L381'></a><a href='#L381'>381</a>
+<a name='L382'></a><a href='#L382'>382</a>
+<a name='L383'></a><a href='#L383'>383</a>
+<a name='L384'></a><a href='#L384'>384</a>
+<a name='L385'></a><a href='#L385'>385</a>
+<a name='L386'></a><a href='#L386'>386</a>
+<a name='L387'></a><a href='#L387'>387</a>
+<a name='L388'></a><a href='#L388'>388</a>
+<a name='L389'></a><a href='#L389'>389</a>
+<a name='L390'></a><a href='#L390'>390</a>
+<a name='L391'></a><a href='#L391'>391</a>
+<a name='L392'></a><a href='#L392'>392</a>
+<a name='L393'></a><a href='#L393'>393</a>
+<a name='L394'></a><a href='#L394'>394</a>
+<a name='L395'></a><a href='#L395'>395</a>
+<a name='L396'></a><a href='#L396'>396</a>
+<a name='L397'></a><a href='#L397'>397</a>
+<a name='L398'></a><a href='#L398'>398</a>
+<a name='L399'></a><a href='#L399'>399</a>
+<a name='L400'></a><a href='#L400'>400</a>
+<a name='L401'></a><a href='#L401'>401</a>
+<a name='L402'></a><a href='#L402'>402</a>
+<a name='L403'></a><a href='#L403'>403</a>
+<a name='L404'></a><a href='#L404'>404</a>
+<a name='L405'></a><a href='#L405'>405</a>
+<a name='L406'></a><a href='#L406'>406</a>
+<a name='L407'></a><a href='#L407'>407</a>
+<a name='L408'></a><a href='#L408'>408</a>
+<a name='L409'></a><a href='#L409'>409</a>
+<a name='L410'></a><a href='#L410'>410</a>
+<a name='L411'></a><a href='#L411'>411</a>
+<a name='L412'></a><a href='#L412'>412</a>
+<a name='L413'></a><a href='#L413'>413</a>
+<a name='L414'></a><a href='#L414'>414</a>
+<a name='L415'></a><a href='#L415'>415</a>
+<a name='L416'></a><a href='#L416'>416</a>
+<a name='L417'></a><a href='#L417'>417</a>
+<a name='L418'></a><a href='#L418'>418</a>
+<a name='L419'></a><a href='#L419'>419</a>
+<a name='L420'></a><a href='#L420'>420</a>
+<a name='L421'></a><a href='#L421'>421</a>
+<a name='L422'></a><a href='#L422'>422</a>
+<a name='L423'></a><a href='#L423'>423</a>
+<a name='L424'></a><a href='#L424'>424</a>
+<a name='L425'></a><a href='#L425'>425</a>
+<a name='L426'></a><a href='#L426'>426</a>
+<a name='L427'></a><a href='#L427'>427</a>
+<a name='L428'></a><a href='#L428'>428</a>
+<a name='L429'></a><a href='#L429'>429</a>
+<a name='L430'></a><a href='#L430'>430</a>
+<a name='L431'></a><a href='#L431'>431</a>
+<a name='L432'></a><a href='#L432'>432</a>
+<a name='L433'></a><a href='#L433'>433</a>
+<a name='L434'></a><a href='#L434'>434</a>
+<a name='L435'></a><a href='#L435'>435</a>
+<a name='L436'></a><a href='#L436'>436</a>
+<a name='L437'></a><a href='#L437'>437</a>
+<a name='L438'></a><a href='#L438'>438</a>
+<a name='L439'></a><a href='#L439'>439</a>
+<a name='L440'></a><a href='#L440'>440</a>
+<a name='L441'></a><a href='#L441'>441</a>
+<a name='L442'></a><a href='#L442'>442</a>
+<a name='L443'></a><a href='#L443'>443</a>
+<a name='L444'></a><a href='#L444'>444</a>
+<a name='L445'></a><a href='#L445'>445</a>
+<a name='L446'></a><a href='#L446'>446</a>
+<a name='L447'></a><a href='#L447'>447</a>
+<a name='L448'></a><a href='#L448'>448</a>
+<a name='L449'></a><a href='#L449'>449</a>
+<a name='L450'></a><a href='#L450'>450</a>
+<a name='L451'></a><a href='#L451'>451</a>
+<a name='L452'></a><a href='#L452'>452</a>
+<a name='L453'></a><a href='#L453'>453</a>
+<a name='L454'></a><a href='#L454'>454</a>
+<a name='L455'></a><a href='#L455'>455</a>
+<a name='L456'></a><a href='#L456'>456</a>
+<a name='L457'></a><a href='#L457'>457</a>
+<a name='L458'></a><a href='#L458'>458</a>
+<a name='L459'></a><a href='#L459'>459</a>
+<a name='L460'></a><a href='#L460'>460</a>
+<a name='L461'></a><a href='#L461'>461</a>
+<a name='L462'></a><a href='#L462'>462</a>
+<a name='L463'></a><a href='#L463'>463</a>
+<a name='L464'></a><a href='#L464'>464</a>
+<a name='L465'></a><a href='#L465'>465</a>
+<a name='L466'></a><a href='#L466'>466</a>
+<a name='L467'></a><a href='#L467'>467</a>
+<a name='L468'></a><a href='#L468'>468</a>
+<a name='L469'></a><a href='#L469'>469</a>
+<a name='L470'></a><a href='#L470'>470</a>
+<a name='L471'></a><a href='#L471'>471</a>
+<a name='L472'></a><a href='#L472'>472</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">32x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">41x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">32x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">85x</span>
+<span class="cline-any cline-yes">85x</span>
+<span class="cline-any cline-yes">85x</span>
+<span class="cline-any cline-yes">64x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-yes">62x</span>
+<span class="cline-any cline-yes">54x</span>
+<span class="cline-any cline-yes">54x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">54x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-yes">79x</span>
+<span class="cline-any cline-yes">79x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-yes">52x</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">49x</span>
+<span class="cline-any cline-yes">49x</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">56x</span>
+<span class="cline-any cline-yes">56x</span>
+<span class="cline-any cline-yes">548x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">56x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">31x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-yes">45x</span>
+<span class="cline-any cline-yes">45x</span>
+<span class="cline-any cline-yes">45x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">230x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">29x</span>
+<span class="cline-any cline-yes">21x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">36x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The shop price rule (Mukesh 2026-12-07; rebuilt on the MARKET 2026-12-11).
+ *
+ * 12-11 (Mukesh): "we constrained ourselves by just looking at BullionKing … the ideal decision
+ * should be based on how the market is behaving." The fresh competitor lists show TWO price levels
+ * for the same bar — a value group (UOB, PM Marketplace, BullionKing, BullionPoint) and a retail
+ * group up to twice the premium (1 g PAMP: 26–27 % vs 44–52 %) — so neither the cheapest (a
+ * one-day outlier), nor the median of everyone (it falls in the gap, a price nobody offers), nor
+ * one dealer is the right anchor. Decisions:
+ *   1. VALUE-GROUP MEDIAN: every fresh (lib/pricing/competitor-freshness) same-bar quote from every
+ *      dealer; the value group = the quotes within VALUE_GROUP_WIDTH (25 %) of the cheapest; the
+ *      target is that group's median. One quote → that quote. Never above the median of all quotes.
+ *   2. "The same bar" as before: an exact name, the same series, or — for a plain bar of ours — the
+ *      same refinery (never a minted bar off a cast one). A special edition (Rose, Goat,
+ *      Britannia…), a coin or a CombiBar is never anchored to a plain bar.
+ *   3. No quote for the bar = our cost + the MARKET's median markup over our cost at that weight
+ *      band (value-group target − cost, over the bars a VALUE dealer prices; recomputed every
+ *      run). A bar (not a coin) is never priced above the value dealers' level at its weight (when
+ *      that level is at or above our floor) —
+ *      the median value-group price of the bars quoted there — because a customer compares a
+ *      100 g Britannia with any 100 g bar, not with our cost (Mukesh 12-11: the band put the
+ *      100 g Britannia at 2.60 % with value dealers selling 100 g PAMP at 1.2–1.4 %). A 1 kg bar
+ *      with no quote is not priced (no band speaks for it).
+ *   3b (12-11, Mukesh): a quote BELOW our cost is not a price we can match — left out. A value
+ *      group with a VALUE dealer in it (UOB, PM Marketplace, BullionKing, BullionPoint) is used as
+ *      it is, even one quote; a price only RETAIL dealers set is capped at the band price (the
+ *      1 oz Goat at BigBullion's 5.79 %, the 100 g KineBar at BullionStar's 2.61 %), and only
+ *      bars a value dealer prices build the band. From
+ *      1 oz up the value group is at least WIDE_GROUP_MIN_PTS wide (25 % of a 2.6 % premium is
+ *      0.65 pt — BullionKing fell out of the 1 oz Valcambi group on its own).
+ *   3c (12-11, Mukesh): PAMP is costed at STONEX for the rule, not the cheaper of StoneX and
+ *      BullionKing ("for now; this can change") — RULE_COST_SUPPLIER.
+ *   4. Floor: cost + 0.5 pt, always.
+ *   5. The rule sets TIER 1; quantity tiers keep their steps (shifted by the same amount, never
+ *      under the floor).
+ * Out of scope: Premium Curve pieces, MAG, wholesale (its own rule). The 1 g Nadir (fixed 15.7 %
+ * since 11-15) and 1 kg are back in (Mukesh 12-11).
+ * The daily review (lib/pricing/daily-review.ts) raises a `price_rule` flag when the target is
+ * more than RULE_DEAD_BAND_PTS from today's price, or when we are under the floor.
+ *
+ * Pure: every number is computed here; percentages are over spot, card fee out.
+ */
+import {
+  pickBestMatch, isComparableGrade, isSpecialEdition, parseForm, productForm, seriesTokens,
+  type CompCandidate, type Grade,
+} from "@/lib/pricing/competitor-match";
+&nbsp;
+export const RULE_FLOOR_PTS = 0.5;
+export const RULE_DEAD_BAND_PTS = 0.25;
+/** A quote is in the value group when its premium is within this share of the cheapest's. */
+export const VALUE_GROUP_WIDTH = 0.25;
+/** From this weight the value group is at least WIDE_GROUP_MIN_PTS wide (12-11). */
+const WIDE_GROUP_FROM_GRAMS = 31;
+export const WIDE_GROUP_MIN_PTS = 0.5;
+/** Bars this heavy are never priced from a weight band (only from their own quotes). */
+const NO_BAND_FROM_GRAMS = 500;
+const STEP = 0.05;
+const BULLIONKING = /bullion ?king/i;
+/**
+ * The VALUE dealers (12-11, Mukesh): their prices are the market a customer compares us with.
+ * The others (BigBullion, BullionStar, Silver Bullion, Faz Gold) are retail dealers, up to twice
+ * the premium — a price only they set is capped at the band price and never builds the band.
+ */
+const VALUE_DEALERS = /^(uob|pm ?marketplace|bullion ?king|bullion ?point)$/i;
+export function isValueDealer(name: string): boolean {
+  return VALUE_DEALERS.test(name.trim());
+}
+&nbsp;
+export type WeightBand = "1g" | "2-3g" | "5g" | "10g" | "20g" | "1oz" | "50g" | "100g";
+export const WEIGHT_BANDS: readonly WeightBand[] = ["1g", "2-3g", "5g", "10g", "20g", "1oz", "50g", "100g"];
+&nbsp;
+export function weightBand(grams: number): WeightBand {
+  if (grams &lt; 2) return "1g";
+  if (grams &lt; 4) return "2-3g";
+  if (grams &lt; 8) return "5g";
+  if (grams &lt; 15) return "10g";
+  if (grams &lt; 31) return "20g";
+  if (grams &lt; 40) return "1oz";
+  if (grams &lt; 75) return "50g";
+  return "100g";
+}
+&nbsp;
+/** Products the rule leaves alone, with the standing decision behind each (none since 12-11). */
+export const RULE_EXCLUSIONS: ReadonlyArray&lt;{ test: (p: { label: string; grams: number }) =&gt; boolean; reason: string }&gt; = [];
+&nbsp;
+export function ruleExclusion(p: { label: string; grams: number }): string | null {
+  return RULE_EXCLUSIONS.<span class="fstat-no" title="function not covered" >find(e</span> =&gt; <span class="cstat-no" title="statement not covered" >e.test(p))</span>?.reason ?? null;
+}
+&nbsp;
+/**
+ * Whose cost the rule prices a refinery's bars from, where it is not simply THE cost (the
+ * cheapest restock). Only the RULE's cost — margins everywhere else keep THE cost.
+ */
+export const RULE_COST_SUPPLIER: ReadonlyArray&lt;{ refinery: RegExp; supplier: RegExp; name: string; reason: string }&gt; = [
+  { refinery: /\bpamp\b/i, supplier: /stone ?x/i, name: "StoneX",
+    reason: "Mukesh 12-11: PAMP retail is priced from the StoneX cost, not the cheaper of StoneX and BullionKing (for now)" },
+];
+&nbsp;
+/** The per-gram cost the rule uses for a bar: the policy supplier's restock where one applies and is priced, else THE cost. */
+export function ruleCostPerG(
+  p: { label: string; refinery: string | null },
+  cost: { sgdPerG: number; bySupplier?: ReadonlyMap&lt;string, number&gt; },
+): { sgdPerG: number; supplier: string | null } {
+  const policy = RULE_COST_SUPPLIER.find(r =&gt; r.refinery.test(`${p.refinery ?? <span class="branch-1 cbranch-no" title="branch not covered" >""} </span>${p.label}`));
+  if (policy &amp;&amp; cost.bySupplier) {
+    for (const [name, perG] of cost.bySupplier) if (policy.supplier.test(name)) return { sgdPerG: perG, supplier: policy.name };
+  }
+  return { sgdPerG: cost.sgdPerG, supplier: null };
+}
+&nbsp;
+/** A coin or a CombiBar — priced against its own kind, never capped at the bars' market level. */
+export function isCoinOrCombi(label: string): boolean {
+  return /\bcoin\b|combi/i.test(label);
+}
+&nbsp;
+export interface RuleProduct {
+  productId: string;
+  label: string;
+  refinery: string | null;
+  grams: number;
+  /** Today's tier-1 %, null when the product has no tiers. */
+  ourPct: number | null;
+  /** The rule's cost, % over spot (ruleCostPerG); null = no cost → the rule cannot price it. */
+  costPct: number | null;
+  /** Set when the cost comes from RULE_COST_SUPPLIER rather than the cheapest restock. */
+  costSupplier?: string | null;
+}
+&nbsp;
+/** One dealer's fresh list, its candidates projected to live spot. */
+export interface CompetitorList { name: string; candidates: CompCandidate[] }
+&nbsp;
+/** Words a series match may share without being the same series. */
+const GENERIC_SERIES_WORDS = new Set(["coin", "coins", "year", "anniversary", "edition", "series", "ii", "iii", "iv"]);
+&nbsp;
+export interface BkAnchor { pct: number; product: string; grade: Grade }
+export interface MarketQuote extends BkAnchor { competitor: string }
+&nbsp;
+/**
+ * One dealer's price for THE SAME bar, or null. EXACT / SERIES always; REFINERY only for a plain
+ * bar (no series words, not a coin or CombiBar) and never across opposite known forms.
+ */
+export function sameBarQuote(p: Pick&lt;RuleProduct, "label" | "refinery" | "grams"&gt;, candidates: CompCandidate[], spot: number): BkAnchor | null {
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!(spot &gt; 0) || candidates.length === 0) <span class="cstat-no" title="statement not covered" >return null;</span>
+  const m = pickBestMatch({ label: p.label, refinery: p.refinery, grams: p.grams }, candidates);
+  if (!m || !isComparableGrade(m.grade)) return null;
+  if (m.grade === "SERIES") {
+    // The series must share a NAME word, not only "coin" / "year" (a Britannia 40th coin was
+    // "the same series" as BullionKing's Goat coin through the word "coin" alone).
+    const theirs = new Set(seriesTokens(m.candidate.productName));
+    if (!seriesTokens(`${p.label} ${p.refinery ?? ""}`).some(t =&gt; theirs.has(t) &amp;&amp; !GENERIC_SERIES_WORDS.has(t))) return null;
+  }
+  if (m.grade === "REFINERY") {
+    if (isSpecialEdition(p.label) || /coin|combi/i.test(p.label)) return null;
+    const ours = productForm({ label: p.label, refinery: p.refinery }), theirs = parseForm(m.candidate.productName);
+    if (ours !== "UNKNOWN" &amp;&amp; theirs !== "UNKNOWN" &amp;&amp; ours !== theirs) return null;
+  }
+  return { pct: r2((m.candidate.perG / spot - 1) * 100), product: m.candidate.productName, grade: m.grade };
+}
+&nbsp;
+/** BullionKing's price for the same bar (kept for the Desk's BullionKing cell). */
+export function bkAnchor(p: Pick&lt;RuleProduct, "label" | "refinery" | "grams"&gt;, bk: CompCandidate[], spot: number): BkAnchor | null {
+  return sameBarQuote(p, bk, spot);
+}
+&nbsp;
+export interface MarketAnchor {
+  /** Every dealer's quote for the same bar we could match (at or above our cost), cheapest first. */
+  quotes: MarketQuote[];
+  /** The value group: quotes within VALUE_GROUP_WIDTH of the cheapest (at least WIDE_GROUP_MIN_PTS from 1 oz). */
+  group: MarketQuote[];
+  /** The value group's median, capped at the median of all quotes (unrounded). */
+  targetPct: number;
+  allMedianPct: number;
+  /** Quotes left out because they are below our cost (12-11). */
+  belowCost: MarketQuote[];
+}
+&nbsp;
+/**
+ * The value group for one bar across every fresh list; null when no dealer sells the same bar
+ * at or above `costPct` (a quote under our cost is not a price we can match — 12-11).
+ */
+export function marketAnchor(
+  p: Pick&lt;RuleProduct, "label" | "refinery" | "grams"&gt;, lists: readonly CompetitorList[], spot: number, costPct: number | null = null,
+): MarketAnchor | null {
+  const all: MarketQuote[] = [];
+  for (const l of lists) {
+    const q = sameBarQuote(p, l.candidates, spot);
+    if (q) all.push({ ...q, competitor: l.name });
+  }
+  all.sort((a, b) =&gt; a.pct - b.pct);
+  const belowCost = costPct == null ? [] : all.filter(q =&gt; q.pct &lt; costPct);
+  const quotes = all.filter(q =&gt; !belowCost.includes(q));
+  if (!quotes.length) return null;
+  const cheapest = quotes[0].pct;
+  const width = Math.max(Math.abs(cheapest) * VALUE_GROUP_WIDTH, p.grams &gt;= WIDE_GROUP_FROM_GRAMS ? WIDE_GROUP_MIN_PTS : 0);
+  const group = quotes.filter(q =&gt; q.pct &lt;= cheapest + width + 1e-9);
+  const allMedianPct = r2(median(quotes.map(q =&gt; q.pct)));
+  return { quotes, group, targetPct: Math.min(median(group.map(q =&gt; q.pct)), allMedianPct), allMedianPct, belowCost };
+}
+&nbsp;
+export interface BandMarkup {
+  /** The market's median markup over our cost (borrowed from `from` when this band has none). */
+  pts: number;
+  n: number;
+  from: WeightBand;
+  /** The value dealers' price level at THIS band: the median value-group price of the bars two or
+   *  more dealers quote here (never borrowed — a level belongs to its weight); null = none. */
+  levelPct: number | null;
+}
+export type BandMarkups = Record&lt;WeightBand, BandMarkup | null&gt;;
+&nbsp;
+/**
+ * Per weight band, from every bar a VALUE dealer prices (a retail dealer's price alone is not
+ * the market — 12-11): the median markup over our cost (value-group target − cost) and the median
+ * value-group price. A band with no such bar borrows the nearest band's markup (the lighter on a
+ * tie — small bars carry the larger markup); its level stays null.
+ */
+export function bandMarkups(products: RuleProduct[], lists: readonly CompetitorList[], spot: number): BandMarkups {
+  const by = new Map&lt;WeightBand, { markups: number[]; levels: number[] }&gt;();
+  for (const p of products) {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (p.costPct == null || ruleExclusion(p) || p.grams &gt;= NO_BAND_FROM_GRAMS) <span class="cstat-no" title="statement not covered" >continue;</span>
+    const a = marketAnchor(p, lists, spot, p.costPct);
+    if (!a || !a.group.some(q =&gt; isValueDealer(q.competitor))) continue;
+    const b = weightBand(p.grams);
+    const e = by.get(b) ?? { markups: [], levels: [] };
+    e.markups.push(a.targetPct - p.costPct);
+    if (!isCoinOrCombi(p.label)) e.levels.push(a.targetPct);
+    by.set(b, e);
+  }
+  const own = new Map&lt;WeightBand, { pts: number; n: number; levelPct: number | null }&gt;();
+  for (const [b, e] of by) own.set(b, { pts: r2(median(e.markups)), n: e.markups.length, levelPct: e.levels.length ? r2(median(e.levels)) : <span class="branch-1 cbranch-no" title="branch not covered" >null }</span>);
+  const out = {} as BandMarkups;
+  WEIGHT_BANDS.forEach((b, i) =&gt; {
+    let best: WeightBand | null = null;
+    for (let d = 0; d &lt; WEIGHT_BANDS.length &amp;&amp; !best; d++) {
+      for (const j of [i - d, i + d]) if (!best &amp;&amp; j &gt;= 0 &amp;&amp; j &lt; WEIGHT_BANDS.length &amp;&amp; own.has(WEIGHT_BANDS[j])) best = WEIGHT_BANDS[j];
+    }
+    out[b] = best ? { pts: own.get(best)!.pts, n: own.get(best)!.n, from: best, levelPct: own.get(b)?.levelPct ?? null } : null;
+  });
+  return out;
+}
+&nbsp;
+export interface RuleResult {
+  productId: string;
+  basis: "market" | "band";
+  market: MarketAnchor | null;
+  /** BullionKing's own quote for the bar, when it has one (shown on the Desk). */
+  bk: BkAnchor | null;
+  band: WeightBand;
+  /** The band's market markup over cost (basis "band"). */
+  markupPts: number | null;
+  floorPct: number;
+  /** The suggested tier-1 %, rounded to 0.05. */
+  targetPct: number;
+  /** The floor lifted the target. */
+  floored: boolean;
+  /** One plain line. */
+  why: string;
+  /** What set the price, in a few words — the Desk's "Based on" (Mukesh 12-11):
+   *  "PM Marketplace 2.91 / BullionKing 3.6", "only BullionKing 8", "weight band: cost + 1.85 pt",
+   *  "100g level 1.49", "floor: cost + 0.5". */
+  basedOn: string;
+  /** Set when the same-weight order lifted the market target (siblingOrder, 12-12). */
+  siblingRaise?: SiblingRaise;
+}
+&nbsp;
+const quoteText = (q: MarketQuote) =&gt; `${q.competitor.replace(BULLIONKING, "BullionKing")} ${q.pct}%`;
+&nbsp;
+/**
+ * The band price for a bar: cost + the band's markup, a bar (not a coin) capped at its weight's
+ * level. The cap only applies when that level is at or above our floor: a collectible that costs
+ * more than the plain bars (PAMP Rose, a Goat) is not a plain bar a customer compares it with.
+ * Unrounded.
+ */
+function bandPrice(p: RuleProduct &amp; { costPct: number }, m: BandMarkup, band: WeightBand, floorPct: number): { pct: number; why: string; level: boolean } {
+  const fromCost = p.costPct + m.pts;
+  const costWhy = `cost ${r2(p.costPct)}% + the market's ${m.pts} pt markup at ${m.from}${m.from !== band ? ` (no ${band} bar a value dealer prices)` : ""}`;
+  if (!isCoinOrCombi(p.label) &amp;&amp; m.levelPct != null &amp;&amp; m.levelPct &lt; fromCost &amp;&amp; m.levelPct &gt;= floorPct) {
+    return { pct: m.levelPct, why: `the value dealers' ${band} level ${m.levelPct}% (${costWhy} would be ${r2(fromCost)}%)`, level: true };
+  }
+  return { pct: fromCost, why: costWhy, level: false };
+}
+&nbsp;
+/** The rule's tier-1 target for one product; null when out of scope or not priceable. */
+export function ruleTarget(p: RuleProduct, lists: readonly CompetitorList[], spot: number, markups: BandMarkups): RuleResult | null {
+  if (p.costPct == null || ruleExclusion(p)) return null;
+  const costed = { ...p, costPct: p.costPct };
+  const floorPct = roundUp(p.costPct + RULE_FLOOR_PTS);
+  const band = weightBand(p.grams);
+  const market = marketAnchor(p, lists, spot, p.costPct);
+  // BullionKing's quote for the Desk's cell — even when it is under our cost.
+  const bkQuote = [...(market?.quotes ?? []), ...(market?.belowCost ?? [])].find(q =&gt; BULLIONKING.test(q.competitor))
+    ?? (market ? null : marketAnchor(p, lists, spot)?.quotes.<span class="fstat-no" title="function not covered" >find(q</span> =&gt; <span class="cstat-no" title="statement not covered" >BULLIONKING.test(q.competitor))</span> ?? null);
+  const bk = bkQuote ? { pct: bkQuote.pct, product: bkQuote.product, grade: bkQuote.grade } : null;
+  const m = p.grams &gt;= NO_BAND_FROM_GRAMS ? null : markups[band];
+  const bandAt = m ? bandPrice(costed, m, band, floorPct) : null;
+  let raw: number, basis: RuleResult["basis"], markupPts: number | null = null, why: string, basedOn: string;
+  const short = (q: MarketQuote) =&gt; `${q.competitor.replace(BULLIONKING, "BullionKing")} ${q.pct}`;
+  // 12-11 (Mukesh): the VALUE dealers' prices are the market. A value group with one of them in
+  // it is used as it is — even one quote (BullionKing alone on a Goat bar). A price only the
+  // RETAIL dealers set (BigBullion, BullionStar…) is never above the band price.
+  const valueLed = market != null &amp;&amp; market.group.some(q =&gt; isValueDealer(q.competitor));
+  const retailAboveBand = market != null &amp;&amp; !valueLed &amp;&amp; bandAt != null &amp;&amp; market.targetPct &gt; bandAt.pct;
+  if (market &amp;&amp; !retailAboveBand) {
+    raw = roundNearest(market.targetPct);
+    basis = "market";
+    if (market.quotes.length === 1) {
+      basedOn = `only ${short(market.quotes[0])}`;
+      why = `only quote: ${quoteText(market.quotes[0])}`;
+    } else {
+      basedOn = market.group.map(short).join(" / ");
+      why = `value-group median ${r2(market.targetPct)}% (${market.group.map(quoteText).join(", ")}; ${market.quotes.length} dealers, all-dealer median ${market.allMedianPct}%)`;
+    }
+  } else if (bandAt) {
+    markupPts = m!.pts;
+    raw = roundNearest(bandAt.pct);
+    basis = "band";
+    basedOn = bandAt.level ? `${band} level ${r2(bandAt.pct)}` : `weight band: cost + ${m!.pts} pt${m!.from !== band ? ` (${m!.from})` : ""}`;
+    why = market ? `${bandAt.why} — only retail dealers price it (${market.group.map(quoteText).join(", ")}), above the band` : bandAt.why;
+  } else {
+    return null;
+  }
+  if (market?.belowCost.length) why += `; left out under our cost: ${market.belowCost.map(quoteText).join(", ")}`;
+  if (p.costSupplier) why += `; costed at ${p.costSupplier} ${r2(p.costPct)}%`;
+  const floored = raw &lt; floorPct;
+  const targetPct = floored ? floorPct : raw;
+  if (floored) {
+    why += `; lifted to the floor ${floorPct}% (cost + ${RULE_FLOOR_PTS})`;
+    basedOn = `floor: cost + ${RULE_FLOOR_PTS} (${basedOn})`;
+  }
+  if (p.costSupplier) basedOn += ` · cost at ${p.costSupplier}`;
+  return { productId: p.productId, basis, market, bk, band, markupPts, floorPct, targetPct, floored, why, basedOn };
+}
+&nbsp;
+/** True when the daily review should raise it: a real move, or under the floor today. */
+export function ruleMoves(ourPct: number | null, r: RuleResult): boolean {
+  if (ourPct == null) return true;
+  return ourPct &lt; r.floorPct || Math.abs(r.targetPct - ourPct) &gt; RULE_DEAD_BAND_PTS;
+}
+&nbsp;
+export interface Tier { min_qty: number; max_qty: number | null; premium_pct: number }
+&nbsp;
+/**
+ * Tier 1 → `target`; every other tier keeps its step from tier 1, never under `floorPct`,
+ * never above the tier before it. Sorted by min_qty.
+ */
+export function shiftTiers(tiers: readonly Tier[], target: number, floorPct: number): Tier[] {
+  const sorted = [...tiers].sort((a, b) =&gt; a.min_qty - b.min_qty);
+  if (!sorted.length) return [{ min_qty: 1, max_qty: null, premium_pct: r2(target) }];
+  const delta = target - Number(sorted[0].premium_pct);
+  const out: Tier[] = [];
+  for (const [i, t] of sorted.entries()) {
+    let pct = i === 0 ? target : Math.max(Number(t.premium_pct) + delta, floorPct);
+    if (i &gt; 0) pct = Math.min(pct, out[i - 1].premium_pct);
+    out.push({ min_qty: t.min_qty, max_qty: t.max_qty, premium_pct: r2(pct) });
+  }
+  return out;
+}
+&nbsp;
+function median(xs: number[]): number {
+  const s = [...xs].sort((a, b) =&gt; a - b), m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+function r2(n: number) { return Math.round(n * 100) / 100; }
+const EPS = 1e-9;
+function roundUp(n: number) { return r2(Math.ceil(n / STEP - EPS) * STEP); }
+function roundNearest(n: number) { return r2(Math.round(n / STEP) * STEP); }
+&nbsp;
+// ── Same weight, same order (Mukesh 12-12) ──────────────────────────────────────────────────────
+// StoneX, the big dealer most competitors buy from, prices the bars of one weight in a consistent
+// order (plain Valcambi / Britannia → Argor → special editions → PAMP Fortuna). The market step
+// above prices every bar on its OWN quotes, and a bar with thin quotes (often PAMP or a Goat: one
+// or two dealers) came out BELOW a cheaper sibling (12-12: 20 g PAMP 3.15 % vs Valcambi 3.2 %,
+// costing a point more). So after the market step, within one weight and one kind (bars, coins
+// and CombiBars are never compared with each other):
+//   a bar StoneX prices higher is suggested at least at its cheaper sibling's suggestion PLUS
+//   StoneX's own gap between the two — raised, never lowered (lowering the cheaper bar would cut
+//   a well-quoted price to fix the expensive bar's thin data).
+// Gaps under SIBLING_MIN_GAP_PTS are noise (50 g Valcambi 1.05 vs Britannia 1.06) and order nothing.
+// A special edition is raised like any bar but never sets a minimum for another (12-12): its price
+// is a collector's price, and the rule already keeps plain bars off special editions.
+&nbsp;
+/** A StoneX gap smaller than this (points over spot) does not order two bars. */
+export const SIBLING_MIN_GAP_PTS = 0.1;
+&nbsp;
+/** Brand lines that read as a "series" to the competitor matcher but are plain bars here:
+ *  the Royal Mint BRITANNIA bar is the Royal Mint's standard bar, not a collectible. */
+const PLAIN_LINES = new Set(["britannia"]);
+&nbsp;
+/** A special edition for the same-weight order: a collectible series (Year of the Goat, Lunar…). */
+export function isSiblingSpecialEdition(label: string): boolean {
+  return seriesTokens(label).some(t =&gt; !PLAIN_LINES.has(t));
+}
+&nbsp;
+export type SiblingKind = "bar" | "coin" | "combi";
+export function siblingKind(label: string): SiblingKind {
+  return /combi/i.test(label) ? "combi" : /\bcoin\b/i.test(label) ? "coin" : "bar";
+}
+&nbsp;
+export interface SiblingInput {
+  productId: string;
+  label: string;
+  grams: number;
+  /** StoneX's own price for this bar, % over spot; null = StoneX does not price it → not ordered. */
+  stonexPct: number | null;
+  /** The market step's suggestion. */
+  targetPct: number;
+}
+&nbsp;
+export interface SiblingRaise {
+  targetPct: number;
+  /** The cheaper sibling that set the minimum. */
+  above: { productId: string; label: string; targetPct: number };
+  /** StoneX's gap between the two, points. */
+  stonexGapPts: number;
+}
+&nbsp;
+/**
+ * Pure. Walk each weight + kind from StoneX's cheapest bar up; every bar must sit at least at
+ * (each cheaper bar's FINAL suggestion + StoneX's gap). Returns only the bars it raises.
+ */
+export function siblingOrder(items: readonly SiblingInput[]): Map&lt;string, SiblingRaise&gt; {
+  const groups = new Map&lt;string, SiblingInput[]&gt;();
+  for (const it of items) {
+    if (it.stonexPct == null || !Number.isFinite(it.stonexPct)) continue;
+    const key = `${Math.round(it.grams * 100)}|${siblingKind(it.label)}`;
+    groups.set(key, [...(groups.get(key) ?? []), it]);
+  }
+  const out = new Map&lt;string, SiblingRaise&gt;();
+  for (const group of groups.values()) {
+    const sorted = [...group].sort((a, b) =&gt; a.stonexPct! - b.stonexPct! || <span class="branch-1 cbranch-no" title="branch not covered" >a.productId.localeCompare(b.productId))</span>;
+    const final = new Map&lt;string, number&gt;();
+    for (const it of sorted) {
+      let need = it.targetPct;
+      let binding: { sib: SiblingInput; gap: number } | null = null;
+      for (const sib of sorted) {
+        if (sib === it) break;
+        // A special edition (Year of the Goat, Lunar…) may be raised above a plain bar, but its
+        // own collector's price never sets another bar's minimum (Mukesh 12-12: 1 g PAMP was
+        // pushed from 26.35 % to 36.25 % off the 1 g Goat's single-dealer quote).
+        if (isSiblingSpecialEdition(sib.label)) continue;
+        const gap = it.stonexPct! - sib.stonexPct!;
+        if (gap &lt; SIBLING_MIN_GAP_PTS) continue;
+        const min = final.get(sib.productId)! + gap;
+        if (min &gt; need + EPS) { need = min; binding = { sib, gap }; }
+      }
+      const targetPct = binding ? roundUp(need) : it.targetPct;
+      final.set(it.productId, targetPct);
+      if (binding) {
+        out.set(it.productId, {
+          targetPct,
+          above: { productId: binding.sib.productId, label: binding.sib.label, targetPct: final.get(binding.sib.productId)! },
+          stonexGapPts: r2(binding.gap),
+        });
+      }
+    }
+  }
+  return out;
+}
+&nbsp;
+/** Apply a raise to a rule result: the new target, and the Desk's "based on" + the reviewer's why say so. */
+export function withSiblingRaise(r: RuleResult, raise: SiblingRaise, <span class="fstat-no" title="function not covered" ><span class="branch-0 cbranch-no" title="branch not covered" >shortLabel: (label: string) =&gt; string = (l</span>) =&gt; <span class="cstat-no" title="statement not covered" >l): RuleResult {</span></span>
+  const name = shortLabel(raise.above.label);
+  return {
+    ...r,
+    targetPct: raise.targetPct,
+    floored: false,
+    siblingRaise: raise,
+    basedOn: `kept above ${name} ${raise.above.targetPct} (StoneX +${raise.stonexGapPts} pt) · was ${r.basedOn}`,
+    why: `${r.why}; raised from ${r.targetPct}% to ${raise.targetPct}% to stay above ${name} (${raise.above.targetPct}%): StoneX prices this bar ${raise.stonexGapPts} pt higher`,
+  };
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

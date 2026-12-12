@@ -1,0 +1,973 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/ai/kpis/definitions-agents.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/ai/kpis</a> definitions-agents.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>1/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>1/1</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a>
+<a name='L238'></a><a href='#L238'>238</a>
+<a name='L239'></a><a href='#L239'>239</a>
+<a name='L240'></a><a href='#L240'>240</a>
+<a name='L241'></a><a href='#L241'>241</a>
+<a name='L242'></a><a href='#L242'>242</a>
+<a name='L243'></a><a href='#L243'>243</a>
+<a name='L244'></a><a href='#L244'>244</a>
+<a name='L245'></a><a href='#L245'>245</a>
+<a name='L246'></a><a href='#L246'>246</a>
+<a name='L247'></a><a href='#L247'>247</a>
+<a name='L248'></a><a href='#L248'>248</a>
+<a name='L249'></a><a href='#L249'>249</a>
+<a name='L250'></a><a href='#L250'>250</a>
+<a name='L251'></a><a href='#L251'>251</a>
+<a name='L252'></a><a href='#L252'>252</a>
+<a name='L253'></a><a href='#L253'>253</a>
+<a name='L254'></a><a href='#L254'>254</a>
+<a name='L255'></a><a href='#L255'>255</a>
+<a name='L256'></a><a href='#L256'>256</a>
+<a name='L257'></a><a href='#L257'>257</a>
+<a name='L258'></a><a href='#L258'>258</a>
+<a name='L259'></a><a href='#L259'>259</a>
+<a name='L260'></a><a href='#L260'>260</a>
+<a name='L261'></a><a href='#L261'>261</a>
+<a name='L262'></a><a href='#L262'>262</a>
+<a name='L263'></a><a href='#L263'>263</a>
+<a name='L264'></a><a href='#L264'>264</a>
+<a name='L265'></a><a href='#L265'>265</a>
+<a name='L266'></a><a href='#L266'>266</a>
+<a name='L267'></a><a href='#L267'>267</a>
+<a name='L268'></a><a href='#L268'>268</a>
+<a name='L269'></a><a href='#L269'>269</a>
+<a name='L270'></a><a href='#L270'>270</a>
+<a name='L271'></a><a href='#L271'>271</a>
+<a name='L272'></a><a href='#L272'>272</a>
+<a name='L273'></a><a href='#L273'>273</a>
+<a name='L274'></a><a href='#L274'>274</a>
+<a name='L275'></a><a href='#L275'>275</a>
+<a name='L276'></a><a href='#L276'>276</a>
+<a name='L277'></a><a href='#L277'>277</a>
+<a name='L278'></a><a href='#L278'>278</a>
+<a name='L279'></a><a href='#L279'>279</a>
+<a name='L280'></a><a href='#L280'>280</a>
+<a name='L281'></a><a href='#L281'>281</a>
+<a name='L282'></a><a href='#L282'>282</a>
+<a name='L283'></a><a href='#L283'>283</a>
+<a name='L284'></a><a href='#L284'>284</a>
+<a name='L285'></a><a href='#L285'>285</a>
+<a name='L286'></a><a href='#L286'>286</a>
+<a name='L287'></a><a href='#L287'>287</a>
+<a name='L288'></a><a href='#L288'>288</a>
+<a name='L289'></a><a href='#L289'>289</a>
+<a name='L290'></a><a href='#L290'>290</a>
+<a name='L291'></a><a href='#L291'>291</a>
+<a name='L292'></a><a href='#L292'>292</a>
+<a name='L293'></a><a href='#L293'>293</a>
+<a name='L294'></a><a href='#L294'>294</a>
+<a name='L295'></a><a href='#L295'>295</a>
+<a name='L296'></a><a href='#L296'>296</a>
+<a name='L297'></a><a href='#L297'>297</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * KPI definitions for the 56 agents beyond the first 16 (12-12, migration 20261212f). Each `text` is the card's
+ * KPI verbatim. Edit here and in a new card version together — kpi-report.test.ts checks they match.
+ */
+import type { KpiDefinition } from "./definitions";
+&nbsp;
+export const AGENT_KPI_DEFINITIONS: readonly KpiDefinition[] = [
+  // ai_calculator
+  { agent: "ai_calculator", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 2 %",
+    measure: {"kind": "run_error_ratio", "agent": "ai_calculator", "days": 30}, target: { op: "&lt;=", value: 0.02 } },
+  { agent: "ai_calculator", text: "Median latency per answer, last 30 days (agent_run_log latency_ms) — target ≤ 8000 ms",
+    measure: {"kind": "median_latency_ms", "agent": "ai_calculator", "days": 30}, target: { op: "&lt;=", value: 8000 } },
+  { agent: "ai_calculator", text: "Calculator conversations in the last 30 days (agent_run_log) — tracked; it runs only on demand, so no target",
+    measure: {"kind": "runs_count", "agent": "ai_calculator", "days": 30}, target: null },
+  // buyback_reviewer
+  { agent: "buyback_reviewer", text: "Buybacks submitted or received more than 2 working days without a decision (buyback_requests, its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "buyback_reviewer", "olderThanDays": 2}, target: { op: "&lt;=", value: 0 } },
+  { agent: "buyback_reviewer", text: "Buyback review cards closed within 2 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "buyback_reviewer", "days": 30, "withinDays": 2}, target: { op: "&gt;=", value: 0.9 } },
+  // buyback_payout_reviewer
+  { agent: "buyback_payout_reviewer", text: "Approved buybacks unpaid more than 2 working days (buyback_requests status approved, paid_at NULL) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "buyback_payout_reviewer", "olderThanDays": 2}, target: { op: "&lt;=", value: 0 } },
+  { agent: "buyback_payout_reviewer", text: "Payout cards closed within 2 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "buyback_payout_reviewer", "days": 30, "withinDays": 2}, target: { op: "&gt;=", value: 0.9 } },
+  // conversion_reviewer
+  { agent: "conversion_reviewer", text: "Conversions received or approved but not dispatched after 3 working days (conversions, its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "conversion_reviewer", "olderThanDays": 3}, target: { op: "&lt;=", value: 0 } },
+  { agent: "conversion_reviewer", text: "Conversion cards closed within 3 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "conversion_reviewer", "days": 30, "withinDays": 3}, target: { op: "&gt;=", value: 0.9 } },
+  // gy_enrolment_reviewer
+  { agent: "gy_enrolment_reviewer", text: "Gold Yield bars pending receipt or received for more than 3 working days (gold_yield_bars, its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "gy_enrolment_reviewer", "olderThanDays": 3}, target: { op: "&lt;=", value: 0 } },
+  { agent: "gy_enrolment_reviewer", text: "Enrolment cards closed within 3 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "gy_enrolment_reviewer", "days": 30, "withinDays": 3}, target: { op: "&gt;=", value: 0.9 } },
+  // gy_payout_reviewer
+  { agent: "gy_payout_reviewer", text: "Gold Yield exits requested more than 5 working days ago and not exited (gold_yield_bars exit_requested_at, its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "gy_payout_reviewer", "olderThanDays": 5}, target: { op: "&lt;=", value: 0 } },
+  { agent: "gy_payout_reviewer", text: "Exit cards closed within 5 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "gy_payout_reviewer", "days": 30, "withinDays": 5}, target: { op: "&gt;=", value: 0.9 } },
+  // influencer_payout_reviewer
+  { agent: "influencer_payout_reviewer", text: "Influencer balances ≥ S$50 left unpaid more than 14 days (its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "influencer_payout_reviewer", "olderThanDays": 14}, target: { op: "&lt;=", value: 0 } },
+  { agent: "influencer_payout_reviewer", text: "Influencer payout cards closed within 7 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "influencer_payout_reviewer", "days": 30, "withinDays": 7}, target: { op: "&gt;=", value: 0.9 } },
+  // newsletter_publisher
+  { agent: "newsletter_publisher", text: "Briefs compliance-passed but unpublished more than 3 days (newsletter_market_briefs, its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "newsletter_publisher", "olderThanDays": 3}, target: { op: "&lt;=", value: 0 } },
+  { agent: "newsletter_publisher", text: "This month's newsletter not published by the 7th (newsletter_market_briefs.published_at) — target 0",
+    measure: {"kind": "backlog", "query": "newsletter_unpublished_after_7th"}, target: { op: "&lt;=", value: 0 } },
+  // buyer_insights_writer
+  { agent: "buyer_insights_writer", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "buyer_insights_writer", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "buyer_insights_writer", text: "Insight runs in the last 35 days (agent_run_log) — target ≥ 1",
+    measure: {"kind": "runs_count", "agent": "buyer_insights_writer", "days": 35}, target: { op: "&gt;=", value: 1 } },
+  // capability_audit
+  { agent: "capability_audit", text: "Background agents registered in the last 90 days with no capability audit in the 7 days before (ai_agents vs agent_run_log) — target 0",
+    measure: {"kind": "backlog", "query": "agents_registered_without_audit_90d"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "capability_audit", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "capability_audit", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  // competitor_price_fetcher
+  { agent: "competitor_price_fetcher", text: "Days of the last 30 with a successful competitor-fetch run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "competitor-fetch", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "competitor_price_fetcher", text: "Failed-fetch cards open more than 1 day (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "competitor_price_fetcher", "olderThanDays": 1, "entityType": "competitor_fetch_failed"}, target: { op: "&lt;=", value: 0 } },
+  // compliance
+  { agent: "compliance", text: "Compliance cases unreviewed more than 3 days (compliance_cases.reviewed_at NULL) — target 0",
+    measure: {"kind": "backlog", "query": "compliance_cases_unreviewed_3d"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "compliance", text: "Inference errors ÷ runs, per month (agent_run_log status) — target 0",
+    measure: {"kind": "run_error_ratio", "agent": "compliance", "days": 30}, target: { op: "&lt;=", value: 0 } },
+  { agent: "compliance", text: "Days of the last 30 with a successful compliance-review run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "compliance-review", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // easyparcel_connection
+  { agent: "easyparcel_connection", text: "EasyParcel connection and wallet cards open more than 1 day (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "easyparcel_connection", "olderThanDays": 1}, target: { op: "&lt;=", value: 0 } },
+  { agent: "easyparcel_connection", text: "Bookings refused for an expired token or empty wallet, last 30 days (easyparcel_shipments.error) — target 0",
+    measure: {"kind": "backlog", "query": "easyparcel_auth_or_wallet_errors_30d"}, target: { op: "&lt;=", value: 0 } },
+  // expense_logger
+  { agent: "expense_logger", text: "Expense cards closed within 2 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "expense_logger", "days": 30, "withinDays": 2, "entityType": "expense"}, target: { op: "&gt;=", value: 0.9 } },
+  { agent: "expense_logger", text: "Expense cards approved ÷ decided, per month (agent_decisions) — target ≥ 80 %",
+    measure: {"kind": "approved_ratio", "agent": "expense_logger", "days": 30, "entityType": "expense"}, target: { op: "&gt;=", value: 0.8 } },
+  { agent: "expense_logger", text: "Days of the last 30 with a successful recurring-expenses run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "recurring-expenses", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // founder_note_writer
+  { agent: "founder_note_writer", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "founder_note_writer", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "founder_note_writer", text: "Founder-note drafts in the last 35 days (agent_run_log) — target ≥ 1",
+    measure: {"kind": "runs_count", "agent": "founder_note_writer", "days": 35}, target: { op: "&gt;=", value: 1 } },
+  // inventory_fulfilment
+  { agent: "inventory_fulfilment", text: "Paid orders still short of a bar on their dispatch day (its escalations) — target 0 per week",
+    measure: {"kind": "cards_filed", "agent": "inventory_fulfilment", "days": 7, "summaryLike": "%short of gold%"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "inventory_fulfilment", text: "Days of the last 30 with a successful inventory-reconcile run (cron_runs, hourly) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "inventory-reconcile", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // kyc_monitor
+  { agent: "kyc_monitor", text: "KYC-pending cards open more than 2 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "kyc_monitor", "olderThanDays": 2, "entityType": "kyc_profile"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "kyc_monitor", text: "Days of the last 30 with a successful kyc-reconcile run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "kyc-reconcile", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // lazada_auto_dispatch
+  { agent: "lazada_auto_dispatch", text: "Paid Lazada orders arranged on the first try ÷ orders it tried, per month (marketplace_order_imports auto_dispatch_attempts) — target ≥ 95 %",
+    measure: {"kind": "auto_dispatch_first_try_ratio", "channel": "lazada", "days": 30}, target: { op: "&gt;=", value: 0.95 } },
+  { agent: "lazada_auto_dispatch", text: "Escalations after 3 failed tries, per month (its cards) — target 0",
+    measure: {"kind": "cards_filed", "agent": "lazada_auto_dispatch", "days": 30}, target: { op: "&lt;=", value: 0 } },
+  // tiktok_shop_auto_dispatch
+  { agent: "tiktok_shop_auto_dispatch", text: "Paid TikTok Shop orders arranged on the first try ÷ orders it tried, per month (marketplace_order_imports auto_dispatch_attempts) — target ≥ 95 %",
+    measure: {"kind": "auto_dispatch_first_try_ratio", "channel": "tiktok_shop", "days": 30}, target: { op: "&gt;=", value: 0.95 } },
+  { agent: "tiktok_shop_auto_dispatch", text: "Escalations after 3 failed tries, per month (its cards) — target 0",
+    measure: {"kind": "cards_filed", "agent": "tiktok_shop_auto_dispatch", "days": 30}, target: { op: "&lt;=", value: 0 } },
+  // lazada_sync
+  { agent: "lazada_sync", text: "Days of the last 30 with a successful lazada-order-sync run (cron_runs, every 10 min) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "lazada-order-sync", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "lazada_sync", text: "Lazada import-issue cards open more than 2 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "lazada_sync", "olderThanDays": 2}, target: { op: "&lt;=", value: 0 } },
+  // tiktok_shop_sync
+  { agent: "tiktok_shop_sync", text: "Days of the last 30 with a successful tiktok-shop-order-sync run (cron_runs, every 10 min) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "tiktok-shop-order-sync", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "tiktok_shop_sync", text: "TikTok Shop import-issue cards open more than 2 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "tiktok_shop_sync", "olderThanDays": 2}, target: { op: "&lt;=", value: 0 } },
+  // mag_cost_of_capital_review
+  { agent: "mag_cost_of_capital_review", text: "Cost-of-capital review cards open more than 3 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "mag_cost_of_capital_review", "olderThanDays": 3}, target: { op: "&lt;=", value: 0 } },
+  { agent: "mag_cost_of_capital_review", text: "Review cards decided within 3 days ÷ filed, per quarter (agent_decisions) — target 100 %",
+    measure: {"kind": "decided_within_ratio", "agent": "mag_cost_of_capital_review", "days": 90, "withinDays": 3}, target: { op: "&gt;=", value: 1 } },
+  // mag_reserved_rhythm
+  { agent: "mag_reserved_rhythm", text: "Days of the last 30 with a successful mag-reserved-rhythm run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "mag-reserved-rhythm", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "mag_reserved_rhythm", text: "Released-bar cards open more than 3 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "mag_reserved_rhythm", "olderThanDays": 3}, target: { op: "&lt;=", value: 0 } },
+  // margin_monitor
+  { agent: "margin_monitor", text: "Margin-loss cards open more than 1 day (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "margin_monitor", "olderThanDays": 1, "entityType": "margin_loss"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "margin_monitor", text: "Margin cards denied ÷ decided, per month (agent_decisions) — target ≤ 20 %",
+    measure: {"kind": "denied_ratio", "agent": "margin_monitor", "days": 30}, target: { op: "&lt;=", value: 0.2 } },
+  { agent: "margin_monitor", text: "Days of the last 30 with a successful margin-monitor run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "margin-monitor", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // market_education
+  { agent: "market_education", text: "This month's market brief not drafted after the 1st (newsletter_market_briefs.created_at) — target 0",
+    measure: {"kind": "backlog", "query": "market_brief_missing_this_month"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "market_education", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "market_education", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  // marketing_generator
+  { agent: "marketing_generator", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "marketing_generator", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "marketing_generator", text: "Assets generated in the last 30 days (agent_run_log) — tracked; it runs only on demand, so no target",
+    measure: {"kind": "runs_count", "agent": "marketing_generator", "days": 30}, target: null },
+  // marketing_guardrail_curator
+  { agent: "marketing_guardrail_curator", text: "Days of the last 30 with a successful marketing-guardrail-curator run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "marketing-guardrail-curator", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "marketing_guardrail_curator", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "marketing_guardrail_curator", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  // marketing_listener
+  { agent: "marketing_listener", text: "Days of the last 30 with a successful marketing-listener-poll run (cron_runs, every 6 h) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "marketing-listener-poll", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "marketing_listener", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "marketing_listener", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  // marketing_planner
+  { agent: "marketing_planner", text: "Days of the last 30 with a successful marketing-weekly-cycle run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "marketing-weekly-cycle", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "marketing_planner", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "marketing_planner", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  // marketing_publisher
+  { agent: "marketing_publisher", text: "Days of the last 30 with a successful marketing-publisher run (cron_runs, every 5 min) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "marketing-publisher", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "marketing_publisher", text: "Its crons overdue against their own schedule (lib/cron-health, agent_crons) — target 0",
+    measure: {"kind": "crons_overdue", "agent": "marketing_publisher"}, target: { op: "&lt;=", value: 0 } },
+  // marketing_reviewer
+  { agent: "marketing_reviewer", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "marketing_reviewer", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "marketing_reviewer", text: "Asset reviews in the last 30 days (agent_run_log) — tracked; it runs only on demand, so no target",
+    measure: {"kind": "runs_count", "agent": "marketing_reviewer", "days": 30}, target: null },
+  // marketing_writer
+  { agent: "marketing_writer", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "marketing_writer", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "marketing_writer", text: "Drafts written in the last 30 days (agent_run_log) — tracked; it runs only on demand, so no target",
+    measure: {"kind": "runs_count", "agent": "marketing_writer", "days": 30}, target: null },
+  // marketplace_reconcile
+  { agent: "marketplace_reconcile", text: "Listing disagreements open more than 24 h (its open cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "marketplace_reconcile", "olderThanDays": 1}, target: { op: "&lt;=", value: 0 } },
+  { agent: "marketplace_reconcile", text: "Payouts with an unexplained difference (marketplace_payouts difference_count &gt; 0) older than 7 days — target 0",
+    measure: {"kind": "backlog", "query": "payout_difference_7d"}, target: { op: "&lt;=", value: 0 } },
+  // model_lifecycle
+  { agent: "model_lifecycle", text: "Model shutdown cards open more than 7 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "model_lifecycle", "olderThanDays": 7}, target: { op: "&lt;=", value: 0 } },
+  { agent: "model_lifecycle", text: "Days of the last 28 with a successful model-lifecycle run (cron_runs, weekly on Mondays) — target ≥ 4",
+    measure: {"kind": "cron_ok_days", "cron": "model-lifecycle", "days": 28}, target: { op: "&gt;=", value: 4 } },
+  // newsletter_compliance
+  { agent: "newsletter_compliance", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "newsletter_compliance", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "newsletter_compliance", text: "Compliance checks in the last 35 days (agent_run_log) — target ≥ 1",
+    measure: {"kind": "runs_count", "agent": "newsletter_compliance", "days": 35}, target: { op: "&gt;=", value: 1 } },
+  // newsletter_translator
+  { agent: "newsletter_translator", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "newsletter_translator", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "newsletter_translator", text: "Translations in the last 35 days (agent_run_log) — tracked; it runs only on demand, so no target",
+    measure: {"kind": "runs_count", "agent": "newsletter_translator", "days": 35}, target: null },
+  // order_cancel_teardown
+  { agent: "order_cancel_teardown", text: "Cancellations with a failed clean-up step, per month (its escalations) — target 0",
+    measure: {"kind": "cards_filed", "agent": "order_cancel_teardown", "days": 30}, target: { op: "&lt;=", value: 0 } },
+  { agent: "order_cancel_teardown", text: "Cancellations and refunds handled, per month (order_status_logs) — tracked; no target",
+    measure: {"kind": "cancellations_count", "days": 30}, target: null },
+  // outreach_pitch_writer
+  { agent: "outreach_pitch_writer", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "outreach_pitch_writer", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "outreach_pitch_writer", text: "Days of the last 30 with a successful outreach-link-check run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "outreach-link-check", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // payment_monitor
+  { agent: "payment_monitor", text: "Stuck-payment cards open more than 1 day (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "payment_monitor", "olderThanDays": 1}, target: { op: "&lt;=", value: 0 } },
+  { agent: "payment_monitor", text: "Days of the last 30 with a successful hitpay-reconcile run (cron_runs, every 10 min) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "hitpay-reconcile", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // pentest_sim
+  { agent: "pentest_sim", text: "Its findings suppressed as false positives ÷ its findings, per month (security_findings) — target ≤ 50 %",
+    measure: {"kind": "findings_suppressed_ratio", "sources": ["pentest_sim"], "days": 30}, target: { op: "&lt;=", value: 0.5 } },
+  { agent: "pentest_sim", text: "Days of the last 30 with a successful pentest-rotation run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "pentest-rotation", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // playbook_curator
+  { agent: "playbook_curator", text: "Playbook proposals left proposed more than 3 days (playbook_proposals) — target 0",
+    measure: {"kind": "backlog", "query": "playbook_proposed_3d"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "playbook_curator", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "playbook_curator", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  // po_ingestion
+  { agent: "po_ingestion", text: "Inference errors ÷ runs, per quarter (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "po_ingestion", "days": 90}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "po_ingestion", text: "PO-ingestion cards closed within 2 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "po_ingestion", "days": 30, "withinDays": 2}, target: { op: "&gt;=", value: 0.9 } },
+  // price_monitor
+  { agent: "price_monitor", text: "Stale-price cards open more than 1 hour (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "price_monitor", "olderThanDays": 0.041666666666666664}, target: { op: "&lt;=", value: 0 } },
+  { agent: "price_monitor", text: "Days of the last 30 with a successful gold-close run (cron_runs, weekdays) — target ≥ 20",
+    measure: {"kind": "cron_ok_days", "cron": "gold-close", "days": 30}, target: { op: "&gt;=", value: 20 } },
+  // price_sheet_parser
+  { agent: "price_sheet_parser", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "price_sheet_parser", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "price_sheet_parser", text: "Price-sheet cards closed within 2 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "price_sheet_parser", "days": 30, "withinDays": 2, "entityType": "supplier_price_sheet"}, target: { op: "&gt;=", value: 0.9 } },
+  // pricing_reviewer
+  { agent: "pricing_reviewer", text: "Days of the last 30 with a successful pricing-review run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "pricing-review", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "pricing_reviewer", text: "Daily review cards closed within 2 days ÷ filed, per month (agent_decisions) — target ≥ 90 %",
+    measure: {"kind": "decided_within_ratio", "agent": "pricing_reviewer", "days": 30, "withinDays": 2}, target: { op: "&gt;=", value: 0.9 } },
+  // pricing_strategist
+  { agent: "pricing_strategist", text: "Not applicable — retired 2026-11-14 (paused); pricing_reviewer took over its job",
+    measure: {"kind": "not_measured", "reason": "the agent is retired"}, target: null },
+  // procurement_watch
+  { agent: "procurement_watch", text: "Days of the last 30 with a successful procurement-watch run (cron_runs, weekdays) — target ≥ 20",
+    measure: {"kind": "cron_ok_days", "cron": "procurement-watch", "days": 30}, target: { op: "&gt;=", value: 20 } },
+  { agent: "procurement_watch", text: "BullionKing consignment lines unconfirmed more than 7 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "procurement_watch", "olderThanDays": 7}, target: { op: "&lt;=", value: 0 } },
+  // qa_triage
+  { agent: "qa_triage", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "qa_triage", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "qa_triage", text: "NO_GO cards denied ÷ decided, per month (agent_decisions) — target ≤ 5 %",
+    measure: {"kind": "denied_ratio", "agent": "qa_triage", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  // security_agent
+  { agent: "security_agent", text: "Web/core PRs with a security-agent review comment ÷ web/core PRs merged, per month (GitHub PR comments) — target 100 %",
+    measure: {"kind": "not_measured", "reason": "its reviews are PR comments on GitHub; this database cannot count them"}, target: { op: "&gt;=", value: 1 }, unit: "ratio" },
+  { agent: "security_agent", text: "Its findings suppressed as false positives ÷ its findings, per month (security_findings status suppressed) — target ≤ 30 %",
+    measure: {"kind": "findings_suppressed_ratio", "sources": ["security_agent_pr", "security_agent_nightly"], "days": 30}, target: { op: "&lt;=", value: 0.3 } },
+  // serial_photo_reader
+  { agent: "serial_photo_reader", text: "Inference errors ÷ runs, per month (agent_run_log status) — target ≤ 5 %",
+    measure: {"kind": "run_error_ratio", "agent": "serial_photo_reader", "days": 30}, target: { op: "&lt;=", value: 0.05 } },
+  { agent: "serial_photo_reader", text: "Photos read in the last 30 days (agent_run_log) — tracked; it runs only on demand, so no target",
+    measure: {"kind": "runs_count", "agent": "serial_photo_reader", "days": 30}, target: null },
+  // shipping_monitor
+  { agent: "shipping_monitor", text: "Paid orders unbooked 30 min into their window, per week (its 'not booked' cards) — target 0",
+    measure: {"kind": "cards_filed", "agent": "shipping_monitor", "days": 7, "summaryLike": "%not booked%"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "shipping_monitor", text: "Failed-shipment cards open more than 1 day (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "shipping_monitor", "olderThanDays": 1, "summaryLike": "%failed%"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "shipping_monitor", text: "Its crons overdue against their own schedule (lib/cron-health, agent_crons) — target 0",
+    measure: {"kind": "crons_overdue", "agent": "shipping_monitor"}, target: { op: "&lt;=", value: 0 } },
+  // supabase_advisor
+  { agent: "supabase_advisor", text: "Supabase advisor findings open more than 7 days (security_findings source supabase_advisor) — target 0",
+    measure: {"kind": "backlog", "query": "advisor_findings_open_7d"}, target: { op: "&lt;=", value: 0 } },
+  { agent: "supabase_advisor", text: "Daily advisor runs that completed ok, last 30 days (cron_runs supabase-advisor) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "supabase-advisor", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  // supplier_sheet_fetcher
+  { agent: "supplier_sheet_fetcher", text: "Days of the last 30 with a successful supplier-sheet-fetch run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "supplier-sheet-fetch", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "supplier_sheet_fetcher", text: "Sheet reminder cards open more than 1 day (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "supplier_sheet_fetcher", "olderThanDays": 1, "entityType": "sheet_reminder"}, target: { op: "&lt;=", value: 0 } },
+  // triage_agent
+  { agent: "triage_agent", text: "Days of the last 30 with a successful triage run (cron_runs) — target 30",
+    measure: {"kind": "cron_ok_days", "cron": "triage", "days": 30}, target: { op: "&gt;=", value: 30 } },
+  { agent: "triage_agent", text: "Open security findings older than 3 days (security_findings) — target 0",
+    measure: {"kind": "backlog", "query": "security_findings_open_3d"}, target: { op: "&lt;=", value: 0 } },
+  // vault_custodian
+  { agent: "vault_custodian", text: "Days of the last 62 with a successful vault-audit-reminder run (cron_runs, monthly on the 1st) — target ≥ 2",
+    measure: {"kind": "cron_ok_days", "cron": "vault-audit-reminder", "days": 62}, target: { op: "&gt;=", value: 2 } },
+  { agent: "vault_custodian", text: "Audit-reminder cards open more than 7 days (its cards) — target 0",
+    measure: {"kind": "open_cards_older_than", "agent": "vault_custodian", "olderThanDays": 7}, target: { op: "&lt;=", value: 0 } },
+  // voice_concierge
+  { agent: "voice_concierge", text: "Average estimated cost per voice session, last 30 days (realtime_session_usage, US$) — target ≤ 0.5",
+    measure: {"kind": "voice_avg_cost_usd", "days": 30}, target: { op: "&lt;=", value: 0.5 } },
+  { agent: "voice_concierge", text: "Voice sessions, last 30 days (realtime_session_usage) — tracked; no target",
+    measure: {"kind": "voice_sessions_count", "days": 30}, target: null },
+];
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-12T11:52:37.275Z
+            </div>
+        <script src="../../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../../sorter.js"></script>
+        <script src="../../../../../block-navigation.js"></script>
+    </body>
+</html>
+    
