@@ -1,0 +1,355 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/insert-card.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../prettify.css" />
+    <link rel="stylesheet" href="../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib</a> insert-card.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>3/3</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>3/3</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The parcel insert card — the printed A6 card that goes in every box.
+ *
+ * ▶ WHAT IT IS AND WHY IT IS A CONSTANT. Four artefacts already travel with a
+ * parcel: the CoA (per serial), the receipt (per order), the packing slip and
+ * the shipping label (both per order). This is the fifth and the only one that
+ * is the SAME for every customer — it carries no order number, no serial, no
+ * name, no amount. That is deliberate, and it is the single most useful fact
+ * about this file: with no dynamic input there is nothing to escape, nothing to
+ * leak and nothing to get wrong per order.
+ *
+ * ▶ WHAT IT SAYS, and the operator decisions behind it (Mukesh, 2026-09-16/17):
+ *   - Thank you for the purchase.
+ *   - How to check the gold is real — points at the CoA's QR rather than
+ *     carrying a second one, so there is one verification story, not two.
+ *   - Sell-back, stated as our philosophy: accumulate, and sell when you need
+ *     to, not to trade. ▶ The wording was LIGHTENED on purpose — an earlier
+ *     draft leaned on "we hope that day never comes" twice, which made a
+ *     service we genuinely offer read as something to feel bad about. The
+ *     hinge is "Whenever that day comes", not "if".
+ *   - The sell-back caveat points at /contact, NOT a WhatsApp number: a number
+ *     printed on paper is permanent and unfixable, and the contact page can
+ *     route wherever we want it to later.
+ *   - A review ask, with the QR — and it DISCLOSES that the link leaves our
+ *     site. Trustpilot is independent; pretending otherwise would undercut the
+ *     one thing an independent review is worth.
+ *   - The regulatory line reads the LICENCE FROM BUSINESS_CONFIG rather than
+ *     typing it. A stale licence number on a printed artefact is exactly the
+ *     kind of wrong nobody notices, because it still looks like a licence.
+ *   - "Singapore", never "Republic of Singapore" (operator's call, extended to
+ *     BUSINESS_CONFIG.jurisdiction itself on 2026-10-16 — the long form now
+ *     survives only in the governing-law clause of the Terms).
+ *   - The SME 500 mark as the SEAL, not a sentence about the award.
+ *   - NO vault mention: the vault is family-and-friends today, not a public
+ *     offer, so the card must not advertise it.
+ *   - SINGLE SIDED. A second side is a second thing to get wrong at the printer
+ *     for no gain.
+ *
+ * ▶ THE SEAL SITS ON A DARK FOOT BAND, and that is a constraint rather than a
+ * flourish. `public/images/seals/sme500.webp` is the REVERSED lockup — white
+ * type with the red lion, 74.2% white / 25.8% red / 0.0% black by pixel. On the
+ * ivory stock it is very nearly invisible. The issuer ships a full-colour
+ * variant for light grounds, but the two are separate artworks and must never
+ * be simulated from each other (a CSS `invert()` turns the lion cyan). The
+ * dark band is the ground this file has, used as the issuer intended.
+ *
+ * ▶ THE LOGO IS THE PRE-RENDERED PNG, and this is NON-NEGOTIABLE per
+ * [[feedback-logo-use-receipt-pdf-spec]]: `public/email-logo.png`, the same
+ * asset the HTML emails use, for the same reason — this is the one surface
+ * where we never let typography fail. It is also the correct artwork, verified
+ * against the official vector rather than assumed: the vector is live TYPE (no
+ * paths at all), "1" and "1" at 16.5pt in #C9A84C with "+" at 12.75pt and
+ * "G O L D" at 5.25pt in #A07830 — so a plus:numeral FONT-SIZE ratio of 0.773
+ * and a word ratio of 0.318. The PNG reproduces both (its + is 0.366 of the
+ * numeral's INK height, which is what a 0.77 font-size ratio draws) and carries
+ * exactly those two colours. Do not rebuild it from type here.
+ *
+ * ▶ IT IS A PDF (Mukesh 2026-12-19). The card was an HTML string shown in the preview frame; on
+ * an iPhone, Print there did nothing. It is now drawn by `lib/documents/insert-card-pdf.tsx` and,
+ * like every label and slip, opened in its own tab where Share → Print reaches the printer. The
+ * print constraints measured on the HTML card (A6, frame 5.3 mm in from the edge for a laser, the
+ * 66 px foot band, the reversed seal on its dark band, gold in print, the pre-rendered logo PNG)
+ * are carried over there. This file keeps the WORDING, which is the part the decisions above are
+ * about.
+ */
+import { BUSINESS_CONFIG } from "@/lib/business-config";
+&nbsp;
+/**
+ * Pinned to production for the same reason the CoA's origin is: this is printed
+ * onto paper and put in a customer's box, where it is permanent and unfixable.
+ * A card printed from dev must never carry a preview host.
+ */
+export const REVIEW_URL = "https://1plus1gold.com/review";
+/** The human-readable fallback under the QR — scheme stripped, as on the CoA. */
+export const REVIEW_URL_DISPLAY = REVIEW_URL.replace(/^https:\/\//, "");
+&nbsp;
+/** The card's words, in print order. */
+export const INSERT_CARD_COPY = {
+  thanks:      "Thank you for your purchase",
+  checkTitle:  "Check it's real",
+  checkCopy:   "Scan the QR on your Certificate of Authenticity — it opens our record for that exact serial.",
+  sellTitle:   "Selling back to us",
+  sellCopy:    "Gold rewards patience — trading is what paper gold is for. Ours is meant to sit quietly and grow, then one day become something: jewellery, a gift, or whatever you need it to be. Whenever that day comes, we buy back what we sell.",
+  sellFine:    "No sell-back option on your item? Tell us at 1plus1gold.com/contact — what we take back moves with our stock position.",
+  reviewTitle: "A word from you",
+  reviewNote:  "If we did well by you, a couple of lines helps the next person decide.",
+  reviewUrlDisplay: REVIEW_URL_DISPLAY,
+  reviewExternal:   "Opens Trustpilot — an independent review site, not ours.",
+  regulatory:  `${BUSINESS_CONFIG.name} · PSPM Licence ${BUSINESS_CONFIG.pspmLicence} · Singapore`,
+} as const;
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-19T08:42:39.823Z
+            </div>
+        <script src="../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../sorter.js"></script>
+        <script src="../../../block-navigation.js"></script>
+    </body>
+</html>
+    

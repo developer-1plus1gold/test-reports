@@ -1,0 +1,760 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/packing-slip.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../prettify.css" />
+    <link rel="stylesheet" href="../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib</a> packing-slip.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">95.23% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>40/42</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">81.08% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>30/37</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>7/7</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>30/30</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">17x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">36x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">36x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">36x</span>
+<span class="cline-any cline-yes">36x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The packing slip's and delivery note's DATA — the shapes every dispatch path fills (orders,
+ * conversions, swaps) and the shared helpers that fill them (bars + the operator's card serials,
+ * the extras list). Pure: no DOM, no store, no rendering.
+ *
+ * ▶ The slips are PDFs (Mukesh 2026-12-19: "the same consistency across all the print"). They are
+ * drawn by lib/documents/document-pages.tsx (PackingListPage — the same page the order documents
+ * bundle and the BullionKing picking list use — and DeliveryNotePage), served by
+ * /api/admin/print-documents, and opened like every label: the PDF in its own tab, where an
+ * iPhone's Share → Print reaches the printer. The HTML builders that lived here printed nothing
+ * from an iPhone and are gone; lib/print-documents-client.ts opens a slip.
+ */
+&nbsp;
+export interface PackingSlipBar {
+  /** Inventory row id (last 8 hex shown on slip as the Bar ID fallback) */
+  inventory_id:  string;
+  /** order_item this bar fulfils — used to swap in the operator-attached NFC
+   *  card (nfc_serials) at print time. Optional: conversion slips don't set it. */
+  order_item_id?: string | null;
+  grams:         number;
+  /** Product label, e.g. "QA — Test Curve 1g". Falls back to "{grams}g gold bar". */
+  product_label?: string | null;
+  /** Customer NFC card serial (1G-XXXX-XXXX) affixed to this bar. */
+  nfc_serial?:   string | null;
+  /** Manufacturer serial printed on the bar (e.g. a PAMP/Valcambi number),
+   *  from the operator-attached card. When present it's shown as the slip's
+   *  primary bar identifier (standard bars, PAMP splits) instead of Bar ID. */
+  manufacturer_serial?: string | null;
+  /** Human-friendly source ref (PO-2026-0001, BB-XXXXXXXX, GY-XXXX, etc.) */
+  source_label:  string;
+  rfid_tag:      string | null;
+  serial_number: string | null;
+  /** The combibar serial this piece belongs to (own serial if received whole,
+   *  else the parent combibar's serial/lot). Shown as the slip "Bar ID" —
+   *  the RFID box number is internal and intentionally NOT shown. */
+  combibar_serial?: string | null;
+  lot_reference: string | null;
+}
+&nbsp;
+/**
+ * Swap each bar's NFC serial for the card the operator physically ATTACHED to
+ * that line at packing (`nfcByItem`, sourced from `nfc_serials` keyed by
+ * order_item) instead of `inventory.nfc_serial` (the box the card was generated
+ * against at receipt — usually a different serial, never what ships).
+ *
+ * Cards aren't bound to a specific inventory row, so within an order_item we
+ * assign them positionally. When a bar's line has no card attached at its
+ * position yet, the serial is blanked so a stale/wrong serial never prints.
+ * Bars whose order_item has no entry in `nfcByItem` (e.g. conversion slips,
+ * non-NFC rows) are left untouched.
+ */
+/**
+ * How Dispatch names a reserved bar (the "Bars reserved for this order" list and its
+ * Release confirmation): the maker's serial, else OUR card serial, else the inventory id.
+ * A coin has no maker's serial, so before 2026-12-17 the list showed the inventory id
+ * ("86CAA5DE" for the 3 g Panda on B8BA01C9) — a number no lookup knows — when the
+ * card (3G-HWTH-BN3T) was right there and is what the serial box accepts.
+ */
+export function reservedBarSerial(b: Pick&lt;PackingSlipBar, "serial_number" | "nfc_serial" | "inventory_id"&gt;): string {
+  return b.serial_number?.trim() || b.nfc_serial?.trim() || b.inventory_id.slice(0, 8).toUpperCase();
+}
+&nbsp;
+export function attachOperatorSerials&lt;B extends PackingSlipBar&gt;(
+  bars: B[],
+  nfcByItem: Record&lt;string, { serial: string; manufacturer_serial?: string | null }[]&gt;,
+): B[] {
+  const cursor: Record&lt;string, number&gt; = {};
+  return bars.map((b) =&gt; {
+    const oi = b.order_item_id;
+    if (!oi || !(oi in nfcByItem)) return b;
+    const i = cursor[oi] ?? 0;
+    cursor[oi] = i + 1;
+    const card = nfcByItem[oi]?.[i];
+    // Attach the card's manufacturer serial too (standard bars / PAMP splits)
+    // so the slip can show it as the primary bar identifier.
+    return { ...b, nfc_serial: card?.serial ?? null, manufacturer_serial: card?.manufacturer_serial ?? null };
+  });
+}
+&nbsp;
+/** Extra items beyond gold bars — pouches, gel packs, bubble wrap, capsules, etc.
+ *  Rendered as a second checklist table on the packing slip. */
+export interface PackingSlipExtra {
+  label:        string;
+  /** Loose taxonomy: "accessory" | "consumable" | "fulfilment_consumable" | other */
+  product_type: string;
+  quantity:     number;
+}
+&nbsp;
+export interface SlipExtrasInput {
+  /** True when the slip renders a rich bars[] table (Lalamove). When false
+   *  (NV / self-pickup), gold order-items are emitted as extras so the slip
+   *  still lists the gold. */
+  hasBars:        boolean;
+  /** Gold order lines (curve/standard) — listed only when hasBars is false. */
+  goldItems:      { product_id: string | null; label: string; product_type: string; quantity: number }[];
+  /** Accessory order lines — the qty the customer ORDERED. */
+  accessoryItems: { product_id: string | null; label: string; quantity: number }[];
+  /** packing_event_items — units the operator physically packed. These are
+   *  ADDITIVE to the ordered qty (an ordered accessory is never auto-packed;
+   *  a packed row for it means "N more than ordered"). */
+  packedItems:    { product_id: string; quantity: number }[];
+  /** product_id → {label, product_type} for packed-item display + type split. */
+  catalogById:    Map&lt;string, { label: string; product_type: string }&gt;;
+  /** Live not-yet-packed ticked picks (panel preview only; reprint passes none). */
+  tickedPicks?:   { product_id: string; label: string; product_type: string; quantity: number }[];
+}
+&nbsp;
+/**
+ * Build the slip's "extras" list from the order + packing state. Single source
+ * of truth shared by the live packing panel and the Orders-screen reprint.
+ *
+ * Quantities ACCUMULATE per product: ordered qty + packed qty (+ live ticked
+ * qty for products not yet packed). This is the fix for the accessory-qty bug —
+ * a giftbox ordered ×1 and then packed ×9 must print as 10, not 1. A product
+ * that is both ticked (live) and already packed is counted once (packed wins).
+ */
+/** Product types that are packing materials, not parcel contents. */
+export const SLIP_HIDDEN_TYPES: ReadonlySet&lt;string&gt; = new Set(["consumable", "fulfilment_consumable"]);
+&nbsp;
+export function buildSlipExtras(input: SlipExtrasInput): PackingSlipExtra[] {
+  const order: string[] = [];
+  const byKey = new Map&lt;string, PackingSlipExtra&gt;();
+  const bump = (pid: string, label: string, product_type: string, qty: number) =&gt; {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (!(qty &gt; 0)) <span class="cstat-no" title="statement not covered" >return;</span>
+    // Supplies (cartons, stickers, mailers, the split's PVC card + void label) are
+    // packing materials, not contents — never on the slip (Mukesh 2026-11-27).
+    // They are still recorded in packing_event_items for stock.
+    if (SLIP_HIDDEN_TYPES.has(product_type)) return;
+    const key = pid || <span class="branch-1 cbranch-no" title="branch not covered" >label;</span>
+    const cur = byKey.get(key);
+    if (cur) { cur.quantity += qty; <span class="missing-if-branch" title="if path not taken" >I</span>if (!cur.label) <span class="cstat-no" title="statement not covered" >cur.label = label; }</span>
+    else { byKey.set(key, { label, product_type, quantity: qty }); order.push(key); }
+  };
+&nbsp;
+  if (!input.hasBars) {
+    for (const g of input.goldItems) bump(g.product_id ?? <span class="branch-1 cbranch-no" title="branch not covered" >"", g</span>.label, g.product_type, g.quantity);
+  }
+  for (const a of input.accessoryItems) bump(a.product_id ?? <span class="branch-1 cbranch-no" title="branch not covered" >"", a</span>.label, "accessory", a.quantity);
+&nbsp;
+  const packedSet = new Set(input.packedItems.map((p) =&gt; p.product_id));
+  for (const p of input.packedItems) {
+    const c = input.catalogById.get(p.product_id);
+    bump(p.product_id, c?.label ?? <span class="branch-1 cbranch-no" title="branch not covered" >"(packed item)", c</span>?.product_type ?? <span class="branch-1 cbranch-no" title="branch not covered" >"consumable", p</span>.quantity);
+  }
+  // Live ticked picks not yet committed to packing_event_items (panel preview).
+  for (const t of input.tickedPicks ?? []) {
+    if (packedSet.has(t.product_id)) continue; // packed already accounts for it
+    bump(t.product_id, t.label, t.product_type, t.quantity);
+  }
+&nbsp;
+  return order.map((k) =&gt; byKey.get(k)!);
+}
+&nbsp;
+export interface PackingSlipArgs {
+  type: "packing";
+  /** Field label on the slip, e.g. "Order Reference" / "Conversion Reference" */
+  refLabel:    string;
+  /** Short ref shown in title + body, e.g. "ORD-XXXXXXXX" or "CONV-XXXXXXXX" */
+  ref:         string;
+  recipient:   { name: string; phone?: string | null };
+  /** Address rendered as multiple lines on the shipping side */
+  addressLines: string[];
+  /** Lalamove (or other shipper) tracking number — optional, omitted if null */
+  shipperOrderId?: string | null;
+  shipperService?: string | null;
+  /** Carrier machine key (lalamove|ninjavan|spx|…) — labels the tracking block. */
+  shipper?:        string | null;
+  /** Bars to pack — only rendered on "packing" slip. Each line has a checkbox. */
+  bars?:           PackingSlipBar[];
+  /** Consumables / accessories selected by the operator — only on "packing" slip. */
+  extras?:         PackingSlipExtra[];
+  /** Gold lines sold on consignment whose supplier bar has NOT been received
+   *  (no physical bar exists yet). Printed as a DO-NOT-SHIP warning so a slip
+   *  can never look complete while the gold is missing. `null` = the lookup
+   *  failed, which prints a "could not confirm" warning instead of nothing. */
+  /** `short`: a paid line with no bar attached (lib/inventory/short-gold.ts), not supplier gold. */
+  awaiting?:       { label: string; quantity: number; short?: boolean }[] | null;
+  /** ISO timestamp shown in the footer ("Ordered DD month YYYY HH:MM SGT") */
+  createdAtIso:    string;
+  /** Suffix for the footer label (e.g. "Ordered" / "Submitted") */
+  createdAtVerb?:  string;
+  /** Paper geometry: "label" = 4x6 thermal (default), "a4" = A4 laser/inkjet. */
+  paper?:          "label" | "a4";
+  /** Free-text note printed on the slip (orders.packing_slip_note), editable in
+   *  the Dispatch packing screen. */
+  slipNote?:       string | null;
+}
+&nbsp;
+// ── Delivery note (customer-facing, goes inside the parcel) ──────────────────
+//
+// Different shape from the packing slip: no checkboxes, no internal IDs (RFID,
+// lot, inventory ID), no per-bar source. Shows the customer what they sent in
+// + what they're receiving back, with optional serial numbers for provenance.
+&nbsp;
+export interface DeliveryNoteOutboundBar {
+  grams:         number;
+  serial_number: string | null;
+}
+&nbsp;
+export interface DeliveryNoteArgs {
+  /** Field label shown in the slip body, e.g. "Conversion Reference" */
+  refLabel: string;
+  /** Reference shown in title + body, e.g. "CONV-XXXXXXXX" */
+  ref:      string;
+  recipient: { name: string; phone?: string | null };
+  addressLines: string[];
+  /** What the customer SENT IN — pretty rollup, e.g. [{ label: "1g Split", quantity: 50, totalGrams: 50 }] */
+  inbound:  Array&lt;{ label: string; quantity: number; totalGrams: number }&gt;;
+  /** What we're DELIVERING — per-bar so the customer can verify against the parcel */
+  outbound: DeliveryNoteOutboundBar[];
+  /** Title shown in the dark header, e.g. "DELIVERY NOTE" */
+  headerTitle?: string;
+  /** Dispatched-at ISO; rendered prominently */
+  dispatchedAtIso: string;
+  /** Optional full-picture metadata — rendered when present so the slip alone
+      proves the conversion is complete (no need to look anything else up). */
+  conversionFeeSgd?: number | null;
+  processingFeeSgd?: number | null;
+  totalChargedSgd?:  number | null;
+  submittedAtIso?:   string | null;
+  receivedAtIso?:    string | null;
+  approvedAtIso?:    string | null;
+  shipperOrderId?:   string | null;
+  shipperShareLink?: string | null;
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-19T08:42:39.823Z
+            </div>
+        <script src="../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../sorter.js"></script>
+        <script src="../../../block-navigation.js"></script>
+    </body>
+</html>
+    

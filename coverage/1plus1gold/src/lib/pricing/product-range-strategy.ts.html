@@ -1,0 +1,202 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/pricing/product-range-strategy.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/pricing</a> product-range-strategy.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>5/5</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>2/2</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>1/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>5/5</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * THE product range strategy (Mukesh 2026-12-16) — one source for the code and for the agents that
+ * reason about what we buy and sell (pricing_reviewer, market_analyst, sales_analyst). It is a
+ * LIVING document: update RANGE_STRATEGY_TEXT (and its date) as decisions are taken, in the same PR.
+ *
+ * Each product's role is products.range_role (20261216c), set on the Product Desk. The code uses
+ * the role for: sell_down = our own bars only (no StoneX allowance, no BullionKing consignment),
+ * hidden by the database the moment its stock is 0, left out of the buy list and of the price rule.
+ */
+&nbsp;
+export const RANGE_ROLES = ["main", "substitute", "storyline", "sell_down"] as const;
+export type RangeRole = (typeof RANGE_ROLES)[number];
+&nbsp;
+export const RANGE_ROLE_LABELS: Record&lt;RangeRole, string&gt; = {
+  main: "Main line",
+  substitute: "Substitute",
+  storyline: "Storyline (Premium Curve)",
+  sell_down: "Sell down",
+};
+&nbsp;
+export function isRangeRole(v: unknown): v is RangeRole {
+  return typeof v === "string" &amp;&amp; (RANGE_ROLES as readonly string[]).includes(v);
+}
+&nbsp;
+/** Last change to the text below (SGT). */
+export const RANGE_STRATEGY_UPDATED = "2026-12-16";
+&nbsp;
+/**
+ * Plain-English strategy the agents are given verbatim. Keep it short, factual and current: what
+ * each line is FOR, how it is judged, and the open decisions — never prices (those come as data).
+ */
+export const RANGE_STRATEGY_TEXT = `Product range strategy (Mukesh, last updated ${RANGE_STRATEGY_UPDATED}).
+Goal: fewer, profitable SKUs — better margin, less SKU management, and volume with StoneX (our main supplier from January; BullionKing stays for consignment and the holiday cover). Own inventory for 0.5 g to 20 g; above 20 g is bought from StoneX only after a customer orders.
+Every product has a role (given per row as "role"):
+- main — PAMP Fortuna, our main line (1, 2.5, 5, 10, 20 g held; 1 oz, 50 g, 100 g on order). ONE product per PAMP Fortuna weight — duplicate listings of the same bar are being sold down and retired, because two products for one bar confuse customers. Judged on margin. PAMP has had supply and cost problems; when they ease (hoped January) the PAMP focus grows.
+- substitute — Argor-Heraeus KineBar (1, 2, 5, 10 g; customers like the rainbow look) and Valcambi where it fits (2.5 g — Argor makes no 2.5 g; 1 g only while its margin carries it). They take over a weight when PAMP is short or clearly dearer, because their lower cost lowers the customer's price. Judged on margin; kept open but thinly stocked until PAMP falters. Every non-PAMP bar above 20 g (Valcambi, KineBar, and the larger Year of the Goat and Britannia bars) is a substitute too: they stay open and are bought only after a customer orders, so they carry no stock risk. A sub-S$100 range is on trial: the 0.5 g Valcambi (added to the next StoneX order) and the 0.5 g Nadir Merlion (opened when it is in stock) — judge them on whether they bring new, smaller buyers, not only on margin.
+- storyline — the Premium Curve: Nadir 2.5 g and 5 g, Valcambi 5 g and 10 g, the Signature split and the PAMP split (only when its price is right). It is our differentiating story as a new dealer — nobody else offers it (others sell standard bars or allocated digital gold). It is NOT expected to be a profit line: judge it on what it costs us, not on its margin, and never suggest retiring it for low margin. The 1 g Nadir stays ON as a standard bar beside the curve, for three reasons: it is too costly to stand in for the 1 g split on the curve; selling it as a standard bar shows the Nadir brand is not a cheap product, which keeps the curve premium; and its margin is decent. Judge the 1 g Nadir on margin.
+- sell_down — sell the bars we hold, never buy more; it leaves the shop when its stock reaches 0. Argor Year of the Goat and Royal Mint Britannia up to 20 g, and the Britannia coins (the 5 g Britannia also competes with our other 5 g bars), China Panda, the 2 g Merlion, the plain 1 g Argor, PAMP Lunar and Rose editions, and the duplicate PAMP Fortuna listings. Do not suggest repricing or restocking a sell_down product.
+Open decisions: the 20 g Valcambi may become a MAG open-pool bar (its vaulted bars would lower our cost of capital) — until decided it stays a substitute for the 20 g PAMP. The shift of buying to StoneX starts 2 January 2027, after the BullionKing holiday cover (25–31 Dec).`;
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-19T08:42:39.823Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    
